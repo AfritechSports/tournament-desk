@@ -12,7 +12,7 @@ import json, html as H, re, subprocess, sys, pathlib
 
 DUCKDB = "2.0.1"  # pinned (installed 14 Dec 2026)
 ECHARTS = "src/vendor/echarts-6.1.0-bar.min.js"
-DESK = "https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/"
+DESK = "https://afritechsports.github.io/tournament-desk/"
 URL = DESK + "qatar-u17-2026/stats/"
 WA = "https://wa.me/qr/JU7PO5B5ADCOI1"
 TITLE = "FIFA U-17 World Cup 2026: every team in numbers | Afritech Sports"

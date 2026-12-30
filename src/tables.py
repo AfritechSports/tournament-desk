@@ -18,7 +18,7 @@ League) shows once its file exists; until then the page reads as before."""
 import datetime as dt, html as H, json, re
 
 DUCKDB_WASM = "1.32.0"  # last stable npm release, 16 Dec 2025 (checked 18 Dec 2026)
-DESK = "https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/"
+DESK = "https://afritechsports.github.io/tournament-desk/"
 URL = DESK + "tables/"
 WA = "https://wa.me/qr/JU7PO5B5ADCOI1"
 TITLE = "League tables and match data you can search on a phone | Afritech Sports"

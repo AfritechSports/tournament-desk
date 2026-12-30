@@ -8,7 +8,7 @@ import scouting
 import keymoments
 FULL = {}
 
-BASE = "https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/qatar-u17-2026/"
+BASE = "https://afritechsports.github.io/tournament-desk/qatar-u17-2026/"
 WA = "https://wa.me/qr/JU7PO5B5ADCOI1"
 
 EXTRA_CSS = """

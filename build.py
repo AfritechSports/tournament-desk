@@ -71,7 +71,7 @@ built = {k: (v if ROBOTS in v else v.replace("</head>", ROBOTS + "</head>", 1)) 
 # the source stays named, the address is not clickable. Contact routes stay live (Andrew, 23 Nov 2026): WhatsApp,
 # Afritech's and Andrew's LinkedIn pages, and Afritech Sports' own sites (home site, Player CVs, this desk).
 import re as _re
-DESK = "https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/"
+DESK = "https://afritechsports.github.io/tournament-desk/"
 # Afritech's own company-page posts shown under "From our LinkedIn" (Andrew, 15 Dec 2026, Gatekeeper 2C). Only these
 # exact posts stay clickable; add a post here only on Andrew's word.
 LINKEDIN_POSTS = tuple("https://www.linkedin.com/feed/update/urn:li:ugcPost:" + i + "/" for i in (

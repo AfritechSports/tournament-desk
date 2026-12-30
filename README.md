@@ -4,7 +4,9 @@
 
 Public, customer-facing tournament scouting coverage from Afritech Sports Technology and Innovation Group Limited.
 
-Live address (GitHub Pages, `main`, root folder): https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/
+Live address (GitHub Pages, `main`, root folder): https://afritechsports.github.io/tournament-desk/
+
+**Moved on 30 December 2026** (Andrew: "the desks should all be on and run from the main website"). Work here, on this repository. The old address, afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/, only forwards to this one; its pages are written by `tools/old_address.py`. Never delete it: old links are in posts, emails and PDFs. The work before the move is in that repository's history.
 
 | Path | What it is |
 |---|---|
