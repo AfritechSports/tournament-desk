@@ -1,0 +1,4531 @@
+{
+ "updated": "14 December 2026",
+ "highlightsNote": "Every goal plays as its own clip from the official highlights.",
+ "nations": [
+  {
+   "slug": "egypt",
+   "name": "Egypt",
+   "code": "EGY",
+   "flag": "eg",
+   "group": "A",
+   "coach": "Hussein Abdel-Latif",
+   "route": "U-17 AFCON quarter-finalist",
+   "squad": "Final 21 named 7 November; in Doha since 15 November",
+   "matches": [
+    {
+     "id": "egy-gre",
+     "date": "Thursday 19 November",
+     "time": "19:00",
+     "home": "Egypt",
+     "away": "Greece",
+     "score": "1-2",
+     "venue": "Aspire Zone, Pitch 7",
+     "video": "https://www.youtube.com/watch?v=z-n9heuQxLo",
+     "goals": [
+      {
+       "min": "54'",
+       "team": "Greece",
+       "who": "Konstantinos Souflatzis",
+       "type": "Open play",
+       "t": 42,
+       "s": 32,
+       "e": 50,
+       "stills": [
+        "egy-gre-1-1.jpg",
+        "egy-gre-1-2.jpg",
+        "egy-gre-1-3.jpg"
+       ]
+      },
+      {
+       "min": "62'",
+       "team": "Greece",
+       "who": "Konstantinos Karangelis",
+       "type": "Open play",
+       "t": 71,
+       "s": 61,
+       "e": 80,
+       "stills": [
+        "egy-gre-2-1.jpg",
+        "egy-gre-2-2.jpg",
+        "egy-gre-2-3.jpg"
+       ]
+      },
+      {
+       "min": "71'",
+       "team": "Egypt",
+       "who": "Ziad Soudi",
+       "how": "Strike from outside the box",
+       "t": 98,
+       "s": 88,
+       "e": 108,
+       "type": "Long range",
+       "pid": "ziad-saudi",
+       "stills": [
+        "egy-gre-3-1.jpg",
+        "egy-gre-3-2.jpg",
+        "egy-gre-3-3.jpg"
+       ]
+      }
+     ],
+     "story": "Egypt played from the 23rd minute with ten men and still pulled a goal back: Ziad Soudi's strike from distance, with the keeper at full stretch. Captain Ahmed Safwat started in midfield.",
+     "scout": "Soudi's goal is the clip clubs will ask for: a clean strike under pressure, in a match Egypt were chasing a man down.",
+     "keyNumbers": [
+      [
+       "67",
+       "minutes played with ten men"
+      ],
+      [
+       "8",
+       "minutes in which Greece scored twice after the break"
+      ],
+      [
+       "71'",
+       "Ziad Soudi's goal from distance"
+      ],
+      [
+       "0",
+       "points: Qatar on Sunday is a must-not-lose"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "The red card shaped the match",
+       "p": "Egypt lost a player to a second yellow card in the 23rd minute and held 0-0 to half-time. After the break Greece made the extra player count, scoring twice in eight minutes."
+      },
+      {
+       "h": "Still a threat with ten men",
+       "p": "Ziad Soudi's strike from outside the box at 71 minutes kept the match alive. A clean finish under pressure, chasing the game a man down, is exactly the kind of moment clubs ask to see."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Egypt are on zero points with two matches left. With the eight best third-placed teams also going through, a win against hosts Qatar on Sunday keeps the round of 32 in Egypt's hands."
+      }
+     ],
+     "decisions": {
+      "scouts": "Ziad Soudi moved up: a long-range goal while Egypt were a man down. Still to check: what he does when Egypt have the ball and the lead, in the round of 32.",
+      "coaches": "Greece scored twice in eight minutes once they had the extra player. A side down to ten men has to protect the first ten minutes after the break.",
+      "directors": "Losing a player after 23 minutes cost Egypt the match, not the level of play: discipline is the gap to close before the knockout rounds."
+     }
+    },
+    {
+     "date": "Sunday 22 November",
+     "time": "18:00",
+     "home": "Qatar",
+     "away": "Egypt",
+     "venue": "Aspire Zone, Pitch 2",
+     "id": "egy-qat",
+     "score": "0-2",
+     "goals": [
+      {
+       "min": "2'",
+       "team": "Egypt",
+       "who": "Ahmed Safwat",
+       "how": "Captain's volley",
+       "type": "Open play",
+       "pid": "ahmed-safwat",
+       "apid": "ahmed-beshir",
+       "t": 18,
+       "s": 9,
+       "e": 27,
+       "stills": [
+        "egy-qat-1-1.jpg",
+        "egy-qat-1-2.jpg",
+        "egy-qat-1-3.jpg"
+       ]
+      },
+      {
+       "min": "33'",
+       "team": "Egypt",
+       "who": "Khaled Mokhtar",
+       "type": "Open play",
+       "pid": "khaled-mokhtar",
+       "apid": "ahmed-safwat",
+       "how": "Assist Ahmed Safwat",
+       "t": 71,
+       "s": 61,
+       "e": 80,
+       "stills": [
+        "egy-qat-2-1.jpg",
+        "egy-qat-2-2.jpg",
+        "egy-qat-2-3.jpg"
+       ]
+      }
+     ],
+     "story": "Captain Ahmed Safwat volleyed Egypt ahead inside two minutes and Khaled Mokhtar made it 2-0 after 33. Hosts Qatar pushed for a way back but could not break Egypt's back line. Safwat was named Player of the Match.",
+     "keyNumbers": [
+      [
+       "2'",
+       "Ahmed Safwat's opener"
+      ],
+      [
+       "0",
+       "goals conceded"
+      ],
+      [
+       "3",
+       "points, second in Group A"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "The captain set the tone",
+       "p": "Safwat scored inside two minutes and was named Player of the Match: the response the side needed after losing to Greece with ten men."
+      },
+      {
+       "h": "A clean sheet against the hosts",
+       "p": "Qatar had won their opener 2-0; Egypt kept them out for 90 minutes."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Greece beat Panama 2-1 and are through on six points. Egypt are second on three, level with Qatar, before Panama v Egypt on Wednesday 25 November."
+      }
+     ],
+     "scout": "Follow captain Ahmed Safwat and Khaled Mokhtar against Panama on 25 November: a win would put Egypt in the round of 32.",
+     "video": "https://www.youtube.com/watch?v=_4dZsVpoKbs",
+     "decisions": {
+      "scouts": "Captain Ahmed Safwat moved up: a goal inside two minutes and Player of the Match. Khaled Mokhtar is one to keep on the list.",
+      "coaches": "Egypt scored early and then defended the lead for almost 90 minutes. Opponents should expect a fast start and a compact back line after it.",
+      "directors": "A full clean sheet against the hosts, three days after a defeat with ten men: this squad recovers quickly, a quality to build on."
+     }
+    },
+    {
+     "date": "Wednesday 25 November",
+     "time": "17:30",
+     "home": "Panama",
+     "away": "Egypt",
+     "venue": "Aspire Zone, Pitch 3",
+     "id": "egy-pan",
+     "score": "1-4",
+     "goals": [
+      {
+       "min": "27'",
+       "team": "Egypt",
+       "who": "Youssef Abdullah",
+       "type": "Open play",
+       "pid": "youssef-abdullah",
+       "s": 23,
+       "t": 31,
+       "e": 41,
+       "stills": [
+        "egy-pan-1-1.jpg",
+        "egy-pan-1-2.jpg",
+        "egy-pan-1-3.jpg"
+       ]
+      },
+      {
+       "min": "47'",
+       "team": "Egypt",
+       "who": "Youssef Abdullah",
+       "type": "Open play",
+       "how": "Two minutes after the restart",
+       "pid": "youssef-abdullah",
+       "s": 42,
+       "t": 47,
+       "e": 57,
+       "stills": [
+        "egy-pan-2-1.jpg",
+        "egy-pan-2-2.jpg",
+        "egy-pan-2-3.jpg"
+       ]
+      },
+      {
+       "min": "50'",
+       "team": "Panama",
+       "who": "Thiago Chalmers",
+       "type": "Open play",
+       "s": 58,
+       "t": 67,
+       "e": 70,
+       "stills": [
+        "egy-pan-3-1.jpg",
+        "egy-pan-3-2.jpg",
+        "egy-pan-3-3.jpg"
+       ]
+      },
+      {
+       "min": "59'",
+       "team": "Egypt",
+       "who": "Khaled Mokhtar",
+       "type": "Open play",
+       "how": "His second goal in two matches",
+       "pid": "khaled-mokhtar",
+       "s": 76,
+       "t": 83,
+       "e": 90,
+       "stills": [
+        "egy-pan-4-1.jpg",
+        "egy-pan-4-2.jpg",
+        "egy-pan-4-3.jpg"
+       ]
+      },
+      {
+       "min": "77'",
+       "team": "Egypt",
+       "who": "Mohamed Gamal",
+       "type": "Penalty",
+       "pid": "mohamed-gamal",
+       "s": 94,
+       "t": 100,
+       "e": 106,
+       "stills": [
+        "egy-pan-5-1.jpg",
+        "egy-pan-5-2.jpg",
+        "egy-pan-5-3.jpg"
+       ]
+      }
+     ],
+     "story": "Youssef Abdullah scored either side of half-time, Khaled Mokhtar added a third and Mohamed Gamal converted a penalty as Egypt beat Panama 4-1. Egypt finish second in Group A and are through to the round of 32.",
+     "keyNumbers": [
+      [
+       "4",
+       "goals, Egypt's best return of the group"
+      ],
+      [
+       "2",
+       "goals for Youssef Abdullah"
+      ],
+      [
+       "6",
+       "points, second in Group A"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Abdullah's double",
+       "p": "Youssef Abdullah opened the scoring after 27 minutes and made it 2-0 two minutes after the restart."
+      },
+      {
+       "h": "A quick answer",
+       "p": "Thiago Chalmers pulled one back for Panama after 50 minutes. Khaled Mokhtar restored the two-goal lead after 59, his second goal in two matches, and Mohamed Gamal's penalty after 77 settled it."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Greece beat Qatar 4-1 and win Group A on nine points. Egypt finish second on six and are in the round of 32; the opponent is set when the group stage ends on 27 November."
+      }
+     ],
+     "scout": "Follow Youssef Abdullah and Khaled Mokhtar into the round of 32: they scored four of Egypt's six goals in the two wins.",
+     "decisions": {
+      "scouts": "Youssef Abdullah moved up with two goals, Khaled Mokhtar with his second in two matches. Still to check: both against a stronger side in the round of 32.",
+      "coaches": "Egypt answered Panama's goal nine minutes later and scored twice more. Conceding against Egypt does not slow them down.",
+      "directors": "Six goals from four scorers across two wins: Egypt's threat is shared, so the squad does not depend on one forward."
+     },
+     "video": "https://www.youtube.com/watch?v=75UMcqVkltM"
+    },
+    {
+     "date": "Tuesday 1 December",
+     "time": "18:00",
+     "home": "Egypt",
+     "away": "Colombia",
+     "venue": "Aspire Zone, Pitch 2",
+     "stage": "Round of 32",
+     "id": "egy-col",
+     "score": "1-2",
+     "story": "Colombia led after six minutes through Adrian Mosquera. Daniel Tamer equalised for Egypt after 55 minutes, but Samuel Martínez scored Colombia's winner after 82. Egypt are out after two group wins, over Qatar and Panama; Colombia meet Japan in the round of 16.",
+     "keyNumbers": [
+      [
+       "55'",
+       "Daniel Tamer's equaliser"
+      ],
+      [
+       "18",
+       "attempts on goal by Colombia, to Egypt's 6"
+      ],
+      [
+       "8",
+       "Egypt goals in four matches"
+      ]
+     ],
+     "goals": [
+      {
+       "min": "6'",
+       "team": "Colombia",
+       "who": "Adrian Mosquera",
+       "s": 10,
+       "t": 13,
+       "e": 25,
+       "stills": [
+        "egy-col-1-1.jpg",
+        "egy-col-1-2.jpg",
+        "egy-col-1-3.jpg"
+       ]
+      },
+      {
+       "min": "55'",
+       "team": "Egypt",
+       "who": "Daniel Tamer",
+       "pid": "daniel-tamer",
+       "s": 81,
+       "t": 86,
+       "e": 92,
+       "stills": [
+        "egy-col-2-1.jpg",
+        "egy-col-2-2.jpg",
+        "egy-col-2-3.jpg"
+       ]
+      },
+      {
+       "min": "82'",
+       "team": "Colombia",
+       "who": "Samuel Martínez",
+       "pid": "samuel-martinez",
+       "s": 93,
+       "t": 99,
+       "e": 103,
+       "stills": [
+        "egy-col-3-1.jpg",
+        "egy-col-3-2.jpg",
+        "egy-col-3-3.jpg"
+       ]
+      }
+     ],
+     "scout": "Egypt are out, but Daniel Tamer, Khaled Mokhtar and Youssef Abdullah stay on the board: follow them at club level from here.",
+     "video": "https://www.youtube.com/watch?v=Xz9XCLc1o8I"
+    }
+   ],
+   "close": "Egypt's campaign ends after 4 matches: 2 won, 0 drawn, 2 lost, with 8 goals scored and 5 conceded. They went out in the round of 32, losing 2-1 to Colombia. Top scorers: Khaled Mokhtar and Youssef Abdullah, with 2 goals each. Their players stay on our scout cards below."
+  },
+  {
+   "slug": "cote-divoire",
+   "name": "Côte d'Ivoire",
+   "code": "CIV",
+   "flag": "ci",
+   "group": "E",
+   "coach": "Bassiriki Diabaté",
+   "route": "Topped their U-17 AFCON group",
+   "squad": "Final 21 named: 3 goalkeepers, 7 defenders, 6 midfielders, 5 forwards",
+   "matches": [
+    {
+     "date": "Friday 20 November",
+     "time": "19:00",
+     "home": "Côte d'Ivoire",
+     "away": "Uzbekistan",
+     "venue": "Aspire Zone",
+     "id": "civ-uzb",
+     "score": "2-1",
+     "goals": [
+      {
+       "min": "7'",
+       "team": "Côte d'Ivoire",
+       "who": "Hubert Yao",
+       "how": "Captain's opener",
+       "type": "Open play",
+       "pid": "hubert-yao",
+       "t": 16,
+       "s": 9,
+       "e": 24,
+       "stills": [
+        "civ-uzb-1-1.jpg",
+        "civ-uzb-1-2.jpg",
+        "civ-uzb-1-3.jpg"
+       ]
+      },
+      {
+       "min": "51'",
+       "team": "Uzbekistan",
+       "who": "Muhammad Khakimov",
+       "type": "Open play",
+       "pid": "muhammad-khakimov",
+       "t": 60,
+       "s": 50,
+       "e": 70,
+       "stills": [
+        "civ-uzb-2-1.jpg",
+        "civ-uzb-2-2.jpg",
+        "civ-uzb-2-3.jpg"
+       ]
+      },
+      {
+       "min": "89'",
+       "team": "Côte d'Ivoire",
+       "who": "Abass Luc Diarrassouba",
+       "how": "Off the bench",
+       "type": "Open play",
+       "pid": "abass-diarrassouba",
+       "t": 88,
+       "s": 78,
+       "e": 98,
+       "stills": [
+        "civ-uzb-3-1.jpg",
+        "civ-uzb-3-2.jpg",
+        "civ-uzb-3-3.jpg"
+       ]
+      }
+     ],
+     "story": "Captain Hubert Yao put Côte d'Ivoire ahead after seven minutes. Uzbekistan levelled through Muhammad Khakimov six minutes after half-time, and substitute Abass Luc Diarrassouba won it a minute from time. Three points to open Group E.",
+     "keyNumbers": [
+      [
+       "7'",
+       "captain Hubert Yao's opener"
+      ],
+      [
+       "89'",
+       "the winner, from a substitute"
+      ],
+      [
+       "3",
+       "points from the opening match"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Captain sets the tone",
+       "p": "Hubert Yao scored inside the first ten minutes, the start a side wants against a well-organised Asian team."
+      },
+      {
+       "h": "The bench decided it",
+       "p": "Uzbekistan were level from the 51st minute. Abass Luc Diarrassouba, on as a substitute, scored the winner in the 89th minute."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Italy also won, 6-0 against Jamaica, so Italy v Côte d'Ivoire on 23 November is likely to decide first place in Group E."
+      }
+     ],
+     "scout": "Follow captain Hubert Yao and match-winner Abass Luc Diarrassouba against Italy on 23 November, the group's benchmark match.",
+     "video": "https://www.youtube.com/watch?v=PmA4T3ex-IM",
+     "decisions": {
+      "scouts": "Abass Luc Diarrassouba moved up: the winner off the bench in the 89th minute. Captain Hubert Yao opened the scoring. Check both against Jamaica on 26 November.",
+      "coaches": "Côte d'Ivoire scored early and late but conceded six minutes after the break: the restart is the moment to test them.",
+      "directors": "The match was decided by a substitute: the depth of the squad is part of its strength, not only the starting eleven."
+     }
+    },
+    {
+     "date": "Monday 23 November",
+     "time": "17:30",
+     "home": "Italy",
+     "away": "Côte d'Ivoire",
+     "venue": "Aspire Zone, Pitch 3",
+     "id": "civ-ita",
+     "score": "2-1",
+     "goals": [
+      {
+       "min": "28'",
+       "team": "Italy",
+       "who": "Francesco Gasparello",
+       "how": "Rebound",
+       "s": 26,
+       "t": 32,
+       "e": 48,
+       "stills": [
+        "civ-ita-1-1.jpg",
+        "civ-ita-1-2.jpg",
+        "civ-ita-1-3.jpg"
+       ]
+      },
+      {
+       "min": "70'",
+       "team": "Italy",
+       "who": "Francesco Olivieri",
+       "type": "Free kick",
+       "pid": "francesco-olivieri",
+       "s": 69,
+       "t": 76,
+       "e": 87,
+       "stills": [
+        "civ-ita-2-1.jpg",
+        "civ-ita-2-2.jpg",
+        "civ-ita-2-3.jpg"
+       ]
+      },
+      {
+       "min": "90+10'",
+       "team": "Côte d'Ivoire",
+       "who": "Harafat Diabaté",
+       "type": "Penalty",
+       "pid": "harafat-diabate",
+       "s": 99,
+       "t": 103,
+       "e": 106,
+       "stills": [
+        "civ-ita-3-1.jpg",
+        "civ-ita-3-2.jpg",
+        "civ-ita-3-3.jpg"
+       ]
+      }
+     ],
+     "story": "Côte d'Ivoire lost for the first time at the tournament. Italy scored from a first-half rebound by Francesco Gasparello and a second-half free kick by Francesco Olivieri. Harafat Diabaté scored a penalty in the tenth minute of added time, after an earlier penalty for Côte d'Ivoire was overturned by VAR.",
+     "keyNumbers": [
+      [
+       "7-3",
+       "shots on target, Italy v Côte d'Ivoire"
+      ],
+      [
+       "90+10'",
+       "Diabaté's penalty"
+      ],
+      [
+       "3",
+       "points from two matches"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Italy's quality on the ball",
+       "p": "Italy had seven shots on target to three and scored from a rebound and a set piece. Côte d'Ivoire stayed in the match but could not turn pressure into a goal until the last minute."
+      },
+      {
+       "h": "Still fighting at the end",
+       "p": "A first penalty was overturned by VAR; Côte d'Ivoire kept going and Harafat Diabaté scored the second one in the 100th minute. The same late spirit won the opener against Uzbekistan."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Italy are through to the round of 32. Côte d'Ivoire have three points, level with Uzbekistan, before Jamaica on 26 November; a win takes them to six."
+      }
+     ],
+     "scout": "Follow captain Hubert Yao and Harafat Diabaté against Jamaica on 26 November, the match that decides Côte d'Ivoire's place in the round of 32.",
+     "video": "https://www.youtube.com/watch?v=7MFwvcGAzr4",
+     "decisions": {
+      "scouts": "Harafat Diabaté moved up: he scored a penalty in the 100th minute after a first one was overturned. Still to check: Côte d'Ivoire's attack in open play, against Jamaica on 26 November.",
+      "coaches": "Italy scored from a rebound and a free kick and had seven shots on target to three. Second balls and set pieces are where Côte d'Ivoire can be hurt.",
+      "directors": "Against a top European side the gap was in front of goal: three shots on target to Italy's seven. Chance creation is the area to measure in the knockout rounds."
+     }
+    },
+    {
+     "date": "Thursday 26 November",
+     "time": "17:00",
+     "home": "Jamaica",
+     "away": "Côte d'Ivoire",
+     "venue": "Aspire Zone, Pitch 1",
+     "id": "civ-jam",
+     "score": "1-3",
+     "goals": [
+      {
+       "min": "27'",
+       "team": "Côte d'Ivoire",
+       "who": "Abdoul Doumbia",
+       "pid": "abdoul-doumbia",
+       "s": 46,
+       "t": 52,
+       "e": 56,
+       "stills": [
+        "civ-jam-1-1.jpg",
+        "civ-jam-1-2.jpg",
+        "civ-jam-1-3.jpg"
+       ]
+      },
+      {
+       "min": "44'",
+       "team": "Côte d'Ivoire",
+       "who": "Koudougnon Drebo",
+       "pid": "koudougnon-drebo",
+       "s": 57,
+       "t": 63,
+       "e": 70,
+       "stills": [
+        "civ-jam-2-1.jpg",
+        "civ-jam-2-2.jpg",
+        "civ-jam-2-3.jpg"
+       ]
+      },
+      {
+       "min": "45+6'",
+       "team": "Côte d'Ivoire",
+       "who": "Koudougnon Drebo",
+       "how": "His second, in the sixth minute of first-half added time",
+       "pid": "koudougnon-drebo",
+       "s": 71,
+       "t": 75,
+       "e": 80,
+       "stills": [
+        "civ-jam-3-1.jpg",
+        "civ-jam-3-2.jpg",
+        "civ-jam-3-3.jpg"
+       ]
+      },
+      {
+       "min": "47'",
+       "team": "Jamaica",
+       "who": "Jamone Lyle",
+       "s": 83,
+       "t": 88,
+       "e": 98,
+       "stills": [
+        "civ-jam-4-1.jpg",
+        "civ-jam-4-2.jpg",
+        "civ-jam-4-3.jpg"
+       ]
+      }
+     ],
+     "story": "Abdoul Doumbia opened the scoring after 27 minutes and Koudougnon Drebo, Player of the Match, scored twice before half-time as Côte d'Ivoire beat Jamaica 3-1. Second in Group E on six points, they are through to the round of 32.",
+     "keyNumbers": [
+      [
+       "3",
+       "goals before half-time"
+      ],
+      [
+       "2",
+       "goals for Koudougnon Drebo, Player of the Match"
+      ],
+      [
+       "6",
+       "points, second in Group E"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Three goals before the break",
+       "p": "Doumbia scored after 27 minutes; Drebo added the second after 44 and the third in the sixth minute of first-half added time."
+      },
+      {
+       "h": "Jamaica's answer",
+       "p": "Jamone Lyle pulled one back two minutes after the restart. Côte d'Ivoire conceded nothing more."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Italy win Group E on nine points. Côte d'Ivoire finish second on six and are in the round of 32; the opponent is set when the group stage ends on 27 November."
+      }
+     ],
+     "scout": "Follow Koudougnon Drebo into the round of 32: two goals and Player of the Match in the match that decided Côte d'Ivoire's place.",
+     "decisions": {
+      "scouts": "Koudougnon Drebo moved up with two goals and Player of the Match; Abdoul Doumbia scored his first of the tournament. Still to check: both against a stronger side in the round of 32.",
+      "coaches": "Côte d'Ivoire scored three times before half-time and held the lead after Jamaica scored early in the second half.",
+      "directors": "Six goals from five scorers in the group: Côte d'Ivoire's threat is shared across the side."
+     },
+     "video": "https://www.youtube.com/watch?v=z2IkFZeVkUY"
+    },
+    {
+     "date": "Monday 30 November",
+     "time": "17:30",
+     "home": "Republic of Ireland",
+     "away": "Côte d'Ivoire",
+     "venue": "Aspire Zone, Pitch 3",
+     "stage": "Round of 32",
+     "id": "civ-irl",
+     "score": "0-0",
+     "pens": "4-2",
+     "goals": [],
+     "story": "Côte d'Ivoire had most of the ball against Republic of Ireland but could not score, and Bassirou Cissé hit the crossbar after 68 minutes. Ireland goalkeeper Darragh Brunton saved two penalties in the shoot-out, which Ireland won 4-2. Côte d'Ivoire go out in the round of 32.",
+     "keyNumbers": [
+      [
+       "62%",
+       "possession for Côte d'Ivoire"
+      ],
+      [
+       "21",
+       "attempts, one on target"
+      ],
+      [
+       "2",
+       "penalties saved by Ireland's goalkeeper"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "The ball, not the goal",
+       "p": "Côte d'Ivoire had 62% of the ball and 21 attempts, but only one was on target. Bassirou Cissé's effort from a corner hit the crossbar after 68 minutes."
+      },
+      {
+       "h": "Settled by the shoot-out",
+       "p": "Ireland goalkeeper Darragh Brunton saved two of Côte d'Ivoire's penalties, and Ireland won the shoot-out 4-2."
+      },
+      {
+       "h": "What it means",
+       "p": "Côte d'Ivoire leave after two group wins, over Uzbekistan and Jamaica, and five goals. Ireland play Spain in the round of 16."
+      }
+     ],
+     "scout": "Côte d'Ivoire's tournament is over; follow their players at club level, led by Koudougnon Drebo (two goals, Player of the Match against Jamaica), captain Hubert Yao and Abass Luc Diarrassouba.",
+     "decisions": {
+      "scouts": "Koudougnon Drebo, Hubert Yao and Abass Luc Diarrassouba scored the goals that took Côte d'Ivoire through the group: follow them at club level from here.",
+      "coaches": "21 attempts and one on target: Côte d'Ivoire created the volume but not the quality of chance.",
+      "directors": "A team that controlled a knockout match for 90 minutes and lost it on penalties. Finishing is the gap to work on."
+     },
+     "video": "https://www.youtube.com/watch?v=1fgYaNNS83s",
+     "moments": [
+      {
+       "min": "7'",
+       "team": "Côte d'Ivoire",
+       "who": "Save by Côte d'Ivoire's goalkeeper",
+       "how": "Ireland's close-range header kept out",
+       "s": 14,
+       "e": 24,
+       "stills": [
+        "civ-irl-1-1.jpg",
+        "civ-irl-1-2.jpg",
+        "civ-irl-1-3.jpg"
+       ]
+      },
+      {
+       "min": "8'",
+       "team": "Republic of Ireland",
+       "who": "Save by Ireland's goalkeeper",
+       "how": "Côte d'Ivoire's near-post chance after a run down the flank, blocked",
+       "s": 24,
+       "e": 41,
+       "stills": [
+        "civ-irl-2-1.jpg",
+        "civ-irl-2-2.jpg",
+        "civ-irl-2-3.jpg"
+       ]
+      },
+      {
+       "min": "24'",
+       "team": "Côte d'Ivoire",
+       "who": "Côte d'Ivoire chance goes wide",
+       "how": "A Côte d'Ivoire break ends with a shot off target",
+       "s": 41,
+       "e": 47,
+       "stills": [
+        "civ-irl-3-1.jpg",
+        "civ-irl-3-2.jpg",
+        "civ-irl-3-3.jpg"
+       ]
+      },
+      {
+       "min": "42'",
+       "team": "Republic of Ireland",
+       "who": "Goalmouth scramble cleared by Ireland",
+       "how": "Côte d'Ivoire's pressure before half-time, kept out on the line",
+       "s": 47,
+       "e": 56,
+       "stills": [
+        "civ-irl-4-1.jpg",
+        "civ-irl-4-2.jpg",
+        "civ-irl-4-3.jpg"
+       ]
+      }
+     ]
+    }
+   ],
+   "close": "Côte d'Ivoire's campaign ends after 4 matches: 2 won, 0 drawn, 2 lost, with 6 goals scored and 4 conceded. They went out in the round of 32, drawing 0-0 with the Republic of Ireland and losing 4-2 on penalties. Top scorer: Koudougnon Drebo with 2 goals. Their players stay on our scout cards below."
+  },
+  {
+   "slug": "senegal",
+   "name": "Senegal",
+   "code": "SEN",
+   "flag": "sn",
+   "group": "F",
+   "coach": "Lamine Sané",
+   "route": "U-17 AFCON quarter-finalist",
+   "squad": "Final 21 named 11 November",
+   "matches": [
+    {
+     "date": "Friday 20 November",
+     "time": "18:30",
+     "home": "Senegal",
+     "away": "Croatia",
+     "venue": "Aspire Zone",
+     "id": "sen-cro",
+     "score": "1-1",
+     "goals": [
+      {
+       "min": "8'",
+       "team": "Croatia",
+       "who": "Luka Bartolović",
+       "how": "Assist Jona Benkotić",
+       "type": "Open play",
+       "apid": "jona-benkotic",
+       "t": 22,
+       "s": 12,
+       "e": 32,
+       "stills": [
+        "sen-cro-1-1.jpg",
+        "sen-cro-1-2.jpg",
+        "sen-cro-1-3.jpg"
+       ]
+      },
+      {
+       "min": "45'",
+       "team": "Senegal",
+       "who": "Sega Mbodji",
+       "how": "Assist Emile Sadio",
+       "type": "Open play",
+       "pid": "sega-mbodji",
+       "apid": "e-sadio",
+       "t": 64,
+       "s": 54,
+       "e": 74,
+       "stills": [
+        "sen-cro-2-1.jpg",
+        "sen-cro-2-2.jpg",
+        "sen-cro-2-3.jpg"
+       ]
+      }
+     ],
+     "story": "Croatia scored after eight minutes and Senegal went down to ten men three minutes before half-time, when a player was sent off for a last-man foul. Senegal still equalised before the break through Sega Mbodji and held 1-1 for the whole second half.",
+     "keyNumbers": [
+      [
+       "10",
+       "men for the whole second half"
+      ],
+      [
+       "45'",
+       "Mbodji's equaliser, seconds before half-time"
+      ],
+      [
+       "1",
+       "point from a group opener against a European side"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Character under pressure",
+       "p": "Behind early and a man down before half-time, Senegal found an equaliser almost immediately and then kept Croatia out for 45 minutes with ten players. That says as much about the group's organisation as its talent."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "A point against Croatia, the group's main European test, leaves Senegal in control: Cuba and Tajikistan remain, and the eight best third-placed teams also reach the round of 32."
+      }
+     ],
+     "scout": "Sega Mbodji is the name to follow against Cuba on 23 November: he scored the goal that saved a point with ten men.",
+     "video": "https://www.youtube.com/watch?v=DtXtQjuiWUs",
+     "decisions": {
+      "scouts": "Sega Mbodji moved up: the equaliser before half-time with Senegal about to play the second half a man down.",
+      "coaches": "Senegal held Croatia for 45 minutes with ten men. Opponents should not expect a team that falls apart when it goes behind.",
+      "directors": "An equaliser and a clean second half with ten players against a European side: the squad's organisation is as strong as its talent."
+     }
+    },
+    {
+     "date": "Monday 23 November",
+     "time": "16:30",
+     "home": "Senegal",
+     "away": "Cuba",
+     "venue": "Aspire Zone, Pitch 5",
+     "id": "sen-cub",
+     "score": "9-0",
+     "goals": [
+      {
+       "min": "7'",
+       "team": "Senegal",
+       "who": "Ibrahima Dione",
+       "how": "The opener",
+       "pid": "ibrahima-dione",
+       "t": 14,
+       "s": 9,
+       "e": 18,
+       "stills": [
+        "sen-cub-1-1.jpg",
+        "sen-cub-1-2.jpg",
+        "sen-cub-1-3.jpg"
+       ],
+       "apid": "sidy-barhama-ndiaye"
+      },
+      {
+       "min": "14'",
+       "team": "Senegal",
+       "who": "Mouhamed Faye",
+       "how": "On his first start of the tournament",
+       "pid": "mouhamed-faye",
+       "t": 26,
+       "s": 18,
+       "e": 35,
+       "stills": [
+        "sen-cub-2-1.jpg",
+        "sen-cub-2-2.jpg",
+        "sen-cub-2-3.jpg"
+       ]
+      },
+      {
+       "min": "21'",
+       "team": "Senegal",
+       "who": "Sidy Barhama Ndiaye",
+       "pid": "sidy-barhama-ndiaye",
+       "t": 43,
+       "s": 35,
+       "e": 46,
+       "stills": [
+        "sen-cub-3-1.jpg",
+        "sen-cub-3-2.jpg",
+        "sen-cub-3-3.jpg"
+       ]
+      },
+      {
+       "min": "24'",
+       "team": "Senegal",
+       "who": "Sega Mbodji",
+       "pid": "sega-mbodji",
+       "t": 54,
+       "s": 46,
+       "e": 57,
+       "stills": [
+        "sen-cub-4-1.jpg",
+        "sen-cub-4-2.jpg",
+        "sen-cub-4-3.jpg"
+       ]
+      },
+      {
+       "min": "34'",
+       "team": "Senegal",
+       "who": "Ibrahima Dione",
+       "how": "His second, for 5-0 before half-time",
+       "pid": "ibrahima-dione",
+       "t": 64,
+       "s": 57,
+       "e": 68,
+       "stills": [
+        "sen-cub-5-1.jpg",
+        "sen-cub-5-2.jpg",
+        "sen-cub-5-3.jpg"
+       ]
+      },
+      {
+       "min": "49'",
+       "team": "Senegal",
+       "who": "Ibrahima Konté",
+       "how": "Player of the Match; the pick of the day's goals",
+       "pid": "ibrahima-konte",
+       "t": 74,
+       "s": 68,
+       "e": 77,
+       "stills": [
+        "sen-cub-6-1.jpg",
+        "sen-cub-6-2.jpg",
+        "sen-cub-6-3.jpg"
+       ]
+      },
+      {
+       "min": "55'",
+       "team": "Senegal",
+       "who": "Sega Mbodji",
+       "how": "His second",
+       "pid": "sega-mbodji",
+       "t": 82,
+       "s": 77,
+       "e": 86,
+       "stills": [
+        "sen-cub-7-1.jpg",
+        "sen-cub-7-2.jpg",
+        "sen-cub-7-3.jpg"
+       ],
+       "apid": "jerome-albis"
+      },
+      {
+       "min": "65'",
+       "team": "Senegal",
+       "who": "El Hadji Sow",
+       "pid": "el-hadji-sow",
+       "t": 90,
+       "s": 86,
+       "e": 96,
+       "stills": [
+        "sen-cub-8-1.jpg",
+        "sen-cub-8-2.jpg",
+        "sen-cub-8-3.jpg"
+       ]
+      },
+      {
+       "min": "72'",
+       "team": "Senegal",
+       "who": "Maurice Biaye",
+       "pid": "maurice-biaye",
+       "t": 104,
+       "s": 96,
+       "e": 112,
+       "stills": [
+        "sen-cub-9-1.jpg",
+        "sen-cub-9-2.jpg",
+        "sen-cub-9-3.jpg"
+       ]
+      }
+     ],
+     "story": "Senegal led 5-0 at half-time and won 9-0, the biggest win in their U-17 World Cup history. Seven different players scored, Ibrahima Dione and Sega Mbodji twice each, and Ibrahima Konté was Player of the Match. Senegal go top of Group F on goal difference ahead of Croatia.",
+     "keyNumbers": [
+      [
+       "9-0",
+       "Senegal's biggest U-17 World Cup win"
+      ],
+      [
+       "5-0",
+       "at half-time"
+      ],
+      [
+       "7",
+       "different scorers"
+      ],
+      [
+       "27-7",
+       "attempts at goal, 13 of Senegal's on target"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Settled inside the first half hour",
+       "p": "Goals at 7, 14, 21 and 24 minutes put the match away early, and Dione's second made it 5-0 at the break. Senegal kept pressing after half-time and scored four more."
+      },
+      {
+       "h": "Goals from seven players",
+       "p": "Dione and Mbodji scored twice each, Mouhamed Faye scored on his first start and Ibrahima Konté added the pick of the day's goals. Clubs get a wide pool to follow, not one striker."
+      },
+      {
+       "h": "Read it against the opponent",
+       "p": "Cuba have lost both matches and are out. The Tajikistan match on 26 November is the truer test of this attack against an organised defence."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Senegal and Croatia both have four points; Senegal lead on goal difference, +9 to +4. With the group likely to be decided on goal difference, today's margin could be worth first place."
+      }
+     ],
+     "scout": "Follow Ibrahima Konté, Player of the Match, and two-goal Ibrahima Dione against Tajikistan on 26 November, the match that settles Group F.",
+     "video": "https://www.youtube.com/watch?v=iTGlNKLLo_8",
+     "decisions": {
+      "scouts": "Ibrahima Konté (Player of the Match), Ibrahima Dione and Sega Mbodji moved up. Still to check: the same attack against Tajikistan's organised defence on 26 November.",
+      "coaches": "Four goals in the first 24 minutes and 13 shots on target: Senegal punish a slow start. Read the margin against an opponent that lost both its matches.",
+      "directors": "Seven different scorers in one match: Senegal's pool of attacking players is wide, which matters for the knockout rounds and beyond."
+     }
+    },
+    {
+     "date": "Thursday 26 November",
+     "time": "19:00",
+     "home": "Tajikistan",
+     "away": "Senegal",
+     "venue": "Aspire Zone",
+     "id": "sen-tjk",
+     "score": "1-1",
+     "goals": [
+      {
+       "min": "37'",
+       "team": "Senegal",
+       "who": "Sidy Barhama Ndiaye",
+       "how": "His second goal in two matches",
+       "pid": "sidy-barhama-ndiaye",
+       "s": 35,
+       "t": 41,
+       "e": 55,
+       "stills": [
+        "sen-tjk-1-1.jpg",
+        "sen-tjk-1-2.jpg",
+        "sen-tjk-1-3.jpg"
+       ]
+      },
+      {
+       "min": "60'",
+       "team": "Tajikistan",
+       "who": "Mehrubon Odilzoda",
+       "type": "Penalty",
+       "s": 59,
+       "t": 68,
+       "e": 80,
+       "stills": [
+        "sen-tjk-2-1.jpg",
+        "sen-tjk-2-2.jpg",
+        "sen-tjk-2-3.jpg"
+       ]
+      }
+     ],
+     "story": "Sidy Barhama Ndiaye put Senegal ahead after 37 minutes, his second goal in two matches. Tajikistan levelled from the penalty spot after 60 minutes and Senegal played the last 20 minutes with ten men. Senegal finish second in Group F on five points and are through to the round of 32.",
+     "keyNumbers": [
+      [
+       "2",
+       "goals in two matches for Sidy Barhama Ndiaye"
+      ],
+      [
+       "10",
+       "men for the last 20 minutes"
+      ],
+      [
+       "5",
+       "points, second in Group F"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Ndiaye again",
+       "p": "Sidy Barhama Ndiaye opened the scoring after 37 minutes, three days after scoring Senegal's third against Cuba."
+      },
+      {
+       "h": "Held with ten men",
+       "p": "Mehrubon Odilzoda scored a penalty for Tajikistan after 60 minutes. Ibrahima Konté was sent off after 70 and Senegal kept the point with ten men."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Croatia beat Cuba 7-0 and win Group F on seven points. Senegal finish second on five, unbeaten, and are in the round of 32; the opponent is set when the group stage ends on 27 November."
+      }
+     ],
+     "scout": "Follow Sidy Barhama Ndiaye into the round of 32: goals in each of Senegal's last two matches.",
+     "decisions": {
+      "scouts": "Sidy Barhama Ndiaye moved up with his second goal in two matches. Still to check: whether Ibrahima Konté is available for the round of 32 after his red card.",
+      "coaches": "Senegal led at half-time, conceded a penalty after 60 minutes and finished with ten men, and kept the point that took them through.",
+      "directors": "Unbeaten in the group, with 11 goals in three matches: Senegal reach the knockout rounds with goals from across the squad."
+     },
+     "video": "https://www.youtube.com/watch?v=A1bKwah986Q"
+    },
+    {
+     "date": "Tuesday 1 December",
+     "time": "15:30",
+     "home": "Australia",
+     "away": "Senegal",
+     "venue": "Aspire Zone, Pitch 4",
+     "stage": "Round of 32",
+     "id": "sen-aus",
+     "score": "0-2",
+     "story": "Goalless at half-time, Senegal scored twice in six minutes: Sega Mbodji after 69 minutes and Ibrahima Dione after 75. Australia did not score, and Senegal meet Greece in the round of 16 on Friday 4 December.",
+     "keyNumbers": [
+      [
+       "2",
+       "goals in six minutes"
+      ],
+      [
+       "16",
+       "attempts on goal by Senegal, to Australia's 12"
+      ],
+      [
+       "4",
+       "matches unbeaten"
+      ]
+     ],
+     "goals": [
+      {
+       "min": "69'",
+       "team": "Senegal",
+       "who": "Sega Mbodji",
+       "pid": "sega-mbodji",
+       "s": 56,
+       "t": 62,
+       "e": 74,
+       "stills": [
+        "sen-aus-1-1.jpg",
+        "sen-aus-1-2.jpg",
+        "sen-aus-1-3.jpg"
+       ]
+      },
+      {
+       "min": "75'",
+       "team": "Senegal",
+       "who": "Ibrahima Dione",
+       "pid": "ibrahima-dione",
+       "s": 78,
+       "t": 85,
+       "e": 94,
+       "stills": [
+        "sen-aus-2-1.jpg",
+        "sen-aus-2-2.jpg",
+        "sen-aus-2-3.jpg"
+       ]
+      }
+     ],
+     "scout": "Sega Mbodji and Ibrahima Dione scored again: follow both against Greece on 4 December.",
+     "video": "https://www.youtube.com/watch?v=GSZemW4tfwk"
+    },
+    {
+     "date": "Friday 4 December",
+     "time": "17:00",
+     "home": "Greece",
+     "away": "Senegal",
+     "venue": "Aspire Zone, Pitch 5",
+     "stage": "Round of 16",
+     "id": "sen-gre",
+     "score": "0-1",
+     "goals": [
+      {
+       "min": "18'",
+       "team": "Senegal",
+       "who": "Sega Mbodji",
+       "type": "Open play",
+       "how": "Scored from Mouhamed Faye's long pass",
+       "pid": "sega-mbodji",
+       "apid": "mouhamed-faye",
+       "s": 22,
+       "t": 27,
+       "e": 32,
+       "stills": [
+        "sen-gre-1-1.jpg",
+        "sen-gre-1-2.jpg",
+        "sen-gre-1-3.jpg"
+       ]
+      }
+     ],
+     "story": "Sega Mbodji scored the only goal after 18 minutes, from Mouhamed Faye's long pass. Greece's Konstantinos Souvlatzis was sent off two minutes after half-time for a second yellow card, and Senegal saw the game out. It is Senegal's first U-17 World Cup quarter-final; they meet Mali on Monday 7 December.",
+     "keyNumbers": [
+      [
+       "1st",
+       "U-17 World Cup quarter-final for Senegal"
+      ],
+      [
+       "5",
+       "goals for Sega Mbodji at the tournament"
+      ],
+      [
+       "5",
+       "matches unbeaten"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "One goal decides it",
+       "p": "Mouhamed Faye's long pass found Sega Mbodji, who scored after 18 minutes: his fifth goal of the tournament."
+      },
+      {
+       "h": "Greece down to ten",
+       "p": "Konstantinos Souvlatzis, who scored twice against Qatar in the group, was sent off for a second yellow card after 47 minutes."
+      },
+      {
+       "h": "A third clean sheet",
+       "p": "Senegal kept Greece out for 90 minutes, their third clean sheet in five matches after Cuba and Australia."
+      },
+      {
+       "h": "What it means",
+       "p": "Senegal go further than at any previous U-17 World Cup, after round of 16 exits in 2019, 2023 and 2025. Mali are next on Monday 7 December."
+      }
+     ],
+     "scout": "Follow Sega Mbodji against Mali on 7 December: five goals in five matches, including the winner that took Senegal to their first U-17 World Cup quarter-final.",
+     "decisions": {
+      "scouts": "Sega Mbodji is the forward to follow from this squad; Mouhamed Faye now has a goal and an assist.",
+      "coaches": "An early goal from a long pass, then control against ten men for the whole second half.",
+      "directors": "A first quarter-final for Senegal at this level, with five matches unbeaten and three clean sheets."
+     },
+     "video": "https://www.youtube.com/watch?v=wacnKu8wiHM"
+    },
+    {
+     "date": "Monday 7 December",
+     "time": "18:00",
+     "home": "Mali",
+     "away": "Senegal",
+     "venue": "Aspire Zone",
+     "stage": "Quarter-final",
+     "id": "mli-sen",
+     "video": "https://www.youtube.com/watch?v=mv5f9Cgh7fE",
+     "score": "2-2",
+     "pens": "5-6",
+     "goals": [
+      {
+       "min": "13'",
+       "team": "Mali",
+       "who": "Djigui Koïta",
+       "type": "Free kick",
+       "how": "Scored from a free kick two minutes after Senegal went down to ten men",
+       "pid": "djigui-koita",
+       "s": 33,
+       "t": 35,
+       "e": 45,
+       "stills": [
+        "mli-sen-1-1.jpg",
+        "mli-sen-1-2.jpg",
+        "mli-sen-1-3.jpg"
+       ]
+      },
+      {
+       "min": "40'",
+       "team": "Mali",
+       "who": "Issiaka Koné",
+       "type": "Open play",
+       "how": "Doubled Mali's lead five minutes before half-time",
+       "pid": "issiaka-kone",
+       "s": 46,
+       "t": 53,
+       "e": 57,
+       "stills": [
+        "mli-sen-2-1.jpg",
+        "mli-sen-2-2.jpg",
+        "mli-sen-2-3.jpg"
+       ]
+      },
+      {
+       "min": "46'",
+       "team": "Senegal",
+       "who": "Sega Mbodji",
+       "type": "Open play",
+       "how": "Pulled one back a minute after the restart",
+       "pid": "sega-mbodji",
+       "s": 60,
+       "t": 67,
+       "e": 72,
+       "stills": [
+        "mli-sen-3-1.jpg",
+        "mli-sen-3-2.jpg",
+        "mli-sen-3-3.jpg"
+       ]
+      },
+      {
+       "min": "90+5'",
+       "team": "Senegal",
+       "who": "Sega Mbodji",
+       "type": "Penalty",
+       "how": "Equalised from the penalty spot after a VAR review, five minutes into added time",
+       "pid": "sega-mbodji",
+       "s": 80,
+       "t": 89,
+       "e": 94,
+       "stills": [
+        "mli-sen-4-1.jpg",
+        "mli-sen-4-2.jpg",
+        "mli-sen-4-3.jpg"
+       ]
+      }
+     ],
+     "story": "Senegal played almost 80 minutes with ten men after Cheikh Dieng was sent off after 11 minutes, following a VAR review. Mali led 2-0 at half-time through Djigui Koïta's free kick after 13 minutes and Issiaka Koné's goal after 40. Sega Mbodji pulled one back a minute after the restart and equalised from the penalty spot five minutes into added time. Senegal scored all six of their penalties: Assane Sarr saved Mali's sixth and Jérome Albis scored the winning kick. Senegal reach their first U-17 World Cup semi-final and meet Spain on Thursday 10 December.",
+     "keyNumbers": [
+      [
+       "7",
+       "goals for Sega Mbodji at the tournament"
+      ],
+      [
+       "6 of 6",
+       "penalties scored by Senegal in the shoot-out"
+      ],
+      [
+       "1st",
+       "U-17 World Cup semi-final for Senegal"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Ten men from the 11th minute",
+       "p": "Cheikh Dieng's red card, confirmed after a VAR review, left Senegal a man short for almost 80 minutes. Djigui Koïta punished it at once with a free kick after 13 minutes."
+      },
+      {
+       "h": "Mali in control at half-time",
+       "p": "Issiaka Koné made it 2-0 after 40 minutes, and Mali went in at half-time with a two-goal lead and an extra man."
+      },
+      {
+       "h": "Mbodji brings Senegal back",
+       "p": "Sega Mbodji scored a minute after the restart and again from the spot five minutes into added time: seven goals at the tournament."
+      },
+      {
+       "h": "What it means",
+       "p": "Senegal scored all six penalties to reach the semi-finals for the first time, and meet Spain on Thursday 10 December. Mali go out after five straight wins, beaten only in the shoot-out."
+      }
+     ],
+     "scout": "Follow Sega Mbodji against Spain on 10 December: seven goals in Qatar, including the two that took ten-man Senegal to a shoot-out. Assane Sarr made the save that sent them through.",
+     "decisions": {
+      "scouts": "Sega Mbodji is the finisher to follow; goalkeeper Assane Sarr made the save that settled the shoot-out.",
+      "coaches": "Down to ten after 11 minutes and 2-0 behind at half-time, Senegal scored straight after the restart and kept pushing until the added-time penalty.",
+      "directors": "A first U-17 World Cup semi-final for Senegal. Mali leave after five straight wins and a shoot-out defeat."
+     }
+    },
+    {
+     "id": "esp-sen",
+     "date": "Thursday 10 December",
+     "time": "16:00",
+     "home": "Spain",
+     "away": "Senegal",
+     "venue": "Aspire Zone, Pitch 7",
+     "stage": "Semi-final",
+     "score": "0-0",
+     "pens": "4-2",
+     "video": "https://www.youtube.com/watch?v=4Q4eWpzt8Vo",
+     "goals": [],
+     "story": "Senegal held Spain to 0-0 for 90 minutes and played the last 18 with ten men after Ibrahima Dione was sent off after 72 minutes, following a VAR review. Assane Sarr came on in goal for Baba Camara in added time and at once kept out Roberto Tomás from close range. Spain scored all four of their penalties; Cheikh Thior and El Hadji Sow scored for Senegal, Guille Ponce saved from Emile Sadio and Jérome Albis hit the crossbar. Senegal play France for third place on Sunday 13 December.",
+     "keyNumbers": [
+      [
+       "0",
+       "goals conceded by Senegal in 90 minutes against Spain"
+      ],
+      [
+       "18",
+       "minutes with ten men after the red card"
+      ],
+      [
+       "7",
+       "matches unbeaten in normal time for Senegal"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Spain kept out for 90 minutes",
+       "p": "Spain pressed for most of the match, but Senegal's defence held for the full 90 minutes and the semi-final stayed goalless."
+      },
+      {
+       "h": "Ten men again",
+       "p": "Ibrahima Dione was sent off after 72 minutes following a VAR review: for the second knockout match in a row, Senegal finished a man short."
+      },
+      {
+       "h": "The goalkeeper change",
+       "p": "Assane Sarr, who saved the decisive penalty against Mali, came on in added time and kept out Roberto Tomás from close range straight away."
+      },
+      {
+       "h": "What it means",
+       "p": "Spain won the shoot-out 4-2 and meet Italy in the final. Senegal, beaten only on penalties, play France for third place on Sunday 13 December."
+      }
+     ],
+     "scout": "Follow Assane Sarr and Sega Mbodji in the third-place match against France on 13 December: Sarr's goalkeeping and Senegal's defence held Spain to 0-0 with ten men.",
+     "decisions": {
+      "scouts": "Assane Sarr came on for the final minutes and made a close-range save at once; Senegal's back line kept a clean sheet against Spain over 90 minutes.",
+      "coaches": "Senegal defended deep and stayed compact with ten men for the last 18 minutes, then changed goalkeeper for the shoot-out.",
+      "directors": "Senegal's best U-17 World Cup run: a first semi-final, unbeaten in normal time across seven matches, with a medal still to play for."
+     },
+     "moments": [
+      {
+       "min": "58'",
+       "team": "Spain",
+       "who": "Baba Camara",
+       "how": "Spain get in behind the Senegal defence; Baba Camara goes to ground and the chance comes to nothing",
+       "s": 27,
+       "e": 32,
+       "stills": [
+        "esp-sen-1-1.jpg",
+        "esp-sen-1-2.jpg",
+        "esp-sen-1-3.jpg"
+       ]
+      },
+      {
+       "min": "72'",
+       "team": "Senegal",
+       "who": "Ibrahima Dione",
+       "how": "Sent off after a video review: Senegal play the last 18 minutes with ten men",
+       "s": 33,
+       "e": 49,
+       "stills": [
+        "esp-sen-2-1.jpg",
+        "esp-sen-2-2.jpg",
+        "esp-sen-2-3.jpg"
+       ]
+      },
+      {
+       "min": "75'",
+       "team": "Spain",
+       "who": "Baba Camara",
+       "how": "Spain's number 3 works his way into the box; Baba Camara and the Senegal defence smother the chance",
+       "s": 59,
+       "e": 67,
+       "stills": [
+        "esp-sen-3-1.jpg",
+        "esp-sen-3-2.jpg",
+        "esp-sen-3-3.jpg"
+       ]
+      },
+      {
+       "min": "90+5'",
+       "team": "Spain",
+       "who": "Senegal's defence",
+       "how": "Two scrambles in the Senegal box in added time; neither goes in, and the semi-final goes to penalties",
+       "s": 82,
+       "e": 92,
+       "stills": [
+        "esp-sen-4-1.jpg",
+        "esp-sen-4-2.jpg",
+        "esp-sen-4-3.jpg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sen-fra",
+     "date": "Sunday 13 December",
+     "time": "15:30",
+     "home": "Senegal",
+     "away": "France",
+     "venue": "Aspire Zone, Pitch 2",
+     "stage": "Third-place match",
+     "score": "1-0",
+     "video": "https://www.youtube.com/watch?v=EjgtXoKEvKs",
+     "goals": [
+      {
+       "min": "50'",
+       "team": "Senegal",
+       "who": "Sega Mbodji",
+       "type": "Open play",
+       "how": "Placed shot past the goalkeeper",
+       "pid": "sega-mbodji",
+       "s": 37,
+       "t": 46,
+       "e": 59,
+       "stills": [
+        "sen-fra-1-1.jpg",
+        "sen-fra-1-2.jpg",
+        "sen-fra-1-3.jpg"
+       ]
+      }
+     ],
+     "story": "Sega Mbodji scored the only goal after 50 minutes, his eighth of the tournament, and Senegal beat France 1-0 to win the third-place match. France's substitute Loan Merrifield hit the crossbar with a left-footed shot, and Pape Gueye put a Senegal penalty over the bar in added time. It is Senegal's first medal at a U-17 World Cup and their best finish.",
+     "keyNumbers": [
+      [
+       "1st",
+       "U-17 World Cup medal for Senegal"
+      ],
+      [
+       "8",
+       "goals for Sega Mbodji in eight matches"
+      ],
+      [
+       "5",
+       "clean sheets in eight matches"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Mbodji settles it",
+       "p": "Sega Mbodji scored after 50 minutes: his eighth goal in eight matches, and the goal that won Senegal the bronze medal."
+      },
+      {
+       "h": "France hit the bar",
+       "p": "Loan Merrifield, on as a substitute, struck the crossbar with a left-footed shot, France's closest chance to draw level."
+      },
+      {
+       "h": "A penalty missed in added time",
+       "p": "Pape Gueye put a penalty over the bar in added time, so Senegal had to hold a one-goal lead to the end."
+      },
+      {
+       "h": "What it means",
+       "p": "Senegal finish third, their best U-17 World Cup and their first medal at this level: eight matches without a defeat in normal time and five clean sheets."
+      }
+     ],
+     "scout": "Follow Sega Mbodji, Player of the Match against France, eight goals in eight matches and the winner for bronze, and the Senegal defence that kept five clean sheets.",
+     "decisions": {
+      "scouts": "Sega Mbodji finished the tournament with eight goals in eight matches, the winner against France included.",
+      "coaches": "Senegal protected a one-goal lead for 40 minutes against France, through a crossbar and a missed penalty of their own.",
+      "directors": "Senegal's first U-17 World Cup medal: third place, eight matches without a defeat in normal time and five clean sheets."
+     }
+    }
+   ],
+   "close": "Senegal's campaign ends after 8 matches: 5 won, 2 drawn, 1 lost, with 17 goals scored and 4 conceded. They finished third, beating France 1-0 in the third-place match for their first U-17 World Cup medal. Top scorer: Sega Mbodji with 8 goals. Their players stay on our scout cards below."
+  },
+  {
+   "slug": "mali",
+   "name": "Mali",
+   "code": "MLI",
+   "flag": "ml",
+   "group": "G",
+   "coach": "Soumaïla Coulibaly",
+   "route": "U-17 AFCON quarter-finalist",
+   "squad": "Final 21 registered, 11 November",
+   "matches": [
+    {
+     "date": "Friday 20 November",
+     "time": "16:30",
+     "home": "Mali",
+     "away": "New Zealand",
+     "venue": "Aspire Zone",
+     "id": "mli-nzl",
+     "score": "3-0",
+     "goals": [
+      {
+       "min": "11'",
+       "team": "Mali",
+       "who": "Halidou Maiga",
+       "how": "Swept in from about ten yards after New Zealand failed to clear",
+       "type": "Inside the box",
+       "pid": "halidou-maiga",
+       "t": 18,
+       "s": 9,
+       "e": 28,
+       "stills": [
+        "mli-nzl-1-1.jpg",
+        "mli-nzl-1-2.jpg",
+        "mli-nzl-1-3.jpg"
+       ]
+      },
+      {
+       "min": "50'",
+       "team": "Mali",
+       "who": "Halidou Maiga",
+       "type": "Open play",
+       "pid": "halidou-maiga",
+       "t": 72,
+       "s": 62,
+       "e": 77,
+       "stills": [
+        "mli-nzl-2-1.jpg",
+        "mli-nzl-2-2.jpg",
+        "mli-nzl-2-3.jpg"
+       ]
+      },
+      {
+       "min": "54'",
+       "team": "Mali",
+       "who": "Makan Sacko",
+       "type": "Open play",
+       "pid": "makan-sacko",
+       "t": 85,
+       "s": 77,
+       "e": 94,
+       "stills": [
+        "mli-nzl-3-1.jpg",
+        "mli-nzl-3-2.jpg",
+        "mli-nzl-3-3.jpg"
+       ]
+      }
+     ],
+     "story": "Mali led through Halidou Maiga after 11 minutes and settled the match with two goals in four minutes after half-time, Maiga's second and Makan Sacko's. A clean sheet against the Oceania champions to open Group G.",
+     "keyNumbers": [
+      [
+       "2",
+       "goals for Halidou Maiga"
+      ],
+      [
+       "4",
+       "minutes between the second and third goals"
+      ],
+      [
+       "0",
+       "goals conceded"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "A fast start after the break",
+       "p": "Mali led 1-0 at half-time, then scored twice in four minutes early in the second half. The match was over before the hour."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Three points and +3 put Mali top of Group G before the meeting with Belgium on 23 November, the match most European scouts will attend."
+      }
+     ],
+     "scout": "Halidou Maiga, with two goals, is the player to follow against Belgium on 23 November.",
+     "video": "https://www.youtube.com/watch?v=G0gnn7twqNk",
+     "decisions": {
+      "scouts": "Halidou Maiga moved up with two goals, one from about ten yards after a failed clearance. Check him against Vietnam on 26 November.",
+      "coaches": "Mali scored twice in four minutes after the break. The first ten minutes of the second half are when Mali push hardest.",
+      "directors": "A clean sheet and three goals against the Oceania champions: a complete opening match from a side built to win its group."
+     }
+    },
+    {
+     "date": "Monday 23 November",
+     "time": "18:30",
+     "home": "Mali",
+     "away": "Belgium",
+     "venue": "Aspire Zone, Pitch 7",
+     "id": "mli-bel",
+     "score": "2-1",
+     "goals": [
+      {
+       "min": "13'",
+       "team": "Belgium",
+       "who": "Niels Filippo",
+       "how": "Finish after a back-heel from Al-Hassan Kamara",
+       "t": 22,
+       "s": 12,
+       "e": 30,
+       "stills": [
+        "mli-bel-1-1.jpg",
+        "mli-bel-1-2.jpg",
+        "mli-bel-1-3.jpg"
+       ]
+      },
+      {
+       "min": "18'",
+       "team": "Mali",
+       "who": "Djigui Koïta",
+       "how": "Volley from outside the box, in off the post",
+       "type": "Long range",
+       "pid": "djigui-koita",
+       "t": 38,
+       "s": 30,
+       "e": 47,
+       "stills": [
+        "mli-bel-2-1.jpg",
+        "mli-bel-2-2.jpg",
+        "mli-bel-2-3.jpg"
+       ]
+      },
+      {
+       "min": "67'",
+       "team": "Mali",
+       "who": "Yaya Niang",
+       "how": "Angled shot across the goalkeeper",
+       "pid": "yaya-niang",
+       "t": 88,
+       "s": 78,
+       "e": 98,
+       "stills": [
+        "mli-bel-3-1.jpg",
+        "mli-bel-3-2.jpg",
+        "mli-bel-3-3.jpg"
+       ],
+       "apid": "issiaka-kone"
+      }
+     ],
+     "story": "Mali came from behind to beat Belgium and became the first African side through to the round of 32. Belgium scored with their first attack; Djigui Koïta volleyed in from outside the box five minutes later and Yaya Niang won it midway through the second half.",
+     "keyNumbers": [
+      [
+       "19-3",
+       "shots, Mali v Belgium"
+      ],
+      [
+       "60%",
+       "Mali possession"
+      ],
+      [
+       "5",
+       "minutes from 0-1 to 1-1"
+      ],
+      [
+       "6",
+       "points from two matches"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Mali ran the match",
+       "p": "Mali had 60% of the ball and 19 shots to Belgium's 3. Belgium's goal came from their first real attack, a back-heel from Al-Hassan Kamara finished by Niels Filippo."
+      },
+      {
+       "h": "An answer inside five minutes",
+       "p": "Koïta's volley from outside the box, in off the post, came five minutes after the opener. Going behind against a European side did not change how Mali played."
+      },
+      {
+       "h": "The work still to do",
+       "p": "Only two of the 19 shots were on target. Finishing is what separates this side from a bigger result in the knockout rounds."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Two wins from two put Mali top of Group G and into the round of 32 with a match to spare. Vietnam on 26 November decides the final placing."
+      }
+     ],
+     "scout": "Follow Djigui Koïta and Yaya Niang against Vietnam on 26 November; with Halidou Maiga's two goals against New Zealand, Mali's front line is one clubs should track as a group.",
+     "video": "https://www.youtube.com/watch?v=fqvGB7V-7zE",
+     "decisions": {
+      "scouts": "Djigui Koïta (volley from outside the box) and Yaya Niang (the winner) moved up. Still to check: finishing, with two of 19 shots on target, against Vietnam on 26 November.",
+      "coaches": "Belgium scored with their first attack, then Mali had 60% of the ball and 19 shots. Mali do not change their plan when they go behind.",
+      "directors": "Mali dominated a European side and came from behind: first African team in the round of 32. Finishing is the gap to the top nations."
+     }
+    },
+    {
+     "date": "Thursday 26 November",
+     "time": "16:00",
+     "home": "Vietnam",
+     "away": "Mali",
+     "venue": "Aspire Zone, Pitch 9",
+     "id": "mli-vie",
+     "score": "0-2",
+     "goals": [
+      {
+       "min": "56'",
+       "team": "Mali",
+       "who": "Sanaba Keita",
+       "type": "Open play",
+       "how": "First-time left-footed shot into the corner from Makan Sacko's through ball",
+       "pid": "sanaba-keita",
+       "apid": "makan-sacko",
+       "s": 38,
+       "t": 46,
+       "e": 56,
+       "stills": [
+        "mli-vie-1-1.jpg",
+        "mli-vie-1-2.jpg",
+        "mli-vie-1-3.jpg"
+       ]
+      },
+      {
+       "min": "82'",
+       "team": "Mali",
+       "who": "Djigui Koïta",
+       "type": "Open play",
+       "how": "His second goal in two matches",
+       "pid": "djigui-koita",
+       "s": 68,
+       "t": 81,
+       "e": 90,
+       "stills": [
+        "mli-vie-2-1.jpg",
+        "mli-vie-2-2.jpg",
+        "mli-vie-2-3.jpg"
+       ]
+      }
+     ],
+     "story": "Sanaba Keita, Player of the Match, scored after 56 minutes from Makan Sacko's through ball and Djigui Koïta added a second after 82 as Mali beat Vietnam 2-0. Mali win Group G with three wins from three, the first African side at this tournament to win every group match.",
+     "keyNumbers": [
+      [
+       "9",
+       "points from three matches, top of Group G"
+      ],
+      [
+       "7",
+       "goals scored, one conceded"
+      ],
+      [
+       "2",
+       "goals in two matches for Djigui Koïta"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Patience, then the breakthrough",
+       "p": "Level at half-time, Mali scored after 56 minutes: Makan Sacko's through ball and a first-time left-footed shot from Sanaba Keita into the corner."
+      },
+      {
+       "h": "Koïta again",
+       "p": "Djigui Koïta made it 2-0 after 82 minutes with Vietnam pushing forward, his second goal in two matches after the volley against Belgium."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Mali win Group G on nine points, with seven goals scored and one conceded. Belgium beat New Zealand 6-0 to finish second. Mali's round-of-32 opponent is set when the group stage ends on 27 November."
+      }
+     ],
+     "scout": "Follow Sanaba Keita, Djigui Koïta and Makan Sacko into the round of 32: Mali's seven group goals came from five scorers, and they conceded once.",
+     "decisions": {
+      "scouts": "Sanaba Keita moved up with the opener and Player of the Match; Makan Sacko added an assist to his goal against New Zealand; Djigui Koïta has two goals in two matches. Still to check: the front line against stronger opposition in the knockout rounds.",
+      "coaches": "Mali stayed patient through a goalless first half and won the second 2-0.",
+      "directors": "Three wins from three, seven goals from five scorers and one conceded: Mali are the first African side to win every group match in Qatar."
+     },
+     "video": "https://www.youtube.com/watch?v=GukVH2uoZ2s"
+    },
+    {
+     "date": "Tuesday 1 December",
+     "time": "15:30",
+     "home": "Mali",
+     "away": "Dominican Republic",
+     "venue": "Aspire Zone, Pitch 9",
+     "stage": "Round of 32",
+     "id": "mli-dom",
+     "score": "4-1",
+     "story": "Mali were three goals up after 30 minutes: Djigui Koïta scored after 15, Makan Sacko after 20 and Issiaka Koné after 30. Kamil Castillo pulled one back for the Dominican Republic after 65 minutes and Cheick Coulibaly added a fourth in stoppage time. Mali meet Venezuela in the round of 16 on Friday 4 December.",
+     "keyNumbers": [
+      [
+       "3",
+       "goals in the first 30 minutes"
+      ],
+      [
+       "20",
+       "attempts on goal by Mali, to the Dominican Republic's 8"
+      ],
+      [
+       "4",
+       "wins from four matches"
+      ]
+     ],
+     "goals": [
+      {
+       "min": "15'",
+       "team": "Mali",
+       "who": "Djigui Koïta",
+       "pid": "djigui-koita",
+       "s": 10,
+       "t": 18,
+       "e": 22,
+       "stills": [
+        "mli-dom-1-1.jpg",
+        "mli-dom-1-2.jpg",
+        "mli-dom-1-3.jpg"
+       ]
+      },
+      {
+       "min": "20'",
+       "team": "Mali",
+       "who": "Makan Sacko",
+       "pid": "makan-sacko",
+       "s": 28,
+       "t": 39,
+       "e": 43,
+       "stills": [
+        "mli-dom-2-1.jpg",
+        "mli-dom-2-2.jpg",
+        "mli-dom-2-3.jpg"
+       ]
+      },
+      {
+       "min": "30'",
+       "team": "Mali",
+       "who": "Issiaka Koné",
+       "pid": "issiaka-kone",
+       "s": 54,
+       "t": 63,
+       "e": 66,
+       "stills": [
+        "mli-dom-3-1.jpg",
+        "mli-dom-3-2.jpg",
+        "mli-dom-3-3.jpg"
+       ]
+      },
+      {
+       "min": "65'",
+       "team": "Dominican Republic",
+       "who": "Kamil Castillo",
+       "s": 73,
+       "t": 80,
+       "e": 83,
+       "stills": [
+        "mli-dom-4-1.jpg",
+        "mli-dom-4-2.jpg",
+        "mli-dom-4-3.jpg"
+       ]
+      },
+      {
+       "min": "90+3'",
+       "team": "Mali",
+       "who": "Cheick Coulibaly",
+       "pid": "cheick-coulibaly",
+       "s": 99,
+       "t": 103,
+       "e": 108,
+       "stills": [
+        "mli-dom-5-1.jpg",
+        "mli-dom-5-2.jpg",
+        "mli-dom-5-3.jpg"
+       ]
+      }
+     ],
+     "scout": "Follow Djigui Koïta, Makan Sacko and Issiaka Koné against Venezuela on 4 December: three different scorers inside the first half hour of Mali's first knockout match.",
+     "video": "https://www.youtube.com/watch?v=KfW9w-lP7Hs"
+    },
+    {
+     "date": "Friday 4 December",
+     "time": "16:00",
+     "home": "Mali",
+     "away": "Venezuela",
+     "venue": "Aspire Zone, Pitch 3",
+     "stage": "Round of 16",
+     "id": "mli-ven",
+     "score": "2-0",
+     "goals": [
+      {
+       "min": "30'",
+       "team": "Mali",
+       "who": "Ismaël Kamissoko",
+       "type": "Open play",
+       "how": "Finished the chance Issiaka Koné created",
+       "pid": "ismael-kamissoko",
+       "apid": "issiaka-kone",
+       "s": 36,
+       "t": 43,
+       "e": 46,
+       "stills": [
+        "mli-ven-1-1.jpg",
+        "mli-ven-1-2.jpg",
+        "mli-ven-1-3.jpg"
+       ]
+      },
+      {
+       "min": "42'",
+       "team": "Mali",
+       "who": "Yaya Niang",
+       "type": "Open play",
+       "how": "Converted Djigui Koïta's cross on a counter-attack",
+       "pid": "yaya-niang",
+       "apid": "djigui-koita",
+       "s": 52,
+       "t": 58,
+       "e": 67,
+       "stills": [
+        "mli-ven-2-1.jpg",
+        "mli-ven-2-2.jpg",
+        "mli-ven-2-3.jpg"
+       ]
+      }
+     ],
+     "story": "Mali were 2-0 up at half-time: Ismaël Kamissoko scored after 30 minutes from Issiaka Koné's pass, and Yaya Niang finished Djigui Koïta's cross on a counter-attack after 42. Youssouf Sylla was sent off after 64 minutes for a second yellow card, and ten-man Mali held on. Mali meet Senegal in an all-African quarter-final on Monday 7 December.",
+     "keyNumbers": [
+      [
+       "5",
+       "wins from five matches"
+      ],
+      [
+       "3",
+       "clean sheets in five matches"
+      ],
+      [
+       "26",
+       "minutes plus added time with ten men, without conceding"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Goals from the front three",
+       "p": "Both goals came from Mali's attackers combining: Issiaka Koné set up Ismaël Kamissoko after 30 minutes, then Djigui Koïta crossed for Yaya Niang on a counter-attack after 42."
+      },
+      {
+       "h": "Game state",
+       "p": "Two goals up at half-time, Mali could sit deeper and break, the pattern that produced their second goal."
+      },
+      {
+       "h": "Ten men, no goal conceded",
+       "p": "Youssouf Sylla's second yellow card after 64 minutes left Mali a man short; they still kept a third clean sheet in five matches."
+      },
+      {
+       "h": "What it means",
+       "p": "Mali have won all five matches in Qatar. They meet Senegal in the quarter-finals on Monday 7 December, a tie that guarantees Africa a semi-finalist."
+      }
+     ],
+     "scout": "Follow Mali's front line against Senegal on 7 December: Ismaël Kamissoko, Yaya Niang, Issiaka Koné and Djigui Koïta all had a hand in a goal against Venezuela.",
+     "decisions": {
+      "scouts": "Add Ismaël Kamissoko from this match; Koné and Koïta now have goals and assists in the knockout rounds.",
+      "coaches": "Mali scored twice from combinations between their forwards, then defended a two-goal lead with ten men for the last 26 minutes.",
+      "directors": "Five wins from five and three clean sheets: Mali's squad has the depth to absorb a red card in a knockout match."
+     },
+     "video": "https://www.youtube.com/watch?v=eKzjUqaJ3Vc"
+    },
+    {
+     "date": "Monday 7 December",
+     "time": "18:00",
+     "home": "Mali",
+     "away": "Senegal",
+     "venue": "Aspire Zone",
+     "stage": "Quarter-final",
+     "id": "mli-sen",
+     "video": "https://www.youtube.com/watch?v=mv5f9Cgh7fE",
+     "score": "2-2",
+     "pens": "5-6",
+     "goals": [
+      {
+       "min": "13'",
+       "team": "Mali",
+       "who": "Djigui Koïta",
+       "type": "Free kick",
+       "how": "Scored from a free kick two minutes after Senegal went down to ten men",
+       "pid": "djigui-koita",
+       "s": 33,
+       "t": 35,
+       "e": 45,
+       "stills": [
+        "mli-sen-1-1.jpg",
+        "mli-sen-1-2.jpg",
+        "mli-sen-1-3.jpg"
+       ]
+      },
+      {
+       "min": "40'",
+       "team": "Mali",
+       "who": "Issiaka Koné",
+       "type": "Open play",
+       "how": "Doubled Mali's lead five minutes before half-time",
+       "pid": "issiaka-kone",
+       "s": 46,
+       "t": 53,
+       "e": 57,
+       "stills": [
+        "mli-sen-2-1.jpg",
+        "mli-sen-2-2.jpg",
+        "mli-sen-2-3.jpg"
+       ]
+      },
+      {
+       "min": "46'",
+       "team": "Senegal",
+       "who": "Sega Mbodji",
+       "type": "Open play",
+       "how": "Pulled one back a minute after the restart",
+       "pid": "sega-mbodji",
+       "s": 60,
+       "t": 67,
+       "e": 72,
+       "stills": [
+        "mli-sen-3-1.jpg",
+        "mli-sen-3-2.jpg",
+        "mli-sen-3-3.jpg"
+       ]
+      },
+      {
+       "min": "90+5'",
+       "team": "Senegal",
+       "who": "Sega Mbodji",
+       "type": "Penalty",
+       "how": "Equalised from the penalty spot after a VAR review, five minutes into added time",
+       "pid": "sega-mbodji",
+       "s": 80,
+       "t": 89,
+       "e": 94,
+       "stills": [
+        "mli-sen-4-1.jpg",
+        "mli-sen-4-2.jpg",
+        "mli-sen-4-3.jpg"
+       ]
+      }
+     ],
+     "story": "Senegal played almost 80 minutes with ten men after Cheikh Dieng was sent off after 11 minutes, following a VAR review. Mali led 2-0 at half-time through Djigui Koïta's free kick after 13 minutes and Issiaka Koné's goal after 40. Sega Mbodji pulled one back a minute after the restart and equalised from the penalty spot five minutes into added time. Senegal scored all six of their penalties: Assane Sarr saved Mali's sixth and Jérome Albis scored the winning kick. Senegal reach their first U-17 World Cup semi-final and meet Spain on Thursday 10 December.",
+     "keyNumbers": [
+      [
+       "7",
+       "goals for Sega Mbodji at the tournament"
+      ],
+      [
+       "6 of 6",
+       "penalties scored by Senegal in the shoot-out"
+      ],
+      [
+       "1st",
+       "U-17 World Cup semi-final for Senegal"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Ten men from the 11th minute",
+       "p": "Cheikh Dieng's red card, confirmed after a VAR review, left Senegal a man short for almost 80 minutes. Djigui Koïta punished it at once with a free kick after 13 minutes."
+      },
+      {
+       "h": "Mali in control at half-time",
+       "p": "Issiaka Koné made it 2-0 after 40 minutes, and Mali went in at half-time with a two-goal lead and an extra man."
+      },
+      {
+       "h": "Mbodji brings Senegal back",
+       "p": "Sega Mbodji scored a minute after the restart and again from the spot five minutes into added time: seven goals at the tournament."
+      },
+      {
+       "h": "What it means",
+       "p": "Senegal scored all six penalties to reach the semi-finals for the first time, and meet Spain on Thursday 10 December. Mali go out after five straight wins, beaten only in the shoot-out."
+      }
+     ],
+     "scout": "Follow Sega Mbodji against Spain on 10 December: seven goals in Qatar, including the two that took ten-man Senegal to a shoot-out. Assane Sarr made the save that sent them through.",
+     "decisions": {
+      "scouts": "Sega Mbodji is the finisher to follow; goalkeeper Assane Sarr made the save that settled the shoot-out.",
+      "coaches": "Down to ten after 11 minutes and 2-0 behind at half-time, Senegal scored straight after the restart and kept pushing until the added-time penalty.",
+      "directors": "A first U-17 World Cup semi-final for Senegal. Mali leave after five straight wins and a shoot-out defeat."
+     }
+    }
+   ],
+   "close": "Mali's campaign ends after 6 matches: 5 won, 0 drawn, 1 lost, with 15 goals scored and 4 conceded. They went out in the quarter-finals, drawing 2-2 with Senegal and losing 6-5 on penalties. Top scorer: Djigui Koïta with 4 goals. Their players stay on our scout cards below."
+  },
+  {
+   "slug": "morocco",
+   "name": "Morocco",
+   "code": "MAR",
+   "flag": "ma",
+   "group": "H",
+   "coach": "Ahmed Kantari",
+   "route": "U-17 AFCON hosts, topped Group A",
+   "squad": "Final 21 named 3 November",
+   "matches": [
+    {
+     "date": "Friday 20 November",
+     "time": "19:00",
+     "home": "Fiji",
+     "away": "Morocco",
+     "venue": "Aspire Zone, Pitch 7",
+     "id": "mar-fij",
+     "score": "0-6",
+     "goals": [
+      {
+       "min": "3'",
+       "team": "Morocco",
+       "who": "Ismail El Aoud",
+       "how": "Assist Mohamed Zinbi",
+       "type": "Open play",
+       "pid": "ismail-el-aoud",
+       "apid": "mohamed-zinbi",
+       "t": 14,
+       "s": 9,
+       "e": 22,
+       "stills": [
+        "mar-fij-1-1.jpg",
+        "mar-fij-1-2.jpg",
+        "mar-fij-1-3.jpg"
+       ]
+      },
+      {
+       "min": "5'",
+       "team": "Morocco",
+       "who": "Ibrahim Rabbaj",
+       "how": "Assist Ismail El Aoud",
+       "type": "Open play",
+       "pid": "ibrahim-rabbaj",
+       "apid": "ismail-el-aoud",
+       "t": 30,
+       "s": 22,
+       "e": 39,
+       "stills": [
+        "mar-fij-2-1.jpg",
+        "mar-fij-2-2.jpg",
+        "mar-fij-2-3.jpg"
+       ]
+      },
+      {
+       "min": "42'",
+       "team": "Morocco",
+       "who": "Imran Talai",
+       "type": "Open play",
+       "pid": "imran-talai",
+       "apid": "ibrahim-rabbaj",
+       "how": "Assist Ibrahim Rabbaj",
+       "t": 47,
+       "s": 39,
+       "e": 56,
+       "stills": [
+        "mar-fij-3-1.jpg",
+        "mar-fij-3-2.jpg",
+        "mar-fij-3-3.jpg"
+       ]
+      },
+      {
+       "min": "49'",
+       "team": "Morocco",
+       "who": "Ziyad Baha",
+       "type": "Open play",
+       "pid": "ziyad-baha",
+       "apid": "ismail-el-aoud",
+       "how": "Assist Ismail El Aoud",
+       "t": 64,
+       "s": 56,
+       "e": 73,
+       "stills": [
+        "mar-fij-4-1.jpg",
+        "mar-fij-4-2.jpg",
+        "mar-fij-4-3.jpg"
+       ]
+      },
+      {
+       "min": "55'",
+       "team": "Morocco",
+       "who": "Ziyad Baha",
+       "type": "Penalty",
+       "pid": "ziyad-baha",
+       "t": 86,
+       "s": 76,
+       "e": 93,
+       "stills": [
+        "mar-fij-5-1.jpg",
+        "mar-fij-5-2.jpg",
+        "mar-fij-5-3.jpg"
+       ]
+      },
+      {
+       "min": "85'",
+       "team": "Morocco",
+       "who": "Rami Lougmani",
+       "how": "Off the bench",
+       "type": "Open play",
+       "pid": "rami-lougmani",
+       "t": 101,
+       "s": 93,
+       "e": 110,
+       "stills": [
+        "mar-fij-6-1.jpg",
+        "mar-fij-6-2.jpg",
+        "mar-fij-6-3.jpg"
+       ]
+      }
+     ],
+     "story": "Morocco were 2-0 up inside five minutes and 3-0 at half-time. Ziyad Baha scored twice early in the second half, one a penalty, and substitute Rami Lougmani added the sixth. Morocco top Group H after the first round.",
+     "keyNumbers": [
+      [
+       "2-0",
+       "inside five minutes"
+      ],
+      [
+       "5",
+       "different scorers"
+      ],
+      [
+       "2",
+       "goals for Ziyad Baha"
+      ],
+      [
+       "+6",
+       "goal difference"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Goals from everywhere",
+       "p": "Five different players scored, including a substitute. Ismail El Aoud scored one and set up another in the first five minutes."
+      },
+      {
+       "h": "Baha delivers again",
+       "p": "Playing his second U-17 World Cup, Ziyad Baha scored twice in six minutes after the break, the kind of tournament experience clubs pay attention to."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Morocco lead Group H on goal difference before China PR on 23 November and Spain on 26 November, the match that will likely decide first place."
+      }
+     ],
+     "scout": "Follow Ziyad Baha and Ismail El Aoud against China PR on 23 November, then the headline meeting with Spain.",
+     "video": "https://www.youtube.com/watch?v=1qlG_DHLB2U",
+     "decisions": {
+      "scouts": "Ziyad Baha (two goals) and Ismail El Aoud (a goal and two assists) moved up. Read the margin against Fiji; Spain on 26 November is the real measure.",
+      "coaches": "Morocco were 2-0 up inside five minutes. Their early pressure is what an opponent has to survive.",
+      "directors": "Five different scorers including a substitute: Morocco's attack is shared across the squad, not built on one player."
+     }
+    },
+    {
+     "date": "Monday 23 November",
+     "time": "18:00",
+     "home": "Morocco",
+     "away": "China PR",
+     "venue": "Aspire Zone, Pitch 2",
+     "id": "mar-chn",
+     "score": "2-2",
+     "goals": [
+      {
+       "min": "2'",
+       "team": "China PR",
+       "who": "Zhao Songyuan",
+       "how": "Powerful angled strike",
+       "pid": "zhao-songyuan",
+       "t": 13,
+       "s": 9,
+       "e": 22,
+       "stills": [
+        "mar-chn-1-1.jpg",
+        "mar-chn-1-2.jpg",
+        "mar-chn-1-3.jpg"
+       ]
+      },
+      {
+       "min": "57'",
+       "team": "China PR",
+       "who": "Zhao Songyuan",
+       "how": "His second",
+       "pid": "zhao-songyuan",
+       "t": 49,
+       "s": 39,
+       "e": 58,
+       "stills": [
+        "mar-chn-2-1.jpg",
+        "mar-chn-2-2.jpg",
+        "mar-chn-2-3.jpg"
+       ]
+      },
+      {
+       "min": "64'",
+       "team": "Morocco",
+       "who": "Ziyad Baha",
+       "type": "Penalty",
+       "pid": "ziyad-baha",
+       "t": 73,
+       "s": 63,
+       "e": 82,
+       "stills": [
+        "mar-chn-3-1.jpg",
+        "mar-chn-3-2.jpg",
+        "mar-chn-3-3.jpg"
+       ]
+      },
+      {
+       "min": "90+9'",
+       "team": "Morocco",
+       "who": "Rami Lougmani",
+       "how": "The equaliser in the ninth minute of added time",
+       "pid": "rami-lougmani",
+       "t": 101,
+       "s": 91,
+       "e": 110,
+       "stills": [
+        "mar-chn-4-1.jpg",
+        "mar-chn-4-2.jpg",
+        "mar-chn-4-3.jpg"
+       ],
+       "apid": "adam-soudi"
+      }
+     ],
+     "story": "China PR scored after two minutes and again before the hour, both through Zhao Songyuan. Ziyad Baha's penalty on 64 minutes started the comeback and Rami Lougmani equalised in the ninth minute of added time. Morocco stay unbeaten with four points before Spain.",
+     "keyNumbers": [
+      [
+       "0-2",
+       "down after 57 minutes"
+      ],
+      [
+       "90+9'",
+       "the equaliser"
+      ],
+      [
+       "3",
+       "goals in two matches for Ziyad Baha"
+      ],
+      [
+       "4",
+       "points from two matches"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "A slow start punished",
+       "p": "China PR scored inside two minutes with a powerful angled strike and defended in a compact block. Morocco had the ball but few clear openings before half-time."
+      },
+      {
+       "h": "Baha takes responsibility again",
+       "p": "Ziyad Baha scored from the spot on 64 minutes, his third goal in two matches and his second penalty. Clubs watching for a reliable finisher under pressure have their answer."
+      },
+      {
+       "h": "Lougmani, twice from nowhere",
+       "p": "Rami Lougmani scored late against Fiji and now in the 99th minute against China PR. Two goals in two matches from a player who keeps arriving at the right moment."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Spain beat Fiji 15-0 and have six points. Morocco have four and must beat Spain on 26 November to win Group H; a draw still leaves them well placed for the round of 32."
+      }
+     ],
+     "scout": "Follow Ziyad Baha and Rami Lougmani against Spain on 26 November, the group's headline match and the best measure yet of Morocco's attack.",
+     "video": "https://www.youtube.com/watch?v=5pduZHZjejI",
+     "decisions": {
+      "scouts": "Ziyad Baha (a penalty, three goals in two matches) and Rami Lougmani (the 99th-minute equaliser) moved up. Check both against Spain on 26 November.",
+      "coaches": "China PR scored after two minutes and sat in a compact block. Morocco found few clear chances before half-time: a low block slows them down.",
+      "directors": "From 0-2 to 2-2: the squad keeps going to the last minute. A slow start is the habit to fix before the knockout rounds."
+     }
+    },
+    {
+     "date": "Thursday 26 November",
+     "time": "18:00",
+     "home": "Morocco",
+     "away": "Spain",
+     "venue": "Aspire Zone, Pitch 2",
+     "id": "mar-esp",
+     "score": "0-2",
+     "goals": [
+      {
+       "min": "18'",
+       "team": "Spain",
+       "who": "Ebrima Tunkara",
+       "pid": "ebrima-tunkara",
+       "s": 10,
+       "t": 18,
+       "e": 29,
+       "stills": [
+        "mar-esp-1-1.jpg",
+        "mar-esp-1-2.jpg",
+        "mar-esp-1-3.jpg"
+       ]
+      },
+      {
+       "min": "61'",
+       "team": "Spain",
+       "who": "Guillermo Trujillano",
+       "pid": "guillermo-trujillano",
+       "s": 73,
+       "t": 84,
+       "e": 96,
+       "stills": [
+        "mar-esp-2-1.jpg",
+        "mar-esp-2-2.jpg",
+        "mar-esp-2-3.jpg"
+       ]
+      }
+     ],
+     "story": "Spain won 2-0 with goals from Ebrima Tunkara after 18 minutes and Guillermo Trujillano after 61, and take Group H with nine points. Morocco finish second on four points, ahead of China PR on goal difference, and are through to the round of 32.",
+     "keyNumbers": [
+      [
+       "4",
+       "points, second in Group H"
+      ],
+      [
+       "+4",
+       "goal difference, one better than China PR"
+      ],
+      [
+       "8",
+       "Morocco goals in the group"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Spain in control",
+       "p": "Ebrima Tunkara put Spain ahead after 18 minutes and Guillermo Trujillano added the second after 61. Spain finish the group with three wins from three."
+      },
+      {
+       "h": "Goal difference decided it",
+       "p": "China PR beat Fiji 8-0 to finish level with Morocco on four points. Morocco take second on goal difference, +4 to +3: the 6-0 win over Fiji on the first matchday made the difference."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Morocco are in the round of 32; the opponent is set when the group stage ends on 27 November."
+      }
+     ],
+     "scout": "Follow Ziyad Baha and Rami Lougmani into the round of 32: their goals brought Morocco back from 0-2 against China PR, the point that kept second place.",
+     "decisions": {
+      "scouts": "No Morocco player scored against Spain. Ziyad Baha, with three goals in the group, and Rami Lougmani stay the names to follow. Still to check: Morocco's front line against a side that keeps the ball.",
+      "coaches": "Spain scored early and controlled the match. Morocco's eight group goals came against Fiji and China PR.",
+      "directors": "Second place came on goal difference: the 6-0 win over Fiji on the first matchday put Morocco into the round of 32."
+     },
+     "video": "https://www.youtube.com/watch?v=tr7SqpfS2VM"
+    },
+    {
+     "date": "Monday 30 November",
+     "time": "18:30",
+     "home": "Chile",
+     "away": "Morocco",
+     "venue": "Aspire Zone, Pitch 7",
+     "stage": "Round of 32",
+     "id": "mar-chi",
+     "score": "1-4",
+     "goals": [
+      {
+       "min": "8'",
+       "team": "Chile",
+       "who": "Amaro Pérez",
+       "type": "Open play",
+       "pid": "amaro-perez",
+       "s": 12,
+       "t": 15,
+       "e": 23,
+       "stills": [
+        "mar-chi-1-1.jpg",
+        "mar-chi-1-2.jpg",
+        "mar-chi-1-3.jpg"
+       ]
+      },
+      {
+       "min": "22'",
+       "team": "Morocco",
+       "who": "Rami Lougmani",
+       "type": "Open play",
+       "how": "Finished Adam Soudi's pass to level",
+       "pid": "rami-lougmani",
+       "apid": "adam-soudi",
+       "s": 28,
+       "t": 35,
+       "e": 42,
+       "stills": [
+        "mar-chi-2-1.jpg",
+        "mar-chi-2-2.jpg",
+        "mar-chi-2-3.jpg"
+       ]
+      },
+      {
+       "min": "44'",
+       "team": "Morocco",
+       "who": "Anass El Khazri",
+       "type": "Open play",
+       "how": "A low curling shot just before half-time, Adam Soudi's second assist",
+       "pid": "anas-el-khazri",
+       "apid": "adam-soudi",
+       "s": 60,
+       "t": 65,
+       "e": 71,
+       "stills": [
+        "mar-chi-3-1.jpg",
+        "mar-chi-3-2.jpg",
+        "mar-chi-3-3.jpg"
+       ]
+      },
+      {
+       "min": "68'",
+       "team": "Morocco",
+       "who": "Ismail El Aoud",
+       "type": "Open play",
+       "pid": "ismail-el-aoud",
+       "s": 87,
+       "t": 89,
+       "e": 93,
+       "stills": [
+        "mar-chi-4-1.jpg",
+        "mar-chi-4-2.jpg",
+        "mar-chi-4-3.jpg"
+       ]
+      },
+      {
+       "min": "76'",
+       "team": "Morocco",
+       "who": "Ibrahim Rabbaj",
+       "type": "Open play",
+       "how": "The end of a counter-attack",
+       "pid": "ibrahim-rabbaj",
+       "s": 98,
+       "t": 102,
+       "e": 104,
+       "stills": [
+        "mar-chi-5-1.jpg",
+        "mar-chi-5-2.jpg",
+        "mar-chi-5-3.jpg"
+       ]
+      }
+     ],
+     "story": "Chile, winners of Group J, led after eight minutes through Amaro Pérez. Rami Lougmani levelled after 22 minutes, Chile went down to ten men after 37, and Anass El Khazri put Morocco ahead before half-time. Ismail El Aoud and Ibrahim Rabbaj made it 4-1 in the second half. Morocco meet Brazil in the round of 16.",
+     "keyNumbers": [
+      [
+       "4",
+       "goals after going behind"
+      ],
+      [
+       "2",
+       "assists for Adam Soudi"
+      ],
+      [
+       "10",
+       "men for Chile from the 37th minute"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Back from a goal down",
+       "p": "Amaro Pérez scored for Chile after eight minutes. Morocco levelled after 22 through Rami Lougmani, from Adam Soudi's pass."
+      },
+      {
+       "h": "The red card and the turn",
+       "p": "Chile lost a player to a red card after 37 minutes. Anass El Khazri's low curling shot just before half-time, again set up by Adam Soudi, put Morocco ahead."
+      },
+      {
+       "h": "Goals spread across the team",
+       "p": "Ismail El Aoud and Ibrahim Rabbaj, the second at the end of a counter-attack, scored in the second half: five Moroccan players involved in the four goals."
+      },
+      {
+       "h": "What comes next",
+       "p": "Morocco meet Brazil in the round of 16 on Thursday 3 December. Brazil beat Mozambique 5-0 earlier the same day."
+      }
+     ],
+     "scout": "Adam Soudi (two assists) and Anass El Khazri (the winning goal) are the names to add after this match; Rami Lougmani, Ismail El Aoud and Ibrahim Rabbaj all scored again. Follow them against Brazil on 3 December.",
+     "decisions": {
+      "scouts": "Adam Soudi set up two goals and Anass El Khazri scored the winner. Follow both against Brazil on 3 December.",
+      "coaches": "Morocco came from a goal down and used the extra player well: three more goals after Chile's red card.",
+      "directors": "Five different players involved in four goals: Morocco's depth is the story of their tournament so far."
+     },
+     "video": "https://www.youtube.com/watch?v=B7WqglXu7uA"
+    },
+    {
+     "date": "Thursday 3 December",
+     "time": "18:00",
+     "home": "Brazil",
+     "away": "Morocco",
+     "venue": "Aspire Zone, Pitch 2",
+     "stage": "Round of 16",
+     "id": "mar-bra",
+     "score": "2-0",
+     "goals": [
+      {
+       "min": "74'",
+       "team": "Brazil",
+       "who": "Lucca Caramico",
+       "type": "Open play",
+       "how": "Headed in Kauê Furquim's cross from the right",
+       "pid": "lucca-caramico",
+       "s": 75,
+       "t": 86,
+       "e": 94,
+       "stills": [
+        "mar-bra-1-1.jpg",
+        "mar-bra-1-2.jpg",
+        "mar-bra-1-3.jpg"
+       ]
+      },
+      {
+       "min": "89'",
+       "team": "Brazil",
+       "who": "Rodrigo Júnior",
+       "type": "Open play",
+       "how": "A shot into the corner from Eduardo Pape's pass",
+       "pid": "rodrigo-junior",
+       "s": 95,
+       "t": 97,
+       "e": 108,
+       "stills": [
+        "mar-bra-2-1.jpg",
+        "mar-bra-2-2.jpg",
+        "mar-bra-2-3.jpg"
+       ]
+      }
+     ],
+     "story": "Morocco held Brazil to 0-0 at half-time, with goalkeeper Adam Mouak making a string of saves. Brazil broke through after 74 minutes, when Lucca Caramico headed in Kauê Furquim's cross, and Rodrigo Júnior made it 2-0 a minute from time. Morocco go out in the round of 16; Brazil meet Italy in the quarter-finals.",
+     "keyNumbers": [
+      [
+       "0-0",
+       "at half-time"
+      ],
+      [
+       "74",
+       "minutes before Brazil scored"
+      ],
+      [
+       "12",
+       "Moroccan goals at the tournament"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "A first half held",
+       "p": "Morocco kept Brazil out for 45 minutes. Adam Mouak saved from Eduardo Pape, including a one-on-one after a mistake in Morocco's build-up."
+      },
+      {
+       "h": "The breakthrough",
+       "p": "Brazil scored after 74 minutes: Kauê Furquim crossed from the right and Lucca Caramico headed in from close range."
+      },
+      {
+       "h": "Chasing the game",
+       "p": "Morocco had to come forward, and Rodrigo Júnior, set up by Eduardo Pape, finished into the corner in the 89th minute."
+      },
+      {
+       "h": "What it means",
+       "p": "Morocco leave Qatar after five matches and 12 goals, with Ziyad Baha, Rami Lougmani and Adam Soudi among the names to follow at club level. Brazil meet Italy in the quarter-finals on Monday 7 December."
+      }
+     ],
+     "scout": "Morocco's tournament is over; follow goalkeeper Adam Mouak, who kept Brazil out for 74 minutes, and the attacking group led by Ziyad Baha, Rami Lougmani and Adam Soudi at club level.",
+     "decisions": {
+      "scouts": "Adam Mouak's display against Brazil is the one to add from this match; follow Baha, Lougmani and Soudi at club level.",
+      "coaches": "Morocco held Brazil for 74 minutes, then conceded from a cross and a late shot while chasing the game.",
+      "directors": "Five matches, 12 goals and a round of 16 place: Morocco's depth carried them, but Brazil's chances added up over 90 minutes."
+     },
+     "video": "https://www.youtube.com/watch?v=cuDU-0nJzzU"
+    }
+   ],
+   "close": "Morocco's campaign ends after 5 matches: 2 won, 1 drawn, 2 lost, with 12 goals scored and 7 conceded. They went out in the round of 16, losing 2-0 to Brazil. Top scorers: Ziyad Baha and Rami Lougmani, with 3 goals each. Their players stay on our scout cards below."
+  },
+  {
+   "slug": "tanzania",
+   "name": "Tanzania",
+   "code": "TAN",
+   "flag": "tz",
+   "group": "I",
+   "coach": "Elieneza Nsanganzelu",
+   "route": "U-17 AFCON finalists",
+   "squad": "Final 21 named, home-based and foreign-based players",
+   "matches": [
+    {
+     "date": "Saturday 21 November",
+     "time": "16:00",
+     "home": "Tanzania",
+     "away": "Costa Rica",
+     "venue": "Aspire Zone, Pitch 1",
+     "id": "tan-crc",
+     "score": "2-2",
+     "goals": [
+      {
+       "min": "8'",
+       "team": "Costa Rica",
+       "who": "Urbina",
+       "type": "Open play",
+       "t": 16,
+       "s": 9,
+       "e": 24,
+       "stills": [
+        "tan-crc-1-1.jpg",
+        "tan-crc-1-2.jpg",
+        "tan-crc-1-3.jpg"
+       ]
+      },
+      {
+       "min": "15'",
+       "team": "Costa Rica",
+       "who": "Pilarte",
+       "type": "Open play",
+       "t": 42,
+       "s": 32,
+       "e": 52,
+       "stills": [
+        "tan-crc-2-1.jpg",
+        "tan-crc-2-2.jpg",
+        "tan-crc-2-3.jpg"
+       ]
+      },
+      {
+       "min": "51'",
+       "team": "Tanzania",
+       "who": "Faraji Kayanda",
+       "type": "Open play",
+       "pid": "faraji-kayanda",
+       "apid": "razaki-mbegelendi",
+       "how": "Assist Razaki Mbegelendi",
+       "t": 63,
+       "s": 53,
+       "e": 72,
+       "stills": [
+        "tan-crc-3-1.jpg",
+        "tan-crc-3-2.jpg",
+        "tan-crc-3-3.jpg"
+       ]
+      },
+      {
+       "min": "73'",
+       "team": "Tanzania",
+       "who": "Faraji Kayanda",
+       "type": "Open play",
+       "pid": "faraji-kayanda",
+       "t": 98,
+       "s": 88,
+       "e": 107,
+       "stills": [
+        "tan-crc-4-1.jpg",
+        "tan-crc-4-2.jpg",
+        "tan-crc-4-3.jpg"
+       ]
+      }
+     ],
+     "story": "Tanzania's first match at a U-17 World Cup. Costa Rica led 2-0 after 15 minutes, then Faraji Kayanda scored twice after half-time to earn a 2-2 draw and the Player of the Match award. A first World Cup point for the Serengeti Boys.",
+     "keyNumbers": [
+      [
+       "0-2",
+       "down after 15 minutes"
+      ],
+      [
+       "2",
+       "goals from Faraji Kayanda"
+      ],
+      [
+       "1",
+       "first World Cup point for Tanzania"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "A slow start",
+       "p": "Costa Rica scored twice in the first 15 minutes. Coach Elieneza Nsanganzelu pointed to early defensive lapses."
+      },
+      {
+       "h": "Kayanda turned it round",
+       "p": "Faraji Kayanda scored in the 51st and 73rd minutes, and was named Player of the Match."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Brazil beat Republic of Ireland 2-1, so Brazil lead Group I and Tanzania share second place with Costa Rica. Brazil v Tanzania is on Tuesday 24 November."
+      }
+     ],
+     "scout": "Follow Faraji Kayanda against Brazil on 24 November: two goals in his first World Cup match, against a side that led 2-0.",
+     "video": "https://www.youtube.com/watch?v=hm0molZPbFQ",
+     "decisions": {
+      "scouts": "Faraji Kayanda moved up: two goals and Player of the Match in Tanzania's first World Cup match. Check him against Republic of Ireland on 27 November.",
+      "coaches": "Costa Rica scored twice in 15 minutes. Tanzania start slowly; an opponent should press them early.",
+      "directors": "Two down after 15 minutes and still a point in a first World Cup: the squad answers setbacks, worth noting for a nation at its first World Cup."
+     }
+    },
+    {
+     "date": "Tuesday 24 November",
+     "time": "18:00",
+     "home": "Brazil",
+     "away": "Tanzania",
+     "venue": "Aspire Zone, Pitch 2",
+     "id": "tan-bra",
+     "score": "1-0",
+     "goals": [
+      {
+       "min": "15'",
+       "team": "Brazil",
+       "who": "Richard Wendel",
+       "type": "Open play",
+       "how": "First-time shot from Rodrigo Jr.'s cross",
+       "pid": "richard-wendel",
+       "s": 22,
+       "t": 32,
+       "e": 37,
+       "stills": [
+        "tan-bra-1-1.jpg",
+        "tan-bra-1-2.jpg",
+        "tan-bra-1-3.jpg"
+       ],
+       "apid": "rodrigo-junior"
+      }
+     ],
+     "story": "Brazil's full-back Richard Wendel scored the only goal after 15 minutes with a first-time shot. Tanzania spent long spells defending and still made a couple of chances. Brazil are through to the round of 32; Tanzania are third in Group I on one point.",
+     "keyNumbers": [
+      [
+       "15'",
+       "the only goal, by Richard Wendel"
+      ],
+      [
+       "1",
+       "goal conceded to Brazil in 90 minutes"
+      ],
+      [
+       "1",
+       "point for Tanzania from two matches"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "One goal decided it",
+       "p": "Rodrigo Jr. crossed, Eduardo Conceição missed his contact, and full-back Richard Wendel arrived behind the defence to shoot first time into the corner."
+      },
+      {
+       "h": "Tanzania kept it close",
+       "p": "Two down after 15 minutes against Costa Rica, Tanzania gave Brazil one goal in 90 minutes. Reports say they defended for most of the match and still created a couple of chances."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Brazil have six points and are through. Republic of Ireland beat Costa Rica 2-0 and have three. Tanzania and Costa Rica have one each, Tanzania third on goal difference. Republic of Ireland v Tanzania is on Friday 27 November, 17:00 Doha time."
+      }
+     ],
+     "scout": "Follow Faraji Kayanda, two goals against Costa Rica, against Republic of Ireland on 27 November: Tanzania need a win, and a striker who delivers in a must-win match is worth seeing live.",
+     "video": "https://www.youtube.com/watch?v=oUZTyB9vEKE",
+     "decisions": {
+      "scouts": "Tanzania's defence moved up: one goal conceded to Brazil in 90 minutes. Faraji Kayanda's finishing is the thing to check against Republic of Ireland on 27 November.",
+      "coaches": "Brazil's goal came from a full-back arriving behind the defence. Tanzania defended for long spells and still made a couple of chances.",
+      "directors": "A one-goal defeat to Brazil in a first World Cup: the gap to the top nations is real but small in this match."
+     }
+    },
+    {
+     "date": "Friday 27 November",
+     "time": "17:00",
+     "home": "Republic of Ireland",
+     "away": "Tanzania",
+     "venue": "Aspire Zone, Pitch 1",
+     "id": "tan-irl",
+     "score": "3-1",
+     "goals": [
+      {
+       "min": "6'",
+       "team": "Republic of Ireland",
+       "who": "Cillian Murphy",
+       "type": "Open play",
+       "pid": "cillian-murphy",
+       "s": 10,
+       "t": 19,
+       "e": 30,
+       "stills": [
+        "tan-irl-1-1.jpg",
+        "tan-irl-1-2.jpg",
+        "tan-irl-1-3.jpg"
+       ]
+      },
+      {
+       "min": "18'",
+       "team": "Tanzania",
+       "who": "Luqman Mbalasalu",
+       "type": "Open play",
+       "how": "Close-range finish after Issa Hamis drove into the box down the right and his cross was deflected",
+       "pid": "luqman-mbalasalu",
+       "apid": "issa-hamis",
+       "s": 30,
+       "t": 38,
+       "e": 43,
+       "stills": [
+        "tan-irl-2-1.jpg",
+        "tan-irl-2-2.jpg",
+        "tan-irl-2-3.jpg"
+       ]
+      },
+      {
+       "min": "26'",
+       "team": "Republic of Ireland",
+       "who": "Cillian Murphy",
+       "type": "Open play",
+       "pid": "cillian-murphy",
+       "s": 48,
+       "t": 58,
+       "e": 66,
+       "stills": [
+        "tan-irl-3-1.jpg",
+        "tan-irl-3-2.jpg",
+        "tan-irl-3-3.jpg"
+       ]
+      },
+      {
+       "min": "31'",
+       "team": "Republic of Ireland",
+       "who": "Desmond Armstrong",
+       "type": "Open play",
+       "s": 66,
+       "t": 74,
+       "e": 82,
+       "stills": [
+        "tan-irl-4-1.jpg",
+        "tan-irl-4-2.jpg",
+        "tan-irl-4-3.jpg"
+       ]
+      }
+     ],
+     "story": "Cillian Murphy scored after 6 and 26 minutes and Desmond Armstrong added a third after 31 as Republic of Ireland beat Tanzania 3-1. Luqman Mbalasalu had levelled after 18 minutes. Tanzania finish third in Group I on one point and go home from their first U-17 World Cup.",
+     "keyNumbers": [
+      [
+       "1",
+       "point from three matches at Tanzania's first U-17 World Cup"
+      ],
+      [
+       "3",
+       "Tanzania goals at the tournament, two from Faraji Kayanda"
+      ],
+      [
+       "3",
+       "Ireland goals inside 31 minutes"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "An early hole, then a reply",
+       "p": "Ireland scored after six minutes. Tanzania answered after 18: Issa Hamis drove into the box down the right and Luqman Mbalasalu finished his deflected cross from close range."
+      },
+      {
+       "h": "Two goals in five minutes",
+       "p": "Cillian Murphy's second goal after 26 minutes and Desmond Armstrong's after 31 put Ireland 3-1 up. There were no more goals."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Tanzania finish third in Group I on one point and are out. Brazil win the group with nine points; Ireland, second on six, meet Côte d'Ivoire in the round of 32 on Monday 30 November."
+      }
+     ],
+     "scout": "Luqman Mbalasalu and Issa Hamis made Tanzania's goal against Ireland, and Faraji Kayanda scored twice in the opener: clubs following East African talent should keep all three on their list.",
+     "decisions": {
+      "scouts": "Luqman Mbalasalu and Issa Hamis join the board after combining for the equaliser. Faraji Kayanda ends with two goals from Tanzania's first match.",
+      "coaches": "Tanzania conceded three times in the first 31 minutes. The early phase of matches is the area to work on.",
+      "directors": "A first U-17 World Cup brings one point and three goals: a base for the next generation of the Serengeti Boys."
+     },
+     "video": "https://www.youtube.com/watch?v=s3mKBvL39y8"
+    }
+   ],
+   "close": "Tanzania's campaign ends after 3 matches: 0 won, 1 drawn, 2 lost, with 3 goals scored and 6 conceded. They went out in the group stage. Top scorer: Faraji Kayanda with 2 goals. Their players stay on our scout cards below."
+  },
+  {
+   "slug": "algeria",
+   "name": "Algeria",
+   "code": "ALG",
+   "flag": "dz",
+   "group": "J",
+   "coach": "Amine Ghimouz",
+   "route": "U-17 AFCON quarter-finalist",
+   "squad": "Final 21 named 6 November",
+   "matches": [
+    {
+     "date": "Saturday 21 November",
+     "time": "18:30",
+     "home": "Chile",
+     "away": "Algeria",
+     "venue": "Aspire Zone, Pitch 7",
+     "id": "alg-chi",
+     "score": "4-2",
+     "goals": [
+      {
+       "min": "8'",
+       "team": "Algeria",
+       "who": "Ilyes Mekkaoui",
+       "type": "Open play",
+       "pid": "ilyes-mekkaoui",
+       "apid": "walid-nechab",
+       "how": "Assist Walid Nechab",
+       "t": 12,
+       "s": 9,
+       "e": 22,
+       "stills": [
+        "alg-chi-1-1.jpg",
+        "alg-chi-1-2.jpg",
+        "alg-chi-1-3.jpg"
+       ]
+      },
+      {
+       "min": "15'",
+       "team": "Algeria",
+       "who": "Yacine Abed",
+       "type": "Open play",
+       "pid": "yacine-abed",
+       "apid": "ayoub-dahmas",
+       "how": "Assist Ayoub Dahmas",
+       "t": 32,
+       "s": 22,
+       "e": 40,
+       "stills": [
+        "alg-chi-2-1.jpg",
+        "alg-chi-2-2.jpg",
+        "alg-chi-2-3.jpg"
+       ]
+      },
+      {
+       "min": "21'",
+       "team": "Chile",
+       "who": "Rodrigo Catalán",
+       "type": "Open play",
+       "t": 48,
+       "s": 40,
+       "e": 54,
+       "stills": [
+        "alg-chi-3-1.jpg",
+        "alg-chi-3-2.jpg",
+        "alg-chi-3-3.jpg"
+       ]
+      },
+      {
+       "min": "28'",
+       "team": "Chile",
+       "who": "Lucas López",
+       "type": "Open play",
+       "t": 62,
+       "s": 54,
+       "e": 68,
+       "stills": [
+        "alg-chi-4-1.jpg",
+        "alg-chi-4-2.jpg",
+        "alg-chi-4-3.jpg"
+       ]
+      },
+      {
+       "min": "34'",
+       "team": "Chile",
+       "who": "Amaro Pérez",
+       "type": "Open play",
+       "pid": "amaro-perez",
+       "t": 76,
+       "s": 68,
+       "e": 84,
+       "stills": [
+        "alg-chi-5-1.jpg",
+        "alg-chi-5-2.jpg",
+        "alg-chi-5-3.jpg"
+       ]
+      },
+      {
+       "min": "82'",
+       "team": "Chile",
+       "who": "Jonathan Guerrero",
+       "how": "Confirmed after a VAR review",
+       "type": "Open play",
+       "t": 98,
+       "s": 88,
+       "e": 108,
+       "stills": [
+        "alg-chi-6-1.jpg",
+        "alg-chi-6-2.jpg",
+        "alg-chi-6-3.jpg"
+       ]
+      }
+     ],
+     "story": "Algeria's first U-17 World Cup match in 17 years. Ilyes Mekkaoui and Yacine Abed put them 2-0 up inside 15 minutes, but Chile scored three times before half-time and added a fourth eight minutes from the end.",
+     "keyNumbers": [
+      [
+       "2-0",
+       "Algeria's lead after 15 minutes"
+      ],
+      [
+       "12",
+       "minutes in which Chile scored three"
+      ],
+      [
+       "17",
+       "years since Algeria's last U-17 World Cup"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "A fast start",
+       "p": "Mekkaoui scored after eight minutes and Abed made it 2-0 after 15: Algeria pressed Chile high from the kick-off."
+      },
+      {
+       "h": "Thirteen minutes changed the match",
+       "p": "Chile scored at 21, 28 and 34 minutes. Holding a lead is the lesson to take into the next two matches."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Dominican Republic and Montenegro drew 1-1, so Chile lead Group J. Algeria play Montenegro on 24 November, and a win would put them back in the race for the round of 32."
+      }
+     ],
+     "scout": "Mekkaoui and Abed both scored against Chile: follow them against Montenegro on 24 November.",
+     "video": "https://www.youtube.com/watch?v=WT7KY2ko_ig",
+     "decisions": {
+      "scouts": "Ilyes Mekkaoui and Yacine Abed moved up: both scored inside 15 minutes. Still to check: whether Algeria can hold a lead, against the Dominican Republic on 27 November.",
+      "coaches": "Algeria pressed high from the kick-off and led 2-0; Chile then scored three times in 13 minutes. Survive the early press and Algeria can be hurt.",
+      "directors": "A 2-0 lead lost in 13 minutes: game management is the gap between this squad and the knockout rounds."
+     }
+    },
+    {
+     "date": "Tuesday 24 November",
+     "time": "18:30",
+     "home": "Algeria",
+     "away": "Montenegro",
+     "venue": "Aspire Zone, Pitch 7",
+     "id": "alg-mne",
+     "score": "2-1",
+     "goals": [
+      {
+       "min": "41'",
+       "team": "Montenegro",
+       "who": "Yazid Tifrani",
+       "type": "Own goal",
+       "s": 24,
+       "t": 33,
+       "e": 39,
+       "stills": [
+        "alg-mne-1-1.jpg",
+        "alg-mne-1-2.jpg",
+        "alg-mne-1-3.jpg"
+       ]
+      },
+      {
+       "min": "67'",
+       "team": "Algeria",
+       "who": "Yacine Abed",
+       "type": "Penalty",
+       "how": "Won the penalty himself; an earlier spot kick hit the bar",
+       "pid": "yacine-abed",
+       "s": 80,
+       "t": 90,
+       "e": 92,
+       "stills": [
+        "alg-mne-2-1.jpg",
+        "alg-mne-2-2.jpg",
+        "alg-mne-2-3.jpg"
+       ]
+      },
+      {
+       "min": "81'",
+       "team": "Algeria",
+       "who": "Yacine Abed",
+       "type": "Open play",
+       "how": "Solo run after a midfield interception",
+       "pid": "yacine-abed",
+       "s": 93,
+       "t": 102,
+       "e": 112,
+       "stills": [
+        "alg-mne-3-1.jpg",
+        "alg-mne-3-2.jpg",
+        "alg-mne-3-3.jpg"
+       ]
+      }
+     ],
+     "story": "Algeria's first win at a U-17 World Cup. Montenegro led at half-time through an own goal. Yacine Abed hit the bar with a first penalty, scored a second one after 67 minutes and won the match with a solo run nine minutes from time.",
+     "keyNumbers": [
+      [
+       "3",
+       "goals in two matches for Yacine Abed"
+      ],
+      [
+       "0-1",
+       "Algeria behind at half-time"
+      ],
+      [
+       "1st",
+       "U-17 World Cup win for Algeria"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Abed carried the attack",
+       "p": "Yacine Abed's first penalty, a Panenka, hit the bar. He then won a second penalty and scored it after 67 minutes, and finished a solo run after a midfield interception for the winner. He has three of Algeria's four goals at the tournament."
+      },
+      {
+       "h": "Turned round after the break",
+       "p": "An own goal four minutes before half-time put Montenegro ahead. Algeria turned the match in the last 25 minutes, after losing a 2-0 lead against Chile in their opener."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "The Dominican Republic beat Chile 2-1 and lead Group J on four points. Algeria and Chile have three each, Chile ahead on goal difference, and Montenegro one. Algeria v Dominican Republic is on Friday 27 November, 18:00 Doha time; the eight best third-placed teams also go through."
+      }
+     ],
+     "scout": "Follow Yacine Abed against the Dominican Republic on 27 November: three goals in two matches, a penalty scored after a miss, and a match-winning solo run. Clubs looking for a forward who takes responsibility should see him live.",
+     "decisions": {
+      "scouts": "Yacine Abed moved up: three of Algeria's four goals, a penalty scored after a miss and a winning solo run. Check him against the Dominican Republic on 27 November.",
+      "coaches": "Algeria trailed at half-time and turned the match in the last 25 minutes. They do not stop pushing when they are behind.",
+      "directors": "Algeria's first U-17 World Cup win depends heavily on one player: three of four goals from Abed. Spreading the threat is the next step."
+     },
+     "video": "https://www.youtube.com/watch?v=xQHNGqL_juo"
+    },
+    {
+     "date": "Friday 27 November",
+     "time": "18:00",
+     "home": "Algeria",
+     "away": "Dominican Republic",
+     "venue": "Aspire Zone, Pitch 2",
+     "id": "alg-dom",
+     "score": "1-0",
+     "goals": [
+      {
+       "min": "27'",
+       "team": "Algeria",
+       "who": "Yacine Abed",
+       "type": "Open play",
+       "how": "Finished Ramy Benkhiat's cut-back from the right",
+       "pid": "yacine-abed",
+       "apid": "ramy-benkhiat",
+       "s": 46,
+       "t": 57,
+       "e": 64,
+       "stills": [
+        "alg-dom-1-1.jpg",
+        "alg-dom-1-2.jpg",
+        "alg-dom-1-3.jpg"
+       ]
+      }
+     ],
+     "story": "Yacine Abed scored the only goal after 27 minutes, from Ramy Benkhiat's cut-back, as Algeria beat the Dominican Republic 1-0. Algeria finish second in Group J on six points and reach the round of 32 for the first time.",
+     "keyNumbers": [
+      [
+       "4",
+       "goals for Yacine Abed, one in every group match"
+      ],
+      [
+       "6",
+       "points, second in Group J behind Chile"
+      ],
+      [
+       "1st",
+       "U-17 World Cup knockout round for Algeria"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Abed again",
+       "p": "Ramy Benkhiat cut the ball back from the right and Yacine Abed finished after 27 minutes. Abed has scored in all three group matches and has four of Algeria's five goals."
+      },
+      {
+       "h": "A first clean sheet",
+       "p": "After conceding four against Chile and one against Montenegro, Algeria kept the Dominican Republic out for 90 minutes."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Chile beat Montenegro 1-0 and win Group J on their head-to-head win over Algeria. Algeria are second on six points and the Dominican Republic go through as one of the best third-placed teams. Algeria meet Venezuela in the round of 32 on Tuesday 1 December, 18:30 Doha time."
+      }
+     ],
+     "scout": "Follow Yacine Abed and Ramy Benkhiat against Venezuela on 1 December: Abed has scored in every group match and Benkhiat made the winner. Clubs looking for a forward who decides tight matches should see Abed live.",
+     "decisions": {
+      "scouts": "Yacine Abed moved up again: four goals, one in every group match. Ramy Benkhiat joins the board with the assist for the winner.",
+      "coaches": "Algeria won a tight match without conceding, after leaking five goals in their first two matches.",
+      "directors": "Algeria reach a U-17 World Cup knockout round for the first time. Four of their five goals came from one player."
+     },
+     "video": "https://www.youtube.com/watch?v=JAc58y50MT0"
+    },
+    {
+     "date": "Tuesday 1 December",
+     "time": "18:30",
+     "home": "Venezuela",
+     "away": "Algeria",
+     "venue": "Aspire Zone, Pitch 8",
+     "stage": "Round of 32",
+     "id": "alg-ven",
+     "score": "2-0",
+     "story": "Santiago Sánchez put Venezuela ahead after 37 minutes. Yacine Abed, Algeria's scorer in every group match, was sent off for a second yellow card after 78 minutes, and Daniel Chirinos made it 2-0 four minutes later. Algeria are out after their first U-17 World Cup knockout match; Venezuela meet Mali in the round of 16.",
+     "keyNumbers": [
+      [
+       "78'",
+       "Yacine Abed sent off"
+      ],
+      [
+       "9",
+       "attempts on goal by Algeria, to Venezuela's 10"
+      ],
+      [
+       "4",
+       "Yacine Abed's goals at the tournament"
+      ]
+     ],
+     "goals": [
+      {
+       "min": "37'",
+       "team": "Venezuela",
+       "who": "Santiago Sánchez",
+       "s": 35,
+       "t": 44,
+       "e": 48,
+       "stills": [
+        "alg-ven-1-1.jpg",
+        "alg-ven-1-2.jpg",
+        "alg-ven-1-3.jpg"
+       ]
+      },
+      {
+       "min": "82'",
+       "team": "Venezuela",
+       "who": "Daniel Chirinos",
+       "s": 89,
+       "t": 95,
+       "e": 100,
+       "stills": [
+        "alg-ven-2-1.jpg",
+        "alg-ven-2-2.jpg",
+        "alg-ven-2-3.jpg"
+       ]
+      }
+     ],
+     "scout": "Yacine Abed scored in every group match and stays the name to follow at club level; Ramy Benkhiat and Ilyes Mekkaoui stay on the board too.",
+     "video": "https://www.youtube.com/watch?v=pIhm6HZ95Ps"
+    }
+   ],
+   "close": "Algeria's campaign ends after 4 matches: 2 won, 0 drawn, 2 lost, with 5 goals scored and 7 conceded. They went out in the round of 32, losing 2-0 to Venezuela. Top scorer: Yacine Abed with 4 goals. Their players stay on our scout cards below."
+  },
+  {
+   "slug": "cameroon",
+   "name": "Cameroon",
+   "code": "CMR",
+   "flag": "cm",
+   "group": "K",
+   "coach": "Thomas Libiih",
+   "route": "U-17 AFCON quarter-finalist",
+   "squad": "Final 21 registered; in Doha since 7 November",
+   "matches": [
+    {
+     "date": "Saturday 21 November",
+     "time": "16:30",
+     "home": "Cameroon",
+     "away": "Venezuela",
+     "venue": "Aspire Zone, Pitch 5",
+     "id": "cmr-ven",
+     "score": "1-2",
+     "goals": [
+      {
+       "min": "29'",
+       "team": "Venezuela",
+       "who": "Román Lozada",
+       "type": "Open play",
+       "pid": "roman-lozada",
+       "t": 28,
+       "s": 18,
+       "e": 37,
+       "stills": [
+        "cmr-ven-1-1.jpg",
+        "cmr-ven-1-2.jpg",
+        "cmr-ven-1-3.jpg"
+       ]
+      },
+      {
+       "min": "59'",
+       "team": "Venezuela",
+       "who": "Santiago Sánchez",
+       "type": "Open play",
+       "t": 60,
+       "s": 50,
+       "e": 70,
+       "stills": [
+        "cmr-ven-2-1.jpg",
+        "cmr-ven-2-2.jpg",
+        "cmr-ven-2-3.jpg"
+       ]
+      },
+      {
+       "min": "90+2'",
+       "team": "Cameroon",
+       "who": "Aviel Hentcho",
+       "type": "Open play",
+       "pid": "aviel-hentcho",
+       "apid": "emmanuel-eone",
+       "how": "Assist Emmanuel Eone",
+       "t": 94,
+       "s": 84,
+       "e": 102,
+       "stills": [
+        "cmr-ven-3-1.jpg",
+        "cmr-ven-3-2.jpg",
+        "cmr-ven-3-3.jpg"
+       ]
+      }
+     ],
+     "story": "Venezuela led through Román Lozada before half-time and Santiago Sánchez just before the hour. Eric Bolo was sent off for a second yellow card late on, and Aviel Hentcho pulled one back for Cameroon in added time.",
+     "keyNumbers": [
+      [
+       "0-2",
+       "after 59 minutes"
+      ],
+      [
+       "90+2'",
+       "Aviel Hentcho's goal"
+      ],
+      [
+       "10",
+       "men at the end, after a second yellow card"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Venezuela took their chances",
+       "p": "Román Lozada, the Player of the Match, scored after 29 minutes and Santiago Sánchez doubled the lead after 59."
+      },
+      {
+       "h": "A late reply with ten men",
+       "p": "Eric Bolo was sent off late on; Aviel Hentcho still scored in added time."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Mexico beat Romania 1-0, so Venezuela and Mexico lead Group K. Cameroon play Mexico on 24 November and need points to stay in the race."
+      }
+     ],
+     "scout": "Aviel Hentcho scored with Cameroon down to ten men: follow him against Mexico on 24 November.",
+     "video": "https://www.youtube.com/watch?v=oM7dheOycno",
+     "decisions": {
+      "scouts": "Aviel Hentcho moved up: a goal in added time with Cameroon down to ten men. Check him against Romania on 27 November.",
+      "coaches": "Venezuela scored before half-time and just before the hour. Cameroon's reply came only in added time.",
+      "directors": "Two goals conceded and a red card in the opener: discipline and defending are the areas to work on in this squad."
+     }
+    },
+    {
+     "date": "Tuesday 24 November",
+     "time": "16:30",
+     "home": "Mexico",
+     "away": "Cameroon",
+     "venue": "Aspire Zone, Pitch 5",
+     "id": "cmr-mex",
+     "score": "4-0",
+     "goals": [
+      {
+       "min": "51'",
+       "team": "Mexico",
+       "who": "Miguel Rivera",
+       "type": "Open play",
+       "pid": "miguel-rivera",
+       "s": 25,
+       "t": 32,
+       "e": 37,
+       "stills": [
+        "cmr-mex-1-1.jpg",
+        "cmr-mex-1-2.jpg",
+        "cmr-mex-1-3.jpg"
+       ]
+      },
+      {
+       "min": "57'",
+       "team": "Mexico",
+       "who": "Adán Sánchez",
+       "type": "Penalty",
+       "how": "After a foul by Ulrick Kenfack",
+       "s": 43,
+       "t": 59,
+       "e": 65,
+       "stills": [
+        "cmr-mex-2-1.jpg",
+        "cmr-mex-2-2.jpg",
+        "cmr-mex-2-3.jpg"
+       ]
+      },
+      {
+       "min": "75'",
+       "team": "Mexico",
+       "who": "Gerson Gutiérrez",
+       "type": "Open play",
+       "how": "Close-range finish",
+       "pid": "gerson-gutierrez",
+       "s": 74,
+       "t": 78,
+       "e": 82,
+       "stills": [
+        "cmr-mex-3-1.jpg",
+        "cmr-mex-3-2.jpg",
+        "cmr-mex-3-3.jpg"
+       ]
+      },
+      {
+       "min": "81'",
+       "team": "Mexico",
+       "who": "Gerson Gutiérrez",
+       "type": "Open play",
+       "how": "Close-range finish; assist Adán Sánchez",
+       "pid": "gerson-gutierrez",
+       "s": 92,
+       "t": 98,
+       "e": 100,
+       "stills": [
+        "cmr-mex-4-1.jpg",
+        "cmr-mex-4-2.jpg",
+        "cmr-mex-4-3.jpg"
+       ]
+      }
+     ],
+     "story": "Goalless at half-time, Cameroon conceded four times in 30 minutes after the break. Miguel Rivera opened the scoring, Adán Sánchez scored a penalty and Gerson Gutiérrez added two from close range. Cameroon are bottom of Group K without a point.",
+     "keyNumbers": [
+      [
+       "0-0",
+       "at half-time"
+      ],
+      [
+       "4",
+       "Mexico goals in 30 minutes"
+      ],
+      [
+       "0",
+       "points for Cameroon from two matches"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "A solid first half",
+       "p": "Cameroon held Mexico in a mid-block for 45 minutes and had 53% of the ball at half-time, with midfielder William Gueke the standout (Allez Les Lions)."
+      },
+      {
+       "h": "Then the match turned",
+       "p": "Mexico had 60% of the ball after the break and put six of their 15 shots on target. Rivera scored six minutes into the half and the penalty followed six minutes later. Coach Thomas Libiih made changes on 58 and 78 minutes."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Mexico and Venezuela have six points each and are through. Cameroon and Romania have none, Romania ahead on goal difference. Romania v Cameroon is on Friday 27 November, 19:00 Doha time: only a win keeps Cameroon in the race for a best third place."
+      }
+     ],
+     "scout": "Follow Aviel Hentcho, Cameroon's only scorer so far, against Romania on 27 November: Cameroon need a win, and how this squad answers a 4-0 defeat is what clubs should judge it on.",
+     "video": "https://www.youtube.com/watch?v=_Zco_huNr8U",
+     "decisions": {
+      "scouts": "Midfielder William Gueke was the standout of a solid first half (Allez Les Lions). Still to check: Cameroon's reply to a 4-0 defeat, against Romania on 27 November.",
+      "coaches": "Cameroon held a mid-block for 45 minutes, then Mexico scored four in 30. The second half is where this side can be opened up.",
+      "directors": "A good first half against a side that is through, then four goals conceded: the gap is in staying organised for 90 minutes."
+     }
+    },
+    {
+     "date": "Friday 27 November",
+     "time": "19:00",
+     "home": "Romania",
+     "away": "Cameroon",
+     "venue": "Aspire Zone, Pitch 8",
+     "id": "cmr-rou",
+     "score": "3-1",
+     "goals": [
+      {
+       "min": "46'",
+       "team": "Romania",
+       "who": "Matei Pădure",
+       "type": "Open play",
+       "s": 32,
+       "t": 39,
+       "e": 42,
+       "stills": [
+        "cmr-rou-1-1.jpg",
+        "cmr-rou-1-2.jpg",
+        "cmr-rou-1-3.jpg"
+       ]
+      },
+      {
+       "min": "49'",
+       "team": "Romania",
+       "who": "Eduardo Bodnar",
+       "type": "Open play",
+       "s": 47,
+       "t": 54,
+       "e": 57,
+       "stills": [
+        "cmr-rou-2-1.jpg",
+        "cmr-rou-2-2.jpg",
+        "cmr-rou-2-3.jpg"
+       ]
+      },
+      {
+       "min": "61'",
+       "team": "Romania",
+       "who": "Denis Aevoaei",
+       "type": "Open play",
+       "s": 61,
+       "t": 74,
+       "e": 78,
+       "stills": [
+        "cmr-rou-3-1.jpg",
+        "cmr-rou-3-2.jpg",
+        "cmr-rou-3-3.jpg"
+       ]
+      },
+      {
+       "min": "90+3'",
+       "team": "Cameroon",
+       "who": "Bassirou Nkoto",
+       "type": "Open play",
+       "s": 94,
+       "t": 102,
+       "e": 108,
+       "stills": [
+        "cmr-rou-4-1.jpg",
+        "cmr-rou-4-2.jpg",
+        "cmr-rou-4-3.jpg"
+       ]
+      }
+     ],
+     "story": "Goalless at half-time, Romania scored three times between the 46th and 61st minutes and beat Cameroon 3-1. Cameroon scored in added time. They finish bottom of Group K without a point; Mexico and Venezuela go through.",
+     "keyNumbers": [
+      [
+       "0",
+       "points from three matches"
+      ],
+      [
+       "15",
+       "minutes in which Romania scored three times after half-time"
+      ],
+      [
+       "2",
+       "Cameroon goals at the tournament, both in added time"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Undone after the break",
+       "p": "Cameroon held Romania to 0-0 at half-time. Matei Pădure scored at the start of the second half, Eduardo Bodnar three minutes later and Denis Aevoaei after 61 minutes."
+      },
+      {
+       "h": "The same story as against Mexico",
+       "p": "Against Mexico and Romania, Cameroon were level at half-time and conceded seven goals after it. Holding the shape for 90 minutes is the lesson from Qatar."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Cameroon finish fourth in Group K and go home. Mexico and Venezuela drew 0-0 and both go through, Mexico first on goal difference; Romania are third on three points and also out."
+      }
+     ],
+     "scout": "Cameroon go home, but Aviel Hentcho, Emmanuel Eone and Karel Krys stay on the board: clubs can follow their next youth international with us.",
+     "decisions": {
+      "scouts": "No new Cameroon cards from this match. Aviel Hentcho, Emmanuel Eone and Karel Krys stay on the board for their next youth international.",
+      "coaches": "Two of three matches were lost after a goalless first half: the second-half drop is the pattern to fix.",
+      "directors": "No points from three matches. The squad's group-stage record stays on the board for clubs to follow."
+     },
+     "video": "https://www.youtube.com/watch?v=QiS1_GGqOUQ"
+    }
+   ],
+   "close": "Cameroon's campaign ends after 3 matches: 0 won, 0 drawn, 3 lost, with 2 goals scored and 9 conceded. They went out in the group stage. Top scorers: Aviel Hentcho and Bassirou Nkoto, with 1 goal each. Their players stay on our scout cards below."
+  },
+  {
+   "slug": "mozambique",
+   "name": "Mozambique",
+   "code": "MOZ",
+   "flag": "mz",
+   "group": "C",
+   "coach": "Luís Guerreiro",
+   "route": "Play-off: 1-1 with Ethiopia, won 5-4 on penalties",
+   "squad": "Final 21 named 12 November",
+   "matches": [
+    {
+     "id": "moz-den",
+     "date": "Thursday 19 November",
+     "time": "18:00",
+     "home": "Mozambique",
+     "away": "Denmark",
+     "score": "4-0",
+     "venue": "Aspire Zone",
+     "video": "https://www.youtube.com/watch?v=q2mJhZKfF28",
+     "goals": [
+      {
+       "min": "4'",
+       "team": "Mozambique",
+       "who": "Khensane Machel",
+       "how": "Finish from the edge of the box after a break; assist Chauson Nhabanga",
+       "t": 17,
+       "s": 5,
+       "e": 24,
+       "type": "Transition",
+       "pid": "khensane-machel",
+       "apid": "chausson-nhabanga",
+       "stills": [
+        "moz-den-1-1.jpg",
+        "moz-den-1-2.jpg",
+        "moz-den-1-3.jpg"
+       ]
+      },
+      {
+       "min": "32'",
+       "team": "Mozambique",
+       "who": "Alírio Cuna Júnior",
+       "how": "Sliding finish at the near post on the counter",
+       "t": 54,
+       "s": 42,
+       "e": 60,
+       "type": "Counter-attack",
+       "pid": "alirio-cuna",
+       "stills": [
+        "moz-den-2-1.jpg",
+        "moz-den-2-2.jpg",
+        "moz-den-2-3.jpg"
+       ]
+      },
+      {
+       "min": "44'",
+       "team": "Mozambique",
+       "who": "Alírio Cuna Júnior",
+       "how": "Close-range finish",
+       "t": 76,
+       "s": 66,
+       "e": 82,
+       "type": "Inside the box",
+       "pid": "alirio-cuna",
+       "stills": [
+        "moz-den-3-1.jpg",
+        "moz-den-3-2.jpg",
+        "moz-den-3-3.jpg"
+       ]
+      },
+      {
+       "min": "90+1'",
+       "team": "Mozambique",
+       "who": "Joaquim Mubai",
+       "how": "Into an empty net after the keeper was beaten",
+       "t": 105,
+       "s": 95,
+       "e": 110,
+       "type": "Late break",
+       "pid": "joaquim-mubai",
+       "stills": [
+        "moz-den-4-1.jpg",
+        "moz-den-4-2.jpg",
+        "moz-den-4-3.jpg"
+       ]
+      }
+     ],
+     "story": "Africa's first win of the tournament, in Mozambique's first U-17 World Cup match. They led inside four minutes and were 3-0 up at half-time. Captain Diego Elias Pelembe ran midfield with Khensane Machel and Valentim Pacane. Mozambique top Group C after Australia beat Argentina 2-0.",
+     "scout": "Machel and Cuna Júnior are the names to follow against Argentina on Sunday: both scored from fast breaks against a European side.",
+     "keyNumbers": [
+      [
+       "4'",
+       "the opening goal"
+      ],
+      [
+       "3-0",
+       "at half-time"
+      ],
+      [
+       "3",
+       "different scorers"
+      ],
+      [
+       "+4",
+       "goal difference after one match"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "Built to hurt teams on the break",
+       "p": "Two of the first three goals came from fast breaks: Machel finishing from the edge of the box four minutes in, then Cuna Júnior sliding in at the near post on a counter. Denmark had to commit players forward and Mozambique punished the space behind them."
+      },
+      {
+       "h": "The game was won before half-time",
+       "p": "Goals at 4, 32 and 44 minutes meant Mozambique could manage the second half, and they still added a fourth in added time. For a side in its first U-17 World Cup, controlling a European opponent for 90 minutes is the headline."
+      },
+      {
+       "h": "Goals from three different players",
+       "p": "Machel, Cuna Júnior and Mubai all scored: the threat is spread across the team, which makes Mozambique harder to plan against."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Three points and a +4 goal difference put Mozambique top of Group C. The group winners, the runners-up and the eight best third-placed teams reach the round of 32, so another result against Argentina or Australia would all but secure a place. Argentina lost 2-0 to Australia and must now come at Mozambique, which suits a side this quick on the break."
+      }
+     ],
+     "decisions": {
+      "scouts": "Khensane Machel and Alírio Cuna Júnior moved up: both scored from fast breaks. Follow them in the knockout rounds.",
+      "coaches": "Two of the first three goals came from fast breaks. Committing players forward against Mozambique leaves space they punish.",
+      "directors": "Mozambique controlled a European side for 90 minutes in their first U-17 World Cup: a squad built to play on the break."
+     }
+    },
+    {
+     "date": "Sunday 22 November",
+     "time": "18:30",
+     "home": "Argentina",
+     "away": "Mozambique",
+     "venue": "Aspire Zone, Pitch 7",
+     "id": "moz-arg",
+     "score": "2-1",
+     "goals": [
+      {
+       "min": "5'",
+       "team": "Argentina",
+       "who": "Machuca",
+       "type": "Open play",
+       "t": 26,
+       "s": 16,
+       "e": 35,
+       "stills": [
+        "moz-arg-1-1.jpg",
+        "moz-arg-1-2.jpg",
+        "moz-arg-1-3.jpg"
+       ]
+      },
+      {
+       "min": "32'",
+       "team": "Argentina",
+       "who": "Escobar",
+       "type": "Open play",
+       "apid": "juan-cruz-policella",
+       "how": "Assist Juan Cruz Policella",
+       "t": 60,
+       "s": 50,
+       "e": 68,
+       "stills": [
+        "moz-arg-2-1.jpg",
+        "moz-arg-2-2.jpg",
+        "moz-arg-2-3.jpg"
+       ]
+      },
+      {
+       "min": "45+1'",
+       "team": "Mozambique",
+       "who": "Alírio Cuna Júnior",
+       "type": "Open play",
+       "pid": "alirio-cuna",
+       "t": 78,
+       "s": 68,
+       "e": 87,
+       "stills": [
+        "moz-arg-3-1.jpg",
+        "moz-arg-3-2.jpg",
+        "moz-arg-3-3.jpg"
+       ]
+      }
+     ],
+     "story": "Argentina scored after five minutes and again after 32. Alírio Cuna Júnior pulled one back in first-half added time, his third goal of the tournament, but Argentina held on for their first win.",
+     "keyNumbers": [
+      [
+       "3",
+       "goals for Alírio Cuna Júnior in two matches"
+      ],
+      [
+       "45+1'",
+       "Mozambique's reply"
+      ],
+      [
+       "+3",
+       "goal difference, second in Group C"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "An early setback",
+       "p": "Argentina led after five minutes, the opposite of the start Mozambique made against Denmark."
+      },
+      {
+       "h": "Cuna Júnior again",
+       "p": "His goal just before half-time made it three in two matches, Africa's leading scorer so far at the tournament."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Denmark and Australia drew 0-0. Australia lead Group C on four points; Mozambique are second on three with a +3 goal difference, ahead of Argentina, before meeting Australia on Wednesday 25 November."
+      }
+     ],
+     "scout": "Alírio Cuna Júnior has three goals in two matches: follow him and captain Diego Elias Pelembe against Australia on 25 November.",
+     "video": "https://www.youtube.com/watch?v=suCdUiuhBLU",
+     "decisions": {
+      "scouts": "Alírio Cuna Júnior moved up: three goals in two matches. Still to check: how he does when Mozambique start behind, in the knockout rounds.",
+      "coaches": "Argentina scored after five minutes and led 2-0 after 32. Scoring first forced Mozambique to chase, the opposite of their win over Denmark.",
+      "directors": "A win over Denmark, then a one-goal defeat by Argentina: against the top nations the margin in this match was one goal."
+     }
+    },
+    {
+     "date": "Wednesday 25 November",
+     "time": "18:30",
+     "home": "Australia",
+     "away": "Mozambique",
+     "venue": "Aspire Zone, Pitch 8",
+     "id": "moz-aus",
+     "score": "2-2",
+     "goals": [
+      {
+       "min": "18'",
+       "team": "Mozambique",
+       "who": "Nhampule Junior",
+       "type": "Open play",
+       "pid": "nhampule-junior",
+       "s": 11,
+       "t": 18,
+       "e": 24,
+       "stills": [
+        "moz-aus-1-1.jpg",
+        "moz-aus-1-2.jpg",
+        "moz-aus-1-3.jpg"
+       ]
+      },
+      {
+       "min": "28'",
+       "team": "Mozambique",
+       "who": "Khensane Machel",
+       "type": "Open play",
+       "how": "His second goal of the tournament",
+       "pid": "khensane-machel",
+       "s": 27,
+       "t": 37,
+       "e": 42,
+       "stills": [
+        "moz-aus-2-1.jpg",
+        "moz-aus-2-2.jpg",
+        "moz-aus-2-3.jpg"
+       ]
+      },
+      {
+       "min": "44'",
+       "team": "Australia",
+       "who": "Luke Becvinovski",
+       "type": "Open play",
+       "s": 56,
+       "t": 65,
+       "e": 71,
+       "stills": [
+        "moz-aus-3-1.jpg",
+        "moz-aus-3-2.jpg",
+        "moz-aus-3-3.jpg"
+       ]
+      },
+      {
+       "min": "76'",
+       "team": "Australia",
+       "who": "Georgio Hassarati",
+       "type": "Open play",
+       "how": "Australia's captain levels",
+       "s": 91,
+       "t": 98,
+       "e": 106,
+       "stills": [
+        "moz-aus-4-1.jpg",
+        "moz-aus-4-2.jpg",
+        "moz-aus-4-3.jpg"
+       ]
+      }
+     ],
+     "story": "Mozambique led 2-0 inside half an hour through Nhampule Junior and Khensane Machel. Australia's Luke Becvinovski pulled one back before half-time and captain Georgio Hassarati equalised after 76 minutes. Mozambique finish third in Group C on four points.",
+     "keyNumbers": [
+      [
+       "2-0",
+       "lead after 28 minutes"
+      ],
+      [
+       "7",
+       "goals in three group matches"
+      ],
+      [
+       "4",
+       "points, third in Group C"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "A fast start",
+       "p": "Nhampule Junior scored after 18 minutes and Khensane Machel, who also scored against Denmark, made it 2-0 after 28."
+      },
+      {
+       "h": "Australia came back",
+       "p": "Luke Becvinovski scored just before half-time and captain Georgio Hassarati levelled after 76 minutes. Australia win the group on five points."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Mozambique and Argentina both finish on four points; Argentina take second place on their 2-1 win over Mozambique. Four points and a goal difference of +3 should put Mozambique among the eight best third-placed teams, confirmed when the group stage ends on 27 November."
+      }
+     ],
+     "scout": "Follow Alírio Cuna Júnior (three goals) and Khensane Machel (two) in the knockout rounds: Mozambique scored seven times in their first World Cup group.",
+     "decisions": {
+      "scouts": "Khensane Machel moved up: his second goal of the tournament. Follow him and Alírio Cuna Júnior (three goals) in the knockout rounds.",
+      "coaches": "Mozambique led 2-0 after 28 minutes and Australia came back to 2-2. Holding a lead is what an opponent should test.",
+      "directors": "Seven goals in a first World Cup group, but a 2-0 lead against Australia ended 2-2: closing out matches is the gap to work on."
+     },
+     "video": "https://www.youtube.com/watch?v=m329TQAKbyI"
+    },
+    {
+     "date": "Monday 30 November",
+     "time": "16:00",
+     "home": "Brazil",
+     "away": "Mozambique",
+     "venue": "Aspire Zone, Pitch 1",
+     "stage": "Round of 32",
+     "id": "moz-bra",
+     "score": "5-0",
+     "goals": [
+      {
+       "min": "52'",
+       "team": "Brazil",
+       "who": "Rodrigo Júnior",
+       "type": "Open play",
+       "how": "Tapped in after Mozambique's goalkeeper saved and spilled the first shot",
+       "pid": "rodrigo-junior",
+       "s": 31,
+       "t": 35,
+       "e": 47,
+       "stills": [
+        "moz-bra-1-1.jpg",
+        "moz-bra-1-2.jpg",
+        "moz-bra-1-3.jpg"
+       ]
+      },
+      {
+       "min": "64'",
+       "team": "Brazil",
+       "who": "João Couto",
+       "type": "Open play",
+       "how": "Finished Rodrigo Júnior's low pass across goal on the counter-attack",
+       "pid": "joao-couto",
+       "apid": "rodrigo-junior",
+       "s": 47,
+       "t": 57,
+       "e": 60,
+       "stills": [
+        "moz-bra-2-1.jpg",
+        "moz-bra-2-2.jpg",
+        "moz-bra-2-3.jpg"
+       ]
+      },
+      {
+       "min": "70'",
+       "team": "Brazil",
+       "who": "Kauê Furquim",
+       "type": "Open play",
+       "s": 66,
+       "t": 72,
+       "e": 79,
+       "stills": [
+        "moz-bra-3-1.jpg",
+        "moz-bra-3-2.jpg",
+        "moz-bra-3-3.jpg"
+       ]
+      },
+      {
+       "min": "85'",
+       "team": "Brazil",
+       "who": "Lucas Emanuel",
+       "type": "Open play",
+       "how": "The substitute's first goal",
+       "pid": "lucas-emanuel",
+       "s": 80,
+       "t": 84,
+       "e": 90,
+       "stills": [
+        "moz-bra-4-1.jpg",
+        "moz-bra-4-2.jpg",
+        "moz-bra-4-3.jpg"
+       ]
+      },
+      {
+       "min": "90+1'",
+       "team": "Brazil",
+       "who": "Lucas Emanuel",
+       "type": "Open play",
+       "how": "His second, in stoppage time",
+       "pid": "lucas-emanuel",
+       "s": 95,
+       "t": 100,
+       "e": 104,
+       "stills": [
+        "moz-bra-5-1.jpg",
+        "moz-bra-5-2.jpg",
+        "moz-bra-5-3.jpg"
+       ]
+      }
+     ],
+     "story": "Mozambique held Brazil to 0-0 at half-time in their first World Cup knockout match. Brazil scored all five goals after the break: Rodrigo Júnior after 52 minutes, then João Couto, Kauê Furquim and two late goals from substitute Lucas Emanuel. Mozambique go home after a first World Cup with seven goals and a 4-0 win over Denmark.",
+     "keyNumbers": [
+      [
+       "0-0",
+       "at half-time"
+      ],
+      [
+       "5",
+       "Brazil goals after the break"
+      ],
+      [
+       "7",
+       "Mozambique goals at their first World Cup"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "A first half held",
+       "p": "Mozambique kept Brazil out for 45 minutes. The first goal came after 52 minutes, when their goalkeeper saved but spilled the ball to Rodrigo Júnior."
+      },
+      {
+       "h": "The game opened up",
+       "p": "Once behind, Mozambique had to come forward and Brazil scored three times in 18 minutes, the second from a counter-attack finished by Player of the Match João Couto."
+      },
+      {
+       "h": "What it means",
+       "p": "Mozambique's first World Cup ends in the round of 32 with a win over Denmark, a 2-2 draw with Australia and seven goals. Brazil meet Morocco in the round of 16 on Thursday 3 December."
+      }
+     ],
+     "scout": "Mozambique's tournament is over; follow their players at club level, led by Alírio Cuna Júnior (three goals) and Khensane Machel (two).",
+     "decisions": {
+      "scouts": "Alírio Cuna Júnior and Khensane Machel finish with five of Mozambique's seven goals: follow them at club level from here.",
+      "coaches": "Mozambique held Brazil for 45 minutes, then conceded five in the second half.",
+      "directors": "A first World Cup with a 4-0 win and a knockout place. The step to the next level is holding shape for 90 minutes against the best sides."
+     },
+     "video": "https://www.youtube.com/watch?v=JldIa-pCM6k"
+    }
+   ],
+   "close": "Mozambique's campaign ends after 4 matches: 1 won, 1 drawn, 2 lost, with 7 goals scored and 9 conceded. They went out in the round of 32, losing 5-0 to Brazil. Top scorer: Alírio Cuna Júnior with 3 goals. Their players stay on our scout cards below."
+  },
+  {
+   "slug": "uganda",
+   "name": "Uganda",
+   "code": "UGA",
+   "flag": "ug",
+   "group": "B",
+   "coach": "Laryea Kingston",
+   "route": "Play-off: 2-2 with Ghana, won 8-7 on penalties",
+   "squad": "Final 21 named 11 November",
+   "matches": [
+    {
+     "id": "uga-kor",
+     "date": "Thursday 19 November",
+     "time": "16:30",
+     "home": "Korea Republic",
+     "away": "Uganda",
+     "score": "3-0",
+     "venue": "Aspire Zone",
+     "video": "https://www.youtube.com/watch?v=zvEq38Io-mk",
+     "goals": [
+      {
+       "min": "8'",
+       "team": "Korea Republic",
+       "who": "Kim Jiho",
+       "type": "Open play",
+       "pid": "kim-jiho",
+       "t": 20,
+       "s": 10,
+       "e": 28,
+       "stills": [
+        "uga-kor-1-1.jpg",
+        "uga-kor-1-2.jpg",
+        "uga-kor-1-3.jpg"
+       ]
+      },
+      {
+       "min": "50'",
+       "team": "Korea Republic",
+       "who": "Nam Ian",
+       "how": "Shot deflected in",
+       "type": "Deflection",
+       "t": 82,
+       "s": 72,
+       "e": 88,
+       "stills": [
+        "uga-kor-2-1.jpg",
+        "uga-kor-2-2.jpg",
+        "uga-kor-2-3.jpg"
+       ]
+      },
+      {
+       "min": "84'",
+       "team": "Korea Republic",
+       "who": "Kim Jiwoo",
+       "type": "Open play",
+       "pid": "kim-ji-woo",
+       "t": 96,
+       "s": 88,
+       "e": 104,
+       "stills": [
+        "uga-kor-3-1.jpg",
+        "uga-kor-3-2.jpg",
+        "uga-kor-3-3.jpg"
+       ]
+      }
+     ],
+     "story": "A hard opener against an Asian side that scored early. Uganda were 1-0 down at half-time and created a clear chance of their own before Korea pulled away.",
+     "scout": "Ecuador on Sunday is the match that decides Uganda's group, and the one to watch their squad in.",
+     "keyNumbers": [
+      [
+       "8'",
+       "Korea's opening goal"
+      ],
+      [
+       "1-0",
+       "at half-time: still in the match"
+      ],
+      [
+       "2",
+       "matches left: Ecuador and New Caledonia"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "An early goal set the tone",
+       "p": "Korea Republic scored in the 8th minute and Uganda spent the match chasing. They stayed in it until half-time at 1-0 and created a clear chance of their own before a deflected shot made it 2-0 early in the second half."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Uganda are bottom of Group B after the opener, but two matches remain against Ecuador and New Caledonia, and the eight best third-placed teams also reach the round of 32. Ecuador on Sunday is the match that decides their tournament."
+      }
+     ],
+     "decisions": {
+      "scouts": "No Uganda player moved up yet: Korea scored early and Uganda created one clear chance. Uganda's scorers since then are the players to follow in the round of 32.",
+      "coaches": "Korea scored after eight minutes and Uganda chased the match. An early goal is how to play Uganda.",
+      "directors": "A hard opener against an Asian side: Uganda were in the match until a deflected shot just after the break."
+     }
+    },
+    {
+     "date": "Sunday 22 November",
+     "time": "16:00",
+     "home": "Ecuador",
+     "away": "Uganda",
+     "venue": "Aspire Zone",
+     "id": "uga-ecu",
+     "score": "0-0",
+     "goals": [],
+     "story": "Uganda held Ecuador, winners of their opening match, to a goalless draw: Uganda's first point at a U-17 World Cup. Uganda's defence held out at the end, and their attacks kept Ecuador's goalkeeper busy.",
+     "keyNumbers": [
+      [
+       "0",
+       "goals conceded"
+      ],
+      [
+       "1",
+       "first U-17 World Cup point for Uganda"
+      ],
+      [
+       "3",
+       "goals conceded in the opener, against Korea Republic"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "A defensive reply",
+       "p": "After the 3-0 defeat by Korea Republic, Uganda kept Ecuador out for 90 minutes; their goalkeeper made several saves."
+      },
+      {
+       "h": "Chances, not yet goals",
+       "p": "Uganda made Ecuador's goalkeeper work: he saved again and again in the first half, twice in a minute just before the break. The chances are there; the first goal is the next step against New Caledonia."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Korea Republic beat New Caledonia 6-0 and are through. Uganda are third with one point before meeting New Caledonia on 25 November; a win would take them to four points and keep the round of 32 in reach."
+      }
+     ],
+     "scout": "Uganda's defence held Ecuador: follow the back line and the first goal against New Caledonia on 25 November.",
+     "video": "https://www.youtube.com/watch?v=sOp97C7rprs",
+     "moments": [
+      {
+       "min": "22'",
+       "team": "Ecuador",
+       "who": "Save by Ecuador's goalkeeper",
+       "how": "Uganda's first chance of the match, kept out",
+       "s": 19,
+       "e": 29,
+       "stills": [
+        "uga-ecu-1-1.jpg",
+        "uga-ecu-1-2.jpg",
+        "uga-ecu-1-3.jpg"
+       ]
+      },
+      {
+       "min": "34'",
+       "team": "Ecuador",
+       "who": "Save by Ecuador's goalkeeper",
+       "how": "Another Uganda attack stopped",
+       "s": 30,
+       "e": 40,
+       "stills": [
+        "uga-ecu-2-1.jpg",
+        "uga-ecu-2-2.jpg",
+        "uga-ecu-2-3.jpg"
+       ]
+      },
+      {
+       "min": "43'",
+       "team": "Ecuador",
+       "who": "Two saves in a minute",
+       "how": "Uganda's best spell before half-time, both chances kept out by Ecuador's goalkeeper",
+       "s": 42,
+       "e": 71,
+       "stills": [
+        "uga-ecu-3-1.jpg",
+        "uga-ecu-3-2.jpg",
+        "uga-ecu-3-3.jpg"
+       ]
+      },
+      {
+       "min": "80'",
+       "team": "Uganda",
+       "who": "Uganda hold firm at close range",
+       "how": "Uganda's goalkeeper and defence block Ecuador's late chance in the six-yard box",
+       "s": 85,
+       "e": 101,
+       "stills": [
+        "uga-ecu-4-1.jpg",
+        "uga-ecu-4-2.jpg",
+        "uga-ecu-4-3.jpg"
+       ]
+      }
+     ],
+     "decisions": {
+      "scouts": "Uganda's goalkeeper and back line moved up: a clean sheet against a side that won its opener. Check them in the round of 32.",
+      "coaches": "Uganda's attacks kept Ecuador's goalkeeper busy, with two saves in a minute before half-time. They create chances; opponents should not sit back.",
+      "directors": "Uganda's first point at a U-17 World Cup, from defending: the base of a squad that reached the round of 32."
+     }
+    },
+    {
+     "date": "Wednesday 25 November",
+     "time": "15:30",
+     "home": "Uganda",
+     "away": "New Caledonia",
+     "venue": "Aspire Zone",
+     "id": "uga-ncl",
+     "score": "6-0",
+     "goals": [
+      {
+       "min": "6'",
+       "team": "Uganda",
+       "who": "Owen Mukisa",
+       "type": "Penalty",
+       "pid": "owen-mukisa",
+       "s": 17,
+       "t": 27,
+       "e": 32,
+       "stills": [
+        "uga-ncl-1-1.jpg",
+        "uga-ncl-1-2.jpg",
+        "uga-ncl-1-3.jpg"
+       ]
+      },
+      {
+       "min": "34'",
+       "team": "Uganda",
+       "who": "Owen Mukisa",
+       "type": "Open play",
+       "pid": "owen-mukisa",
+       "s": 35,
+       "t": 38,
+       "e": 48,
+       "stills": [
+        "uga-ncl-2-1.jpg",
+        "uga-ncl-2-2.jpg",
+        "uga-ncl-2-3.jpg"
+       ]
+      },
+      {
+       "min": "45+2'",
+       "team": "Uganda",
+       "who": "Joseph Dorongin",
+       "type": "Open play",
+       "pid": "joseph-dorongin",
+       "s": 48,
+       "t": 52,
+       "e": 63,
+       "stills": [
+        "uga-ncl-3-1.jpg",
+        "uga-ncl-3-2.jpg",
+        "uga-ncl-3-3.jpg"
+       ]
+      },
+      {
+       "min": "46'",
+       "team": "Uganda",
+       "who": "Isima Magala",
+       "type": "Open play",
+       "how": "Straight after the restart",
+       "pid": "isima-magala",
+       "s": 63,
+       "t": 70,
+       "e": 76,
+       "stills": [
+        "uga-ncl-4-1.jpg",
+        "uga-ncl-4-2.jpg",
+        "uga-ncl-4-3.jpg"
+       ]
+      },
+      {
+       "min": "52'",
+       "team": "Uganda",
+       "who": "Junior Ofoyrwth",
+       "type": "Open play",
+       "pid": "junior-ofoyirwoth",
+       "s": 77,
+       "t": 81,
+       "e": 86,
+       "stills": [
+        "uga-ncl-5-1.jpg",
+        "uga-ncl-5-2.jpg",
+        "uga-ncl-5-3.jpg"
+       ]
+      },
+      {
+       "min": "63'",
+       "team": "Uganda",
+       "who": "Owen Mukisa",
+       "type": "Open play",
+       "how": "Completes the captain's hat-trick",
+       "pid": "owen-mukisa",
+       "s": 96,
+       "t": 101,
+       "e": 108,
+       "stills": [
+        "uga-ncl-6-1.jpg",
+        "uga-ncl-6-2.jpg",
+        "uga-ncl-6-3.jpg"
+       ]
+      }
+     ],
+     "story": "Captain Owen Mukisa scored a hat-trick, starting with a sixth-minute penalty, as Uganda beat New Caledonia 6-0 for their first win at a U-17 World Cup. Joseph Dorongin, Isima Magala and Junior Ofoyrwth also scored, and Uganda are through to the round of 32.",
+     "keyNumbers": [
+      [
+       "3",
+       "goals for captain Owen Mukisa"
+      ],
+      [
+       "6",
+       "goals in Uganda's first U-17 World Cup win"
+      ],
+      [
+       "4",
+       "points, second in Group B on goal difference"
+      ]
+     ],
+     "analysis": [
+      {
+       "h": "The captain led it",
+       "p": "Mukisa scored from the spot after six minutes, added a second after 34 and completed his hat-trick after 63."
+      },
+      {
+       "h": "Three goals either side of the break",
+       "p": "Joseph Dorongin scored in first-half added time, Isima Magala straight after the restart and Junior Ofoyrwth after 52 minutes."
+      },
+      {
+       "h": "What it means for the group",
+       "p": "Korea Republic win Group B on nine points. Uganda finish second, level on four points with Ecuador after their 0-0 draw and ahead on goal difference. Through to the round of 32: the opponent is set when the group stage ends on 27 November."
+      }
+     ],
+     "scout": "Follow captain Owen Mukisa of Vipers SC in the round of 32: a hat-trick in Uganda's first U-17 World Cup win.",
+     "decisions": {
+      "scouts": "Captain Owen Mukisa of Vipers SC moved up: a hat-trick starting with a penalty. Read the margin against New Caledonia; the round of 32 is the real measure.",
+      "coaches": "Uganda scored in first-half added time and straight after the restart. The minutes around half-time are when they hurt sides.",
+      "directors": "First U-17 World Cup win and a place in the round of 32, with four different scorers in one match for the federation to build on."
+     },
+     "video": "https://www.youtube.com/watch?v=rUhsShok8Jo"
+    },
+    {
+     "date": "Tuesday 1 December",
+     "time": "18:30",
+     "home": "France",
+     "away": "Uganda",
+     "venue": "Aspire Zone, Pitch 7",
+     "stage": "Round of 32",
+     "id": "uga-fra",
+     "score": "1-0",
+     "story": "Loan Merrifield scored the only goal eight minutes after half-time. Uganda had more attempts on goal than France in the match log, through Owen Mukisa, Eze Kombi and Musa Suuna among others, but could not find an equaliser. Uganda are out after their first U-17 World Cup win and knockout place; France meet Serbia in the round of 16.",
+     "keyNumbers": [
+      [
+       "15",
+       "attempts on goal by Uganda, to France's 10"
+      ],
+      [
+       "53'",
+       "the only goal"
+      ],
+      [
+       "1",
+       "goal conceded to France"
+      ]
+     ],
+     "goals": [
+      {
+       "min": "53'",
+       "team": "France",
+       "who": "Loan Merrifield",
+       "pid": "loan-merrifield",
+       "s": 66,
+       "t": 73,
+       "e": 80,
+       "stills": [
+        "uga-fra-1-1.jpg",
+        "uga-fra-1-2.jpg",
+        "uga-fra-1-3.jpg"
+       ]
+      }
+     ],
+     "scout": "Owen Mukisa, hat-trick scorer against New Caledonia, and Henry Muhoozi stay on the board: follow them at club level after Uganda's first U-17 World Cup knockout match.",
+     "video": "https://www.youtube.com/watch?v=exNDOfdsp-Q"
+    }
+   ],
+   "close": "Uganda's campaign ends after 4 matches: 1 won, 1 drawn, 2 lost, with 6 goals scored and 4 conceded. They went out in the round of 32, losing 1-0 to France. Top scorer: Owen Mukisa with 3 goals. Their players stay on our scout cards below."
+  }
+ ]
+}

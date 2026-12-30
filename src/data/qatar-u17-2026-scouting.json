@@ -1,0 +1,2407 @@
+{
+ "updated": "13 December 2026",
+ "_note": "Public scout cards (Stage 1, public-domain evidence). Every player is under 18: club signal capped at MONITOR, agent at DEVELOP FIRST, no valuation. Numeric grades are published only after Andrew approves them in the private tracker.",
+ "players": [
+  {
+   "id": "ziyad-baha",
+   "nation": "morocco",
+   "name": "Ziyad Baha",
+   "role": "Striker",
+   "club": "Olympique de Marseille",
+   "shirt": "9",
+   "board": true,
+   "facts": [
+    "Two goals against Fiji in six minutes after the break, one from the penalty spot.",
+    "Playing his second U-17 World Cup in a row, a rare level of tournament experience at this age.",
+    "Scored from the penalty spot against China PR to start Morocco's comeback from 0-2: three goals in two matches."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "ahmed-safwat",
+   "nation": "egypt",
+   "name": "Ahmed Safwat",
+   "role": "Attacking midfielder",
+   "club": "Zamalek",
+   "shirt": "10",
+   "captain": true,
+   "board": true,
+   "facts": [
+    "Best player of the U-17 Gulf Cup in Qatar this autumn, with two assists in the 3-1 final win over the UAE.",
+    "Started in midfield against Greece and led a ten-man side for over an hour.",
+    "Volleyed Egypt ahead after two minutes against hosts Qatar and was Player of the Match in the 2-0 win.",
+    "Set up Khaled Mokhtar's goal for 2-0 against Qatar."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "ziad-saudi",
+   "nation": "egypt",
+   "name": "Ziad Soudi",
+   "role": "Forward",
+   "club": "",
+   "shirt": "14",
+   "facts": [
+    "Scored Egypt's goal against Greece from outside the box while Egypt played with ten men."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "diego-pelembe",
+   "nation": "mozambique",
+   "name": "Diego Elias Pelembe",
+   "role": "Midfielder",
+   "club": "Black Bulls",
+   "shirt": "15",
+   "captain": true,
+   "board": true,
+   "facts": [
+    "Captain. Two goals at the U-17 AFCON.",
+    "Ran midfield in the 4-0 win over Denmark and hit the woodwork."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "alirio-cuna",
+   "nation": "mozambique",
+   "name": "Alírio Cuna Júnior",
+   "role": "Winger",
+   "club": "Black Bulls",
+   "shirt": "",
+   "board": true,
+   "facts": [
+    "Two goals against Denmark: the first African player to score twice at this tournament.",
+    "Both goals came inside the box, the first from a counter-attack.",
+    "Scored again against Argentina in first-half added time: three goals in two matches."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "khensane-machel",
+   "nation": "mozambique",
+   "name": "Khensane Machel",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "5",
+   "facts": [
+    "Scored Africa's first goal of the tournament, four minutes into the 4-0 win over Denmark.",
+    "Started in midfield beside captain Diego Elias Pelembe.",
+    "Scored again against Australia, after 28 minutes: two goals in three group matches."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "chausson-nhabanga",
+   "nation": "mozambique",
+   "name": "Chauson Nhabanga",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "10",
+   "facts": [
+    "Set up Mozambique's opening goal against Denmark."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "joaquim-mubai",
+   "nation": "mozambique",
+   "name": "Joaquim Mubai",
+   "role": "Midfielder",
+   "club": "Costa do Sol",
+   "shirt": "",
+   "facts": [
+    "Scored Mozambique's fourth goal against Denmark in added time."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "karel-krys",
+   "nation": "cameroon",
+   "name": "Karel Krys",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "18",
+   "board": true,
+   "facts": [
+    "Named by CAF as Cameroon's player to watch at the World Cup.",
+    "Started in midfield against Venezuela and played until the 90th minute."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window."
+  },
+  {
+   "id": "dismas-athanasi",
+   "nation": "tanzania",
+   "name": "Dismas Athanasi",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "age": 14,
+   "board": true,
+   "facts": [
+    "Age 14: the youngest player in the official squad lists for Qatar 2026.",
+    "Top scorer at the U-17 AFCON with three goals as Tanzania reached the final."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A goal at this World Cup.",
+   "down": "Few minutes off the bench."
+  },
+  {
+   "id": "ismail-el-aoud",
+   "nation": "morocco",
+   "name": "Ismail El Aoud",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored after three minutes against Fiji and set up the second two minutes later.",
+    "Set up Ziyad Baha's first goal against Fiji, four minutes after the break.",
+    "Scored Morocco's third goal against Chile in the round of 32, after 68 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "ibrahim-rabbaj",
+   "nation": "morocco",
+   "name": "Ibrahim Rabbaj",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored Morocco's second goal against Fiji in the fifth minute.",
+    "Set up Imran Talai's goal for 3-0 against Fiji.",
+    "Finished a counter-attack for the fourth goal against Chile in the round of 32, after 76 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "imran-talai",
+   "nation": "morocco",
+   "name": "Imran Talai",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored Morocco's third goal against Fiji, three minutes before half-time."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "rami-lougmani",
+   "nation": "morocco",
+   "name": "Rami Lougmani",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Came off the bench and scored Morocco's sixth goal against Fiji.",
+    "Equalised against China PR in the ninth minute of added time: a goal in each of Morocco's two matches.",
+    "Equalised against Chile in the round of 32 after 22 minutes, from Adam Soudi's pass: a goal in three of Morocco's four matches."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "mohamed-zinbi",
+   "nation": "morocco",
+   "name": "Mohamed Zinbi",
+   "role": "Full-back",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Set up Morocco's opening goal against Fiji after three minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "halidou-maiga",
+   "nation": "mali",
+   "name": "Halidou Maiga",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Two goals against New Zealand: the opener after 11 minutes and Mali's second just after half-time."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "makan-sacko",
+   "nation": "mali",
+   "name": "Makan Sacko",
+   "role": "Full-back",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored Mali's third goal against New Zealand, four minutes after their second.",
+    "Set up Sanaba Keita's opener against Vietnam with a through ball.",
+    "Scored Mali's second goal after 20 minutes in the 4-1 round of 32 win over the Dominican Republic."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "sega-mbodji",
+   "nation": "senegal",
+   "name": "Sega Mbodji",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Equalised against Croatia just before half-time, with Senegal down to ten men.",
+    "Two more goals against Cuba, on 24 and 55 minutes: three in two matches.",
+    "Opened the scoring after 69 minutes in the 2-0 round of 32 win over Australia.",
+    "Scored the only goal against Greece in the round of 16 after 18 minutes, from Mouhamed Faye's long pass, taking Senegal to their first U-17 World Cup quarter-final.",
+    "Scored twice against Mali in the quarter-finals with Senegal down to ten men, a minute after half-time and from the penalty spot five minutes into added time, forcing the shoot-out Senegal won 6-5.",
+    "Scored the only goal after 50 minutes against France in the third-place match: his eighth goal in eight matches, and Senegal's first U-17 World Cup medal.",
+    "Player of the Match in the third-place match against France."
+   ],
+   "next": "Follow his next steps with Senegal's youth national teams: eight goals in eight matches at the U-17 World Cup, the winner for bronze included.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "e-sadio",
+   "nation": "senegal",
+   "name": "Emile Sadio",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Set up Sega Mbodji's equaliser against Croatia."
+   ],
+   "next": "Follow his next steps with Senegal's youth national teams, after third place at the U-17 World Cup, Senegal's best finish.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "akol-akon",
+   "country": "Australia",
+   "code": "AUS",
+   "flag": "au",
+   "name": "Akol Akon",
+   "role": "Winger",
+   "club": "Sydney FC",
+   "shirt": "",
+   "age": 17,
+   "facts": [
+    "Player of the Match as Australia beat Argentina 2-0: his low ball across the box forced the first goal and he rounded the keeper for the second."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "kim-jiho",
+   "country": "Korea Republic",
+   "code": "KOR",
+   "flag": "kr",
+   "name": "Kim Jiho",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Player of the Match against Uganda; scored the opener in the 8th minute."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "loan-merrifield",
+   "country": "France",
+   "code": "FRA",
+   "flag": "fr",
+   "name": "Loan Merrifield",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Two goals against Haiti, after four minutes and just before half-time.",
+    "Scored the only goal, eight minutes after half-time, as France beat Uganda 1-0 in the round of 32.",
+    "Came on as a substitute in the third-place match against Senegal and hit the crossbar with a left-footed shot."
+   ],
+   "next": "Follow his next steps with France's youth national teams, after reaching the U-17 World Cup semi-finals.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "faris-bu-shaqraa",
+   "country": "Saudi Arabia",
+   "code": "KSA",
+   "flag": "sa",
+   "name": "Faris Bu Shaqraa",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored twice from the penalty spot against Uruguay."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "a-makhtumov",
+   "country": "Tajikistan",
+   "code": "TJK",
+   "flag": "tj",
+   "name": "Asadbek Makhtumov",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Two goals in three minutes as Tajikistan came from behind to beat Cuba 5-3."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "y-gonzalez-jimenez",
+   "country": "Cuba",
+   "code": "CUB",
+   "flag": "cu",
+   "name": "Yojanny González Jiménez",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored twice for Cuba in a 5-3 defeat by Tajikistan."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "panagiotis-biniaris",
+   "country": "Greece",
+   "code": "GRE",
+   "flag": "gr",
+   "name": "Panagiotis Biniaris",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Player of the Match as Greece beat Egypt 2-1."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "dhiaeddine-benyatla",
+   "country": "Qatar",
+   "code": "QAT",
+   "flag": "qa",
+   "name": "Dhiaeddine Benyatla",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Player of the Match as hosts Qatar beat Panama 2-0."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "sylvain-ipeze",
+   "country": "New Caledonia",
+   "code": "NCL",
+   "flag": "nc",
+   "name": "Sylvain Ipeze",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Player of the Match even in a 1-0 defeat by Ecuador.",
+    "Saved a penalty from Ahn Sun-hyun in the 6-0 defeat by Korea Republic."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "hubert-yao",
+   "nation": "cote-divoire",
+   "name": "Hubert Yao",
+   "captain": true,
+   "facts": [
+    "Captain of Côte d'Ivoire at this World Cup.",
+    "Scored the opener after seven minutes in the 2-1 win over Uzbekistan."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "abass-diarrassouba",
+   "nation": "cote-divoire",
+   "name": "Abass Luc Diarrassouba",
+   "facts": [
+    "Came off the bench and scored the 89th-minute winner against Uzbekistan."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "Fiorentina",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "federico-croci",
+   "country": "Italy",
+   "code": "ITA",
+   "flag": "it",
+   "name": "Federico Croci",
+   "facts": [
+    "Two goals in the first 15 minutes of Italy's 6-0 win over Jamaica.",
+    "Scored a penalty after 31 minutes in the 3-1 win over Uzbekistan as Italy won Group E with nine points.",
+    "Player of the Match as Italy beat Belgium 2-0 in the round of 16: opened the scoring after 21 minutes with a left-footed shot.",
+    "Opened the scoring after 24 minutes as Italy beat France 3-0 in the semi-finals to reach their first U-17 World Cup final."
+   ],
+   "next": "Follow his next steps with Italy's youth national teams, after the U-17 World Cup title, Italy's first at this level.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "role": "Forward",
+   "club": "Granada",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "owen-mira",
+   "country": "Spain",
+   "code": "ESP",
+   "flag": "es",
+   "name": "Owen Mira Chukwuemeka",
+   "facts": [
+    "Player of the Match in Spain's 5-0 win over China PR.",
+    "Two goals in six minutes in the second half."
+   ],
+   "next": "Follow his next steps with Spain's youth national teams, after reaching the U-17 World Cup final.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "faraji-kayanda",
+   "nation": "tanzania",
+   "name": "Faraji Kayanda",
+   "facts": [
+    "Two goals in Tanzania's first U-17 World Cup match, a 2-2 draw with Costa Rica after trailing 2-0.",
+    "Player of the Match against Costa Rica."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window."
+  },
+  {
+   "role": "Centre back",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "ilyes-mekkaoui",
+   "nation": "algeria",
+   "name": "Ilyes Mekkaoui",
+   "facts": [
+    "Opened the scoring after eight minutes against Chile, Algeria's first goal at a U-17 World Cup in 17 years."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "yacine-abed",
+   "nation": "algeria",
+   "name": "Yacine Abed",
+   "facts": [
+    "Made it 2-0 to Algeria against Chile after 15 minutes.",
+    "Won and scored a 67th-minute penalty, then scored the 81st-minute winner from a solo run, as Algeria beat Montenegro 2-1 for their first U-17 World Cup win.",
+    "Scored the only goal against the Dominican Republic after 27 minutes, from Ramy Benkhiat's cut-back, to take Algeria into the round of 32 for the first time.",
+    "Four goals in three matches: he scored in every group match.",
+    "Sent off for a second yellow card after 78 minutes as Algeria lost 2-0 to Venezuela in the round of 32."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "A goal against Venezuela that takes Algeria into the round of 16.",
+   "down": "Kept quiet by Venezuela."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "aviel-hentcho",
+   "nation": "cameroon",
+   "name": "Aviel Hentcho",
+   "facts": [
+    "Scored Cameroon's goal in added time against Venezuela, with the side down to ten men."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "roman-lozada",
+   "country": "Venezuela",
+   "code": "VEN",
+   "flag": "ve",
+   "name": "Román Lozada",
+   "facts": [
+    "Player of the Match as Venezuela beat Cameroon 2-1; scored the opener after 29 minutes.",
+    "Headed the 64th-minute winner against Romania from six metres: two goals in two matches, both in wins."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "tadija-samardzic",
+   "country": "Serbia",
+   "code": "SRB",
+   "flag": "rs",
+   "name": "Tadija Samardžić",
+   "facts": [
+    "Came off the bench and scored both goals in Serbia's 2-0 win over Honduras, Serbia's first match at a U-17 World Cup."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "samuel-martinez",
+   "country": "Colombia",
+   "code": "COL",
+   "flag": "co",
+   "name": "Samuel Martínez",
+   "facts": [
+    "Scored the 90+3rd-minute penalty that beat Japan 2-1.",
+    "Scored the 82nd-minute winner as Colombia beat Egypt 2-1 in the round of 32."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "eduardo-conceicao",
+   "country": "Brazil",
+   "code": "BRA",
+   "flag": "br",
+   "name": "Eduardo Conceição",
+   "facts": [
+    "Scored Brazil's 71st-minute winner against Republic of Ireland."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "khaled-mokhtar",
+   "nation": "egypt",
+   "name": "Khaled Mokhtar",
+   "facts": [
+    "Scored Egypt's second goal after 33 minutes in the 2-0 win over hosts Qatar.",
+    "Scored again against Panama, after 59 minutes in the 4-1 win: two goals in two matches."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "kim-ji-woo",
+   "country": "Korea Republic",
+   "code": "KOR",
+   "flag": "kr",
+   "name": "Kim Jiwoo",
+   "facts": [
+    "Hat-trick in the 6-0 win over New Caledonia, after scoring against Uganda in the opener.",
+    "Four goals in two matches."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "pablo-barreiro",
+   "country": "Uruguay",
+   "code": "URU",
+   "flag": "uy",
+   "name": "Pablo Barreiro",
+   "facts": [
+    "Scored in both of Uruguay's group wins, against Saudi Arabia and Haiti.",
+    "Set up Alan Soares's goal for 4-1 against Haiti.",
+    "Scored a penalty after 67 minutes against Croatia in the round of 32: three goals at the tournament."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "shaman-al-qahtani",
+   "country": "Saudi Arabia",
+   "code": "KSA",
+   "flag": "sa",
+   "name": "Shaman Alkahtani",
+   "facts": [
+    "Scored the only goal as Saudi Arabia beat France 1-0, after 73 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "papasarafianos",
+   "country": "Greece",
+   "code": "GRE",
+   "flag": "gr",
+   "name": "Sarafianos Papasarafianos",
+   "facts": [
+    "Scored Greece's winner against Panama in the fifth minute of added time; Greece are through to the round of 32."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "juan-cruz-policella",
+   "country": "Argentina",
+   "code": "ARG",
+   "flag": "ar",
+   "name": "Juan Cruz Policella",
+   "facts": [
+    "Player of the Match as Argentina beat Mozambique 2-1.",
+    "Set up Simón Escobar's goal for 2-0 against Mozambique.",
+    "Scored as Argentina came from 2-0 down to draw 3-3 with Denmark and reach the round of 32.",
+    "Set up Alan Alcaraz's goal for 2-1 as Argentina beat Mexico 4-1 in the round of 32.",
+    "Opened the scoring after 30 minutes against Spain in the quarter-finals."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "emmett-shaw",
+   "country": "Australia",
+   "code": "AUS",
+   "flag": "au",
+   "name": "Emmett Shaw",
+   "facts": [
+    "Set up Akol Akon's goal in the 2-0 win over Argentina.",
+    "Player of the Match in the 0-0 draw with Denmark."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "henry-muhoozi",
+   "nation": "uganda",
+   "name": "Henry Muhoozi",
+   "facts": [
+    "Player of the Match as Uganda held Ecuador 0-0."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "ahmed-beshir",
+   "nation": "egypt",
+   "name": "Ahmed Beshir",
+   "facts": [
+    "Set up captain Ahmed Safwat's volley after two minutes in the 2-0 win over Qatar."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "walid-nechab",
+   "nation": "algeria",
+   "name": "Walid Nechab",
+   "facts": [
+    "Set up Ilyes Mekkaoui's opener after eight minutes against Chile."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Full-back",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "ayoub-dahmas",
+   "nation": "algeria",
+   "name": "Ayoub Dahmas",
+   "facts": [
+    "Set up Yacine Abed's goal for 2-0 against Chile after 15 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "razaki-mbegelendi",
+   "nation": "tanzania",
+   "name": "Razaki Mbegelendi",
+   "facts": [
+    "Set up Faraji Kayanda's first goal as Tanzania came back from 2-0 down to draw 2-2 with Costa Rica."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "emmanuel-eone",
+   "nation": "cameroon",
+   "name": "Emmanuel Eone",
+   "facts": [
+    "Came off the bench and set up Aviel Hentcho's added-time goal against Venezuela."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window."
+  },
+  {
+   "role": "Centre back",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "muhammad-khakimov",
+   "country": "Uzbekistan",
+   "code": "UZB",
+   "flag": "uz",
+   "name": "Muhammad Khakimov",
+   "facts": [
+    "Player of the Match against Côte d'Ivoire; scored Uzbekistan's goal in the 2-1 defeat.",
+    "Scored Uzbekistan's goal against Spain in the round of 32, after 41 minutes: goals against Côte d'Ivoire and Spain."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "komiljon-sharipov",
+   "country": "Tajikistan",
+   "code": "TJK",
+   "flag": "tj",
+   "name": "Komiljon Sharipov",
+   "facts": [
+    "Player of the Match as Tajikistan beat Cuba 5-3; scored their first goal after 48 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "GNK Dinamo",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "jona-benkotic",
+   "country": "Croatia",
+   "code": "CRO",
+   "flag": "hr",
+   "name": "Jona Benkotić",
+   "facts": [
+    "Player of the Match in the 1-1 draw with Senegal; set up Croatia's goal after eight minutes.",
+    "Player of the Match in the 4-0 win over Tajikistan: a hat-trick, two of the goals from the penalty spot.",
+    "Player of the Match in the round of 32: both of Croatia's goals against Uruguay, the second a penalty after 81 minutes, before Croatia won the shoot-out 6-5."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "juniori": "dinamo"
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "anthony-philips",
+   "country": "Belgium",
+   "code": "BEL",
+   "flag": "be",
+   "name": "Anthony Philips",
+   "facts": [
+    "Player of the Match as Belgium beat Vietnam 3-2; his goal after 60 minutes proved the winner."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "almonte-luis",
+   "country": "Dominican Republic",
+   "code": "DOM",
+   "flag": "do",
+   "name": "Almonte Luis",
+   "facts": [
+    "Player of the Match in the 1-1 draw with Montenegro."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "amaro-perez",
+   "country": "Chile",
+   "code": "CHI",
+   "flag": "cl",
+   "name": "Amaro Pérez",
+   "facts": [
+    "Player of the Match as Chile came from 2-0 down to beat Algeria 4-2; scored the third goal after 34 minutes.",
+    "Scored Chile's goal in the 2-1 defeat by the Dominican Republic, from the rebound of a saved penalty: two goals in two matches.",
+    "Gave Chile an eighth-minute lead against Morocco in the round of 32: three goals at the tournament."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "jonathan-de-la-fuente",
+   "country": "Mexico",
+   "code": "MEX",
+   "flag": "mx",
+   "name": "Jonathan De La Fuente",
+   "facts": [
+    "Player of the Match in the 1-0 win over Romania."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "estevis-lopez",
+   "country": "Panama",
+   "code": "PAN",
+   "flag": "pa",
+   "name": "Estevis López",
+   "facts": [
+    "Player of the Match against Greece; scored Panama's goal after 84 minutes in the 2-1 defeat."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window."
+  },
+  {
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "lee-inwoo",
+   "country": "Korea Republic",
+   "code": "KOR",
+   "flag": "kr",
+   "name": "Lee Inwoo",
+   "facts": [
+    "Player of the Match in the 6-0 win over New Caledonia."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "abdullah-almas",
+   "country": "Saudi Arabia",
+   "code": "KSA",
+   "flag": "sa",
+   "name": "Abdullah Almas",
+   "facts": [
+    "Player of the Match as Saudi Arabia beat France 1-0."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "ibrahima-dione",
+   "nation": "senegal",
+   "name": "Ibrahima Dione",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Two goals against Cuba: the opener after 7 minutes and Senegal's fifth before half-time.",
+    "Scored Senegal's second goal after 75 minutes in the 2-0 round of 32 win over Australia."
+   ],
+   "next": "Follow his next steps after Qatar: three goals at the tournament, including one in the round of 32.",
+   "up": "A starting place with his club after the tournament.",
+   "down": "Few minutes with his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "mouhamed-faye",
+   "nation": "senegal",
+   "name": "Mouhamed Faye",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored Senegal's second against Cuba on his first start of the tournament.",
+    "Played the long pass for Sega Mbodji's winner against Greece in the round of 16."
+   ],
+   "next": "Follow his next steps with Senegal's youth national teams, after third place at the U-17 World Cup, Senegal's best finish.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "sidy-barhama-ndiaye",
+   "nation": "senegal",
+   "name": "Sidy Barhama Ndiaye",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored Senegal's third against Cuba after 21 minutes.",
+    "Put Senegal ahead against Tajikistan after 37 minutes: goals in each of his last two matches."
+   ],
+   "next": "Follow his next steps with Senegal's youth national teams, after third place at the U-17 World Cup, Senegal's best finish.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "ibrahima-konte",
+   "nation": "senegal",
+   "name": "Ibrahima Konté",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Player of the Match against Cuba; his goal was named the pick of the day.",
+    "Sent off after 70 minutes against Tajikistan."
+   ],
+   "next": "Follow his next steps with Senegal's youth national teams, after third place at the U-17 World Cup, Senegal's best finish.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "el-hadji-sow",
+   "nation": "senegal",
+   "name": "El Hadji Sow",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored Senegal's eighth against Cuba on 65 minutes.",
+    "Scored his penalty in the semi-final shoot-out against Spain."
+   ],
+   "next": "Follow his next steps with Senegal's youth national teams, after third place at the U-17 World Cup, Senegal's best finish.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "maurice-biaye",
+   "nation": "senegal",
+   "name": "Maurice Biaye",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored the ninth against Cuba, completing Senegal's biggest U-17 World Cup win."
+   ],
+   "next": "Follow his next steps with Senegal's youth national teams, after third place at the U-17 World Cup, Senegal's best finish.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "djigui-koita",
+   "nation": "mali",
+   "name": "Djigui Koïta",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Equalised against Belgium five minutes after Mali went behind, with a volley from outside the box in off the post.",
+    "Scored Mali's second against Vietnam after 82 minutes: two goals in two matches.",
+    "Opened the scoring after 15 minutes in the 4-1 round of 32 win over the Dominican Republic.",
+    "Crossed for Yaya Niang's goal on a counter-attack after 42 minutes in the 2-0 round of 16 win over Venezuela.",
+    "Opened the scoring against Senegal in the quarter-finals with a free kick after 13 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "yaya-niang",
+   "nation": "mali",
+   "name": "Yaya Niang",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored the winner against Belgium on 67 minutes with an angled shot: the goal that put Mali into the round of 32.",
+    "Scored Mali's second goal against Venezuela in the round of 16 after 42 minutes, finishing Djigui Koïta's cross on a counter-attack."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "harafat-diabate",
+   "nation": "cote-divoire",
+   "name": "Harafat Diabaté",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored Côte d'Ivoire's penalty against Italy in the tenth minute of added time, after an earlier penalty was overturned by VAR."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "zhao-songyuan",
+   "country": "China PR",
+   "code": "CHN",
+   "flag": "cn",
+   "name": "Zhao Songyuan",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Two goals against Morocco: a powerful angled strike after two minutes and a second just before the hour.",
+    "Opened the scoring after three minutes in the 8-0 win over Fiji: three goals in the group."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "jerome-albis",
+   "nation": "senegal",
+   "name": "Jérome Albis",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Came on at half-time against Cuba for his first minutes of the tournament and set up Sega Fall Mbodji's second goal.",
+    "Scored the winning penalty in the 6-5 shoot-out win over Mali that took Senegal to their first U-17 World Cup semi-final."
+   ],
+   "fed": "WATCHLIST",
+   "next": "Follow his next steps with Senegal's youth national teams, after third place at the U-17 World Cup, Senegal's best finish.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "id": "adam-soudi",
+   "nation": "morocco",
+   "name": "Adam Soudi",
+   "role": "Centre back",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Started in defence against China PR and crossed for Rami Lougmani's equaliser in the ninth minute of added time.",
+    "Set up two goals in the 4-1 win over Chile in the round of 32: Rami Lougmani's equaliser and Anass El Khazri's goal before half-time."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "issiaka-kone",
+   "nation": "mali",
+   "name": "Issiaka Koné",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Set up Yaya Niang's winner against Belgium.",
+    "Scored Mali's third goal after 30 minutes in the 4-1 round of 32 win over the Dominican Republic.",
+    "Set up Ismaël Kamissoko's opener after 30 minutes in the 2-0 round of 16 win over Venezuela.",
+    "Doubled Mali's lead against Senegal after 40 minutes in the quarter-finals."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "sukhrob-sadirjanov",
+   "country": "Uzbekistan",
+   "code": "UZB",
+   "flag": "uz",
+   "name": "Sukhrob Sadirjanov",
+   "facts": [
+    "Hat-trick in 27 minutes as Uzbekistan came from 2-1 down to beat Jamaica 6-2.",
+    "Player of the Match.",
+    "Scored Uzbekistan's goal against Italy after 75 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "kelvin-brown",
+   "country": "Jamaica",
+   "code": "JAM",
+   "flag": "jm",
+   "name": "Kelvin Brown",
+   "facts": [
+    "Two goals in 17 minutes against Uzbekistan, Jamaica's first goals of the tournament."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window."
+  },
+  {
+   "role": "Winger",
+   "club": "UD Las Palmas",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "rafa-cruz",
+   "country": "Spain",
+   "code": "ESP",
+   "flag": "es",
+   "name": "Rafa Cruz",
+   "facts": [
+    "Five goals in Spain's 15-0 win over Fiji, three of them in the first 21 minutes.",
+    "Winger at UD Las Palmas.",
+    "Scored from long range after 35 minutes as Spain beat Uzbekistan 4-1 in the round of 32."
+   ],
+   "next": "Follow his next steps with Spain's youth national teams, after reaching the U-17 World Cup final.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "role": "Forward",
+   "club": "FC Barcelona",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "roberto-tomas",
+   "country": "Spain",
+   "code": "ESP",
+   "flag": "es",
+   "name": "Roberto Tomás",
+   "facts": [
+    "Hat-trick inside 35 minutes against Fiji, the third from the penalty spot.",
+    "Plays for FC Barcelona."
+   ],
+   "next": "Follow his next steps with Spain's youth national teams, after reaching the U-17 World Cup final.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "guillermo-trujillano",
+   "country": "Spain",
+   "code": "ESP",
+   "flag": "es",
+   "name": "Guillermo Trujillano",
+   "facts": [
+    "Hat-trick, including a penalty, in Spain's 15-0 win over Fiji.",
+    "Scored Spain's second against Morocco after 61 minutes as Spain won Group H with nine points.",
+    "Scored Spain's fourth goal against Uzbekistan in the round of 32, after 83 minutes.",
+    "Started Spain's comeback from 2-0 down against Argentina after 81 minutes; Spain won the quarter-final 4-3 on penalties.",
+    "Scored his penalty in the 4-2 shoot-out win over Senegal that took Spain to the final."
+   ],
+   "next": "Follow his next steps with Spain's youth national teams, after reaching the U-17 World Cup final.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "role": "Centre back",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "jorge-dominguez",
+   "country": "Spain",
+   "code": "ESP",
+   "flag": "es",
+   "name": "Jorge Domínguez",
+   "facts": [
+    "Two goals in the second half of Spain's 15-0 win over Fiji."
+   ],
+   "next": "Follow his next steps with Spain's youth national teams, after reaching the U-17 World Cup final.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "role": "Midfielder",
+   "club": "Atalanta",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "francesco-olivieri",
+   "country": "Italy",
+   "code": "ITA",
+   "flag": "it",
+   "name": "Francesco Olivieri",
+   "facts": [
+    "Scored Italy's second against Côte d'Ivoire with a direct free kick after 70 minutes, the goal that decided the match.",
+    "Midfielder at Atalanta, one of two players born in 2010 in Italy's squad."
+   ],
+   "next": "Follow his next steps with Italy's youth national teams, after the U-17 World Cup title, Italy's first at this level.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "role": "Full-back",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "richard-wendel",
+   "country": "Brazil",
+   "code": "BRA",
+   "flag": "br",
+   "name": "Richard Wendel",
+   "facts": [
+    "Full-back who scored the only goal against Tanzania, a first-time shot after 15 minutes that put Brazil into the round of 32."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Full-back",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "gerson-gutierrez",
+   "country": "Mexico",
+   "code": "MEX",
+   "flag": "mx",
+   "name": "Gerson Gutiérrez",
+   "facts": [
+    "Scored twice from close range in six minutes as Mexico beat Cameroon 4-0."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Centre back",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "miguel-rivera",
+   "country": "Mexico",
+   "code": "MEX",
+   "flag": "mx",
+   "name": "Miguel Rivera",
+   "facts": [
+    "Player of the Match against Cameroon; opened the scoring six minutes after half-time in the 4-0 win."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "Cork City",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "cillian-murphy",
+   "country": "Republic of Ireland",
+   "code": "IRL",
+   "flag": "ie",
+   "name": "Cillian Murphy",
+   "facts": [
+    "Player of the Match against Costa Rica; scored Ireland's second goal after 64 minutes in a 2-0 win.",
+    "Scored twice, after 6 and 26 minutes, as Ireland beat Tanzania 3-1 and finished second in Group I.",
+    "Scored a first-half hat-trick against Slovakia that sent Ireland to the World Cup."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Goalkeeper",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "aidan-betances",
+   "country": "Dominican Republic",
+   "code": "DOM",
+   "flag": "do",
+   "name": "Aidan Betances",
+   "facts": [
+    "Player of the Match as the Dominican Republic beat Chile 2-1, their first win at a men's FIFA World Cup; saved a penalty."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "andrew-maric",
+   "country": "Serbia",
+   "code": "SRB",
+   "flag": "rs",
+   "name": "Andrew Maric",
+   "facts": [
+    "Player of the Match as Serbia beat Japan 1-0 and reached the round of 32."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "enmanuel-brito",
+   "country": "Venezuela",
+   "code": "VEN",
+   "flag": "ve",
+   "name": "Enmanuel Brito",
+   "facts": [
+    "Player of the Match as Venezuela beat Romania 1-0 and reached the round of 32."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "owen-mukisa",
+   "name": "Owen Mukisa",
+   "role": "Forward",
+   "club": "Vipers SC",
+   "shirt": "10",
+   "facts": [
+    "Captain. Hat-trick in the 6-0 win over New Caledonia, Uganda's first win at a U-17 World Cup: a sixth-minute penalty, then goals after 34 and 63 minutes."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "nation": "uganda",
+   "captain": true
+  },
+  {
+   "id": "joseph-dorongin",
+   "name": "Joseph Dorongin",
+   "role": "Forward",
+   "club": "",
+   "shirt": "9",
+   "facts": [
+    "Scored Uganda's third goal in first-half added time in the 6-0 win over New Caledonia."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "nation": "uganda"
+  },
+  {
+   "id": "isima-magala",
+   "name": "Isima Magala",
+   "role": "Midfielder",
+   "club": "Masaka Sunshine FC",
+   "shirt": "",
+   "facts": [
+    "Scored straight after the restart in the 6-0 win over New Caledonia."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "nation": "uganda"
+  },
+  {
+   "id": "junior-ofoyirwoth",
+   "name": "Junior Ofoyrwth",
+   "role": "Forward",
+   "club": "Masaka Sunshine FC",
+   "shirt": "",
+   "facts": [
+    "Scored Uganda's fifth goal after 52 minutes in the 6-0 win over New Caledonia."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "nation": "uganda"
+  },
+  {
+   "id": "youssef-abdullah",
+   "name": "Youssef Abdullah",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "21",
+   "facts": [
+    "Two goals in the 4-1 win over Panama, after 27 minutes and two minutes after the restart, as Egypt reached the round of 32."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "nation": "egypt"
+  },
+  {
+   "id": "mohamed-gamal",
+   "name": "Mohamed Gamal",
+   "role": "Forward",
+   "club": "",
+   "shirt": "7",
+   "facts": [
+    "Scored Egypt's fourth goal from the penalty spot after 77 minutes in the 4-1 win over Panama."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "nation": "egypt"
+  },
+  {
+   "id": "nhampule-junior",
+   "name": "Nhampule Junior",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Opened the scoring after 18 minutes in the 2-2 draw with Australia, the Group C winners."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "nation": "mozambique"
+  },
+  {
+   "id": "konstantinos-souvlatzis",
+   "name": "Konstantinos Souvlatzis",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Two goals in the 4-1 win over hosts Qatar, after 48 and 86 minutes, as Greece won Group A with three wins from three."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "country": "Greece",
+   "code": "GRE",
+   "flag": "gr"
+  },
+  {
+   "id": "koudougnon-drebo",
+   "nation": "cote-divoire",
+   "name": "Koudougnon Drebo",
+   "facts": [
+    "Player of the Match against Jamaica: two goals before half-time, after 44 minutes and in the sixth minute of added time, in the 3-1 win that took Côte d'Ivoire into the round of 32."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "role": "Centre back",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "abdoul-doumbia",
+   "nation": "cote-divoire",
+   "name": "Abdoul Doumbia",
+   "facts": [
+    "Opened the scoring against Jamaica after 27 minutes, his first goal of the tournament."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "sanaba-keita",
+   "nation": "mali",
+   "name": "Sanaba Keita",
+   "facts": [
+    "Player of the Match against Vietnam: broke the deadlock after 56 minutes with a first-time left-footed shot into the corner, as Mali won Group G with three wins from three."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "toni-ruso",
+   "country": "Croatia",
+   "code": "CRO",
+   "flag": "hr",
+   "name": "Toni Ruso",
+   "facts": [
+    "Player of the Match against Cuba: a hat-trick, starting with a penalty after 18 minutes, as Croatia won 7-0 and took Group F."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "role": "Forward",
+   "club": "HNK Hajduk",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "juniori": "hajduk"
+  },
+  {
+   "id": "izak-jezic",
+   "country": "Croatia",
+   "code": "CRO",
+   "flag": "hr",
+   "name": "Izak Ježić",
+   "facts": [
+    "Two goals in the 7-0 win over Cuba, after 36 and 58 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "role": "Centre back",
+   "club": "NK Osijek",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "juniori": "osijek"
+  },
+  {
+   "id": "wan-xiang",
+   "country": "China PR",
+   "code": "CHN",
+   "flag": "cn",
+   "name": "Wan Xiang",
+   "facts": [
+    "Player of the Match against Fiji: two goals, after 28 and 72 minutes, in China PR's 8-0 win.",
+    "Scored again in the 4-2 round of 32 defeat by Serbia, after 76 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "kuang-zhaolei",
+   "country": "China PR",
+   "code": "CHN",
+   "flag": "cn",
+   "name": "Kuang Zhaolei",
+   "facts": [
+    "Two goals in the 8-0 win over Fiji, after 22 and 58 minutes.",
+    "Scored again in the 4-2 round of 32 defeat by Serbia, after 42 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "matteo-soria",
+   "country": "Belgium",
+   "code": "BEL",
+   "flag": "be",
+   "name": "Matteo Soria",
+   "facts": [
+    "Two goals in three minutes, after 15 and 18, in Belgium's 6-0 win over New Zealand."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "jelle-driessen",
+   "country": "Belgium",
+   "code": "BEL",
+   "flag": "be",
+   "name": "Jelle Driessen",
+   "facts": [
+    "Player of the Match against New Zealand; scored Belgium's sixth goal after 51 minutes.",
+    "Player of the Match again as Belgium beat Saudi Arabia 2-0 in the round of 32; scored from close range after 34 minutes."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "gioele-giammattei",
+   "country": "Italy",
+   "code": "ITA",
+   "flag": "it",
+   "name": "Gioele Giammattei",
+   "facts": [
+    "Player of the Match in the 3-1 win over Uzbekistan, as Italy won Group E with three wins from three."
+   ],
+   "next": "Follow his next steps with Italy's youth national teams, after the U-17 World Cup title, Italy's first at this level.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "ebrima-tunkara",
+   "country": "Spain",
+   "code": "ESP",
+   "flag": "es",
+   "name": "Ebrima Tunkara",
+   "facts": [
+    "Scored Spain's first goal against Morocco after 18 minutes; Spain won Group H with three wins from three.",
+    "Named Player of the Tournament at the 2026 Under-17 EURO by UEFA.",
+    "Two goals against Uzbekistan in the round of 32: he beat two defenders to open the scoring after 19 minutes, then scored a penalty in first-half added time.",
+    "Scored the only goal against Republic of Ireland after four minutes, sending Spain into the quarter-finals.",
+    "Scored Spain's goal in the final from the penalty spot after six minutes; Italy won 3-1."
+   ],
+   "next": "Follow his next steps with Spain's youth national teams, after reaching the U-17 World Cup final.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST"
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "luqman-mbalasalu",
+   "nation": "tanzania",
+   "name": "Luqman Mbalasalu",
+   "facts": [
+    "Scored Tanzania's equaliser against Republic of Ireland after 18 minutes, finishing Issa Hamis's deflected cross from close range."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window."
+  },
+  {
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "issa-hamis",
+   "nation": "tanzania",
+   "name": "Issa Hamis",
+   "facts": [
+    "Drove into the box down the right and set up Luqman Mbalasalu's equaliser against Republic of Ireland."
+   ],
+   "next": "His group-stage record stays on the board: follow his next youth international.",
+   "up": "A call-up to the next youth international window.",
+   "down": "No minutes in the next youth international window."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "ramy-benkhiat",
+   "nation": "algeria",
+   "name": "Ramy Benkhiat",
+   "facts": [
+    "Set up Yacine Abed's winner against the Dominican Republic with a cut-back from the right, the goal that took Algeria into the round of 32 for the first time."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "maki-kitahara",
+   "country": "Japan",
+   "code": "JPN",
+   "flag": "jp",
+   "name": "Maki Kitahara",
+   "facts": [
+    "Scored a hat-trick, a penalty after 33 minutes and goals after 53 and 61, as Japan beat Honduras 7-0 and went through as one of the best third-placed teams.",
+    "Opened the scoring after 10 minutes as Japan beat Colombia 2-1 in the round of 16."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "kakeru-saito",
+   "country": "Japan",
+   "code": "JPN",
+   "flag": "jp",
+   "name": "Kakeru Saito",
+   "facts": [
+    "Opened the scoring after 18 minutes and added a second after 57 as Japan beat Honduras 7-0.",
+    "Opened the scoring after 25 minutes as Japan beat Korea Republic 3-0 in the round of 32."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "nebojsa-grujic",
+   "country": "Serbia",
+   "code": "SRB",
+   "flag": "rs",
+   "name": "Nebojša Grujić",
+   "facts": [
+    "Scored the only goal against Colombia after 72 minutes, from Ognjen Matanović's pass, as Serbia won Group L with three wins from three."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "role": "Full-back",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "id": "baltazar-orostica",
+   "country": "Chile",
+   "code": "CHI",
+   "flag": "cl",
+   "name": "Baltazar Oróstica",
+   "facts": [
+    "Started and finished a solo move for the only goal against Montenegro after 32 minutes, the win that put Chile top of Group J."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "anas-el-khazri",
+   "nation": "morocco",
+   "name": "Anass El Khazri",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Put Morocco ahead for good against Chile in the round of 32, a low curling shot just before half-time from Adam Soudi's pass."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "lucas-emanuel",
+   "country": "Brazil",
+   "code": "BRA",
+   "flag": "br",
+   "name": "Lucas Emanuel",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "facts": [
+    "Came off the bench and scored twice, after 85 minutes and in added time, as Brazil beat Mozambique 5-0 in the round of 32."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "joao-couto",
+   "country": "Brazil",
+   "code": "BRA",
+   "flag": "br",
+   "name": "João Couto",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "facts": [
+    "Player of the Match as Brazil beat Mozambique 5-0 in the round of 32; scored the second goal after 64 minutes, finishing a counter-attack."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "darragh-brunton",
+   "country": "Republic of Ireland",
+   "code": "IRL",
+   "flag": "ie",
+   "name": "Darragh Brunton",
+   "role": "Goalkeeper",
+   "club": "St Patrick's Athletic",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "facts": [
+    "Kept a clean sheet against Côte d'Ivoire in the round of 32, then saved two penalties as Ireland won the shoot-out 4-2."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "alan-alcaraz",
+   "country": "Argentina",
+   "code": "ARG",
+   "flag": "ar",
+   "name": "Alan Alcaraz",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "facts": [
+    "Scored Argentina's second goal after 63 minutes against Mexico in the round of 32, then set up the third and fourth in a 4-1 win.",
+    "Scored Argentina's second goal after 52 minutes against Spain in the quarter-finals."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "davide-rigo",
+   "country": "Italy",
+   "code": "ITA",
+   "flag": "it",
+   "name": "Davide Rigo",
+   "role": "Full-back",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "facts": [
+    "Player of the Match as Italy, the European champions, beat Tajikistan 3-0 in the round of 32; opened the scoring after 22 minutes."
+   ],
+   "next": "Follow his next steps with Italy's youth national teams, after the U-17 World Cup title, Italy's first at this level.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "id": "daniel-tamer",
+   "nation": "egypt",
+   "name": "Daniel Tamer",
+   "role": "Forward",
+   "club": "ZED FC",
+   "shirt": "11",
+   "facts": [
+    "Scored Egypt's equaliser against Colombia in the round of 32, ten minutes after half-time; Colombia won 2-1."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "cheick-coulibaly",
+   "nation": "mali",
+   "name": "Cheick Coulibaly",
+   "role": "Forward",
+   "club": "Winners Football Academy",
+   "shirt": "7",
+   "facts": [
+    "Scored Mali's fourth goal in stoppage time of the 4-1 round of 32 win over the Dominican Republic."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "tadija-cojic",
+   "country": "Serbia",
+   "code": "SRB",
+   "flag": "rs",
+   "name": "Tadija Cojić",
+   "role": "Midfielder",
+   "club": "FK IMT",
+   "shirt": "10",
+   "facts": [
+    "Scored twice in the first 34 minutes as Serbia beat China PR 4-2 in the round of 32."
+   ],
+   "fed": "WATCHLIST",
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "facundo-salinas",
+   "country": "Argentina",
+   "code": "ARG",
+   "flag": "ar",
+   "name": "Facundo Salinas",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "facts": [
+    "Player of the Match against Croatia in the round of 16: came on at half-time with Argentina 2-1 down and scored a hat-trick in 29 minutes (51', 75', 80') in a 4-2 win."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "giovanni-baroni",
+   "country": "Argentina",
+   "code": "ARG",
+   "flag": "ar",
+   "name": "Giovanni Baroni",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "facts": [
+    "Three goals at the tournament: against Denmark in the group, after six minutes against Mexico in the round of 32, and a seventh-minute penalty against Croatia in the round of 16."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "lucca-caramico",
+   "country": "Brazil",
+   "code": "BRA",
+   "flag": "br",
+   "name": "Lucca Caramico",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "facts": [
+    "Headed the goal that broke Morocco's resistance after 74 minutes in the round of 16, from Kauê Furquim's cross; Brazil won 2-0."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "rodrigo-junior",
+   "country": "Brazil",
+   "code": "BRA",
+   "flag": "br",
+   "name": "Rodrigo Júnior",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "facts": [
+    "Four goals at the tournament: against Republic of Ireland and Costa Rica in the group, the opener against Mozambique in the round of 32 and Brazil's second against Morocco in the round of 16.",
+    "Set up Richard Wendel's winner against Tanzania and João Couto's goal against Mozambique."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "adam-mouak",
+   "nation": "morocco",
+   "name": "Adam Mouak",
+   "role": "Goalkeeper",
+   "club": "",
+   "shirt": "",
+   "fed": "WATCHLIST",
+   "facts": [
+    "Kept Brazil out for 74 minutes in the round of 16, with saves from Eduardo Pape that included a one-on-one; Morocco lost 2-0."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament."
+  },
+  {
+   "id": "ismael-kamissoko",
+   "nation": "mali",
+   "name": "Ismaël Kamissoko",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Opened the scoring after 30 minutes against Venezuela in the round of 16, finishing the chance Issiaka Koné created; Mali won 2-0 and reached the quarter-finals."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "kazato-kimura",
+   "country": "Japan",
+   "code": "JPN",
+   "flag": "jp",
+   "name": "Kazato Kimura",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored Japan's second goal after 25 minutes against Colombia in the round of 16: the goal that won the match 2-1."
+   ],
+   "next": "His tournament is over: follow his progress at club level from here.",
+   "up": "Regular minutes for his club after the tournament.",
+   "down": "Few minutes for his club after the tournament.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "shai-nkeng-etame",
+   "country": "France",
+   "code": "FRA",
+   "flag": "fr",
+   "name": "Shaï Nkeng Étamé",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored the only goal against Serbia in the first minute of added time in the round of 16, sending France into the quarter-finals."
+   ],
+   "next": "Follow his next steps with France's youth national teams, after reaching the U-17 World Cup semi-finals.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "assane-sarr",
+   "nation": "senegal",
+   "name": "Assane Sarr",
+   "role": "Goalkeeper",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Saved Mali's sixth penalty in the quarter-final shoot-out, as Senegal won 6-5 after a 2-2 draw and reached their first U-17 World Cup semi-final.",
+    "Came on in added time of the 0-0 semi-final against Spain and kept out Roberto Tomás from close range straight away, taking the match to a shoot-out."
+   ],
+   "fed": "WATCHLIST",
+   "next": "Follow his next steps with Senegal's youth national teams, after third place at the U-17 World Cup, Senegal's best finish.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "id": "carlo-galliera",
+   "country": "Italy",
+   "code": "ITA",
+   "flag": "it",
+   "name": "Carlo Galliera",
+   "role": "Goalkeeper",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Kept Brazil out for 90 minutes in the quarter-finals, then saved three penalties as Italy won the shoot-out 3-2."
+   ],
+   "fed": "WATCHLIST",
+   "next": "Follow his next steps with Italy's youth national teams, after the U-17 World Cup title, Italy's first at this level.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "id": "noah-loufoundou",
+   "country": "France",
+   "code": "FRA",
+   "flag": "fr",
+   "name": "Noah Loufoundou",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Came off the bench and scored the only goal after 85 minutes as France beat Japan 1-0 in the quarter-finals."
+   ],
+   "fed": "WATCHLIST",
+   "next": "Follow his next steps with France's youth national teams, after reaching the U-17 World Cup semi-finals.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "id": "junior-zamorano",
+   "country": "Spain",
+   "code": "ESP",
+   "flag": "es",
+   "name": "Junior Zamorano",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Equalised after 88 minutes as Spain came back from 2-0 down against Argentina in the quarter-finals, then won 4-3 on penalties."
+   ],
+   "fed": "WATCHLIST",
+   "next": "Follow his next steps with Spain's youth national teams, after reaching the U-17 World Cup final.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window."
+  },
+  {
+   "id": "jacopo-landi",
+   "country": "Italy",
+   "code": "ITA",
+   "flag": "it",
+   "name": "Jacopo Landi",
+   "role": "Forward",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored Italy's third goal after 73 minutes in the 3-0 round of 32 win over Tajikistan.",
+    "Player of the Match in the semi-final: two goals, after 61 and 80 minutes, as Italy beat France 3-0 to reach their first U-17 World Cup final.",
+    "Opened the scoring after two minutes of the final, as Italy beat Spain 3-1 to win their first U-17 World Cup."
+   ],
+   "next": "Follow his next steps with Italy's youth national teams, after the U-17 World Cup title, Italy's first at this level.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "eloi-gomez",
+   "country": "Spain",
+   "code": "ESP",
+   "flag": "es",
+   "name": "Eloi Gómez",
+   "role": "Midfielder",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Player of the Match as Spain beat the Republic of Ireland 1-0 in the round of 16.",
+    "Player of the Match again in the semi-final against Senegal, and scored his penalty in the 4-2 shoot-out win that took Spain to the final."
+   ],
+   "next": "Follow his next steps with Spain's youth national teams, after reaching the U-17 World Cup final.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "guille-ponce",
+   "country": "Spain",
+   "code": "ESP",
+   "flag": "es",
+   "name": "Guille Ponce",
+   "role": "Goalkeeper",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Kept a clean sheet over 90 minutes in the 0-0 semi-final against Senegal, then saved Emile Sadio's penalty as Spain won the shoot-out 4-2."
+   ],
+   "next": "Follow his next steps with Spain's youth national teams, after reaching the U-17 World Cup final.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "diego-perillo",
+   "country": "Italy",
+   "code": "ITA",
+   "flag": "it",
+   "name": "Diego Perillo",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Scored Italy's second goal after 40 minutes of the final, from a loose back pass, as Italy beat Spain 3-1 to win their first U-17 World Cup."
+   ],
+   "next": "Follow his next steps with Italy's youth national teams, after the U-17 World Cup title, Italy's first at this level.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  },
+  {
+   "id": "tommaso-casagrande",
+   "country": "Italy",
+   "code": "ITA",
+   "flag": "it",
+   "name": "Tommaso Casagrande",
+   "role": "",
+   "club": "",
+   "shirt": "",
+   "facts": [
+    "Came on as a substitute in the final and scored Italy's third goal after 88 minutes, one-on-one, as Italy beat Spain 3-1 to win their first U-17 World Cup."
+   ],
+   "next": "Follow his next steps with Italy's youth national teams, after the U-17 World Cup title, Italy's first at this level.",
+   "up": "Regular minutes in his country's next youth international window.",
+   "down": "Few minutes in his country's next youth international window.",
+   "fed": "WATCHLIST"
+  }
+ ]
+}

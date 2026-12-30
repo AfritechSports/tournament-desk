@@ -1,0 +1,695 @@
+{
+ "updated": "17 Dec 2026",
+ "slug": "intercontinental-cup-2026",
+ "sources": [
+  {
+   "id": "fifa1",
+   "name": "FIFA match report, Al-Ahli 1-0 Auckland FC, 26 Aug 2026",
+   "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/al-ahli-auckland-african-asian-pacific-cup"
+  },
+  {
+   "id": "fifa2",
+   "name": "FIFA match report, Mamelodi Sundowns 2-1 Al-Ahli, 19 Sep 2026",
+   "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/mamelodi-sundowns-al-ahli-match-report-highlights"
+  },
+  {
+   "id": "fotmob1",
+   "name": "FotMob match centre (Opta data), Al-Ahli v Auckland FC, read 9 Dec 2026",
+   "url": "https://www.fotmob.com/en-GB/matches/al-ahli-vs-auckland-fc/h99fj6pb#6072164"
+  },
+  {
+   "id": "fotmob2",
+   "name": "FotMob match centre (Opta data), Mamelodi Sundowns v Al-Ahli, read 9 Dec 2026",
+   "url": "https://www.fotmob.com/en-GB/matches/al-ahli-vs-mamelodi-sundowns-fc/euc04"
+  },
+  {
+   "id": "ofc",
+   "name": "Oceania Football Confederation match report, 27 Aug 2026",
+   "url": "https://www.oceaniafootball.com/auckland-fcs-fifa-intercontinental-cup-adventure-ends-in-narrow-defeat/"
+  },
+  {
+   "id": "akl",
+   "name": "Auckland FC post-match report, Al-Ahli Saudi FC 1-0 Auckland FC, Aug 2026",
+   "url": "https://aucklandfc.co.nz/?p=10448"
+  },
+  {
+   "id": "caf",
+   "name": "CAF match report, 19 Sep 2026",
+   "url": "https://www.cafonline.com/news/mamelodi-sundowns-advance-in-fifa-intercontinental-cup-with-victory-over-saudi-arabias-al-ahli/"
+  },
+  {
+   "id": "espn1",
+   "name": "ESPN match centre, Al-Ahli v Auckland FC",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401909659/auckland-fc-al-ahli"
+  },
+  {
+   "id": "espn2",
+   "name": "ESPN match centre, Mamelodi Sundowns v Al-Ahli",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401913270/al-ahli-mamelodi-sundowns"
+  },
+  {
+   "id": "fof",
+   "name": "Friends of Football (New Zealand) match report, 27 Aug 2026 (NZT)",
+   "url": "https://www.friendsoffootballnz.com/2026/08/27/auckland-fc-bow-out-of-fifa-intercontinental-cup-after-1-0-loss-to-saudi-side/"
+  },
+  {
+   "id": "fifa-yt1",
+   "name": "FIFA official highlights, Al Ahli FC v Auckland FC (FIFA YouTube channel)",
+   "url": "https://www.youtube.com/watch?v=yWu180j6ebM"
+  },
+  {
+   "id": "fifa-yt2",
+   "name": "FIFA official highlights, Mamelodi Sundowns FC v Al Ahli FC (FIFA YouTube channel)",
+   "url": "https://www.youtube.com/watch?v=HsQhNB5FwoI"
+  },
+  {
+   "id": "fifa-sched",
+   "name": "FIFA, Match schedule announced for FIFA Intercontinental Cup Qatar 2026, 21 Nov 2026",
+   "url": "https://inside.fifa.com/tournament-organisation/news/match-schedule-announced-ntercontinental-cup-qatar-2026"
+  },
+  {
+   "id": "lib",
+   "name": "Buenos Aires Herald, Copa Libertadores final report, 28 Nov 2026",
+   "url": "https://buenosairesherald.com/sports/football/copa-libertadores/copa-libertadores-2026-palmeiras-beats-estudiantes-1-0-to-claim-its-fourth-title"
+  },
+  {
+   "id": "fifa3",
+   "name": "FIFA, Palmeiras v Toluca match report, 9 Dec 2026",
+   "url": "https://www.fifa.com/fr/tournaments/mens/intercontinentalcup/2026/articles/resume-temps-forts-palmeiras-toluca-derby-ameriques-coupe-intercontinentale-2026"
+  },
+  {
+   "id": "ap3",
+   "name": "The Associated Press, Palmeiras beat Toluca 2-1, 9 Dec 2026",
+   "url": "https://www.newsday.com/sports/soccer/palmeiras-toluca-intercontinental-cup-fifa-g97765"
+  },
+  {
+   "id": "espn3",
+   "name": "ESPN, Palmeiras 2-1 Toluca team statistics",
+   "url": "https://www.espn.com.br/futebol/partida/_/jogoId/401931552/toluca-palmeiras"
+  },
+  {
+   "id": "fotmob3",
+   "name": "FotMob (Opta), Palmeiras v Toluca events and line-ups",
+   "url": "https://www.fotmob.com/matches/toluca-vs-palmeiras/2d1hpl"
+  },
+  {
+   "id": "bahia3",
+   "name": "Bahia Notícias, Palmeiras vence Toluca, 9 Dec 2026",
+   "url": "https://www.bahianoticias.com.br/esportes/noticia/81332-com-gols-de-flaco-lopez-e-sosa-palmeiras-vence-toluca-e-avanca-de-fase-na-copa-intercontinental-da-fifa"
+  },
+  {
+   "id": "espn4",
+   "name": "ESPN match report, Palmeiras 0-0 Mamelodi Sundowns (Sundowns win 5-4 on penalties), 12 Dec 2026",
+   "url": "https://africa.espn.com/espn/story/_/id/50760100/palmeiras-vs-mamelodi-sundowns-fifa-intercontinental-cup-live-happens"
+  },
+  {
+   "id": "cbf4",
+   "name": "Brazilian Football Confederation (CBF) report via Yahoo Sports, 12 Dec 2026",
+   "url": "https://sports.yahoo.com/soccer/articles/palmeiras-lose-penalties-exit-intercontinental-195400954.html"
+  },
+  {
+   "id": "iol4",
+   "name": "IOL match report, 12 Dec 2026",
+   "url": "https://iol.co.za/sport/soccer/psl/2026-12-12-heroic-williams-sends-sundowns-past-palmeiras-on-penalties-to-set-up-psg-final/"
+  },
+  {
+   "id": "bday4",
+   "name": "BusinessDay match report, 12 Dec 2026",
+   "url": "https://www.businessday.co.za/sport/soccer/2026-12-12-sundowns-to-face-psg-after-historic-win-in-qatar/"
+  },
+  {
+   "id": "efe4",
+   "name": "EFE match sheet via UNANIMO Deportes (line-ups, substitutions, referee, cards, shootout), 12 Dec 2026",
+   "url": "https://unanimodeportes.com/deportes/futbol/copa-intercontinental/sundowns-palmeiras/"
+  },
+  {
+   "id": "espn5",
+   "name": "ESPN match centre, Palmeiras 0-0 Mamelodi Sundowns team statistics and shootout, read 13 Dec 2026",
+   "url": "https://africa.espn.com/football/match/_/gameId/401931575"
+  },
+  {
+   "id": "fotmob4",
+   "name": "FotMob (Opta), Palmeiras v Mamelodi Sundowns line-ups, events and Player of the Match, read 13 Dec 2026",
+   "url": "https://www.fotmob.com/matches/mamelodi-sundowns-fc-vs-palmeiras/1tbrwl#6834177"
+  },
+  {
+   "id": "espn6",
+   "name": "ESPN match centre, Paris Saint-Germain 2-0 Mamelodi Sundowns, line-ups, substitutions and team statistics, read 17 Dec 2026",
+   "url": "https://africa.espn.com/football/match/_/gameId/401931554"
+  },
+  {
+   "id": "espn7",
+   "name": "ESPN match report, Paris Saint-Germain 2-0 Mamelodi Sundowns, 16 Dec 2026",
+   "url": "https://www.espn.com.au/football/report/_/gameId/401931554"
+  },
+  {
+   "id": "iol6",
+   "name": "IOL match report, PSG end Mamelodi Sundowns' dream run with 2-0 victory, 16 Dec 2026",
+   "url": "https://iol.co.za/sport/soccer/psl/2026-12-16-psg-end-mamelodi-sundowns-dream-run-with-2-0-victory-in-fifa-intercontinental-cup-final/"
+  },
+  {
+   "id": "iol7",
+   "name": "Pretoria News (IOL), Sundowns beaten 2-0 by PSG after brave showing in Doha, 17 Dec 2026",
+   "url": "https://iol.co.za/pretoria-news/sport/2026-12-17-sundowns-beaten-2-0-by-psg-in-intercontinental-cup-final-after-brave-showing-in-doha/"
+  },
+  {
+   "id": "ss6",
+   "name": "SuperSport, PSG see off Sundowns to retain Intercontinental Cup, 16 Dec 2026",
+   "url": "https://supersport.com/football/news/87b67165-017f-4ce2-a2d4-e2aa4d25a2dd/psg-see-off-sundowns-to-retain-intercontinental-cup"
+  },
+  {
+   "id": "psg6",
+   "name": "Paris Saint-Germain, Paris Saint-Germain win the FIFA Intercontinental Cup for the second successive year, 16 Dec 2026",
+   "url": "https://www.psg.fr/en/content/paris-saint-germain-win-the-fifa-intercontinental-cup-for-the-second-successive-year-2026-2027"
+  },
+  {
+   "id": "ref6",
+   "name": "Emisoras Unidas, Iván Barton to referee the Intercontinental Cup final, 15 Dec 2026",
+   "url": "https://emisorasunidas.com/deportes/2026/12/15/el-salvadoreno-ivan-barton-dirigira-la-final-de-la-copa-intercontinental/"
+  },
+  {
+   "id": "vid6",
+   "name": "Paris Saint-Germain, official match highlights (scoreboard minutes for each moment and the analysis film's footage)",
+   "url": ""
+  }
+ ],
+ "clubs": {
+  "SUN": {
+   "name": "Mamelodi Sundowns",
+   "conf": "CAF champions",
+   "flag": "za",
+   "country": "South Africa"
+  },
+  "AHL": {
+   "name": "Al-Ahli",
+   "conf": "AFC Champions League Elite winners",
+   "flag": "sa",
+   "country": "Saudi Arabia"
+  },
+  "AUK": {
+   "name": "Auckland FC",
+   "conf": "OFC Pro League champions",
+   "flag": "nz",
+   "country": "New Zealand"
+  },
+  "TOL": {
+   "name": "Toluca",
+   "conf": "Concacaf champions",
+   "flag": "mx",
+   "country": "Mexico"
+  },
+  "PAL": {
+   "name": "Palmeiras",
+   "conf": "CONMEBOL Libertadores winners",
+   "flag": "br",
+   "country": "Brazil"
+  },
+  "PSG": {
+   "name": "Paris Saint-Germain",
+   "conf": "UEFA Champions League holders",
+   "flag": "fr",
+   "country": "France"
+  }
+ },
+ "matches": [
+  {
+   "id": "psg-sun",
+   "stage": "FIFA Intercontinental Cup final",
+   "date": "16 Dec 2026",
+   "home": "PSG",
+   "away": "SUN",
+   "score": [
+    2,
+    0
+   ],
+   "venue": "Ahmad Bin Ali Stadium, Al Rayyan",
+   "att": "Not published",
+   "ref": "Iván Barton (El Salvador)",
+   "coaches": {
+    "PSG": "Luis Enrique",
+    "SUN": "Miguel Cardoso"
+   },
+   "shape": {
+    "PSG": "4-3-3",
+    "SUN": "5-4-1"
+   },
+   "ht": "1-0",
+   "goals": [
+    {
+     "min": "44",
+     "team": "PSG",
+     "who": "Ferran Torres",
+     "assist": "Nuno Mendes",
+     "how": "Senny Mayulu released Nuno Mendes down the left, and Mendes found Torres unmarked inside the box",
+     "src": "iol7"
+    },
+    {
+     "min": "87",
+     "team": "PSG",
+     "who": "Quentin Ndjantou",
+     "how": "A substitute, he beat Ronwen Williams with a low shot",
+     "src": "iol7"
+    }
+   ],
+   "moments": [
+    {
+     "min": "45+1",
+     "team": "PSG",
+     "who": "Ousmane Dembélé",
+     "how": "Appealed for a penalty after a collision with Teboho Mokoena; it was not given",
+     "src": "ss6"
+    },
+    {
+     "min": "58",
+     "team": "SUN",
+     "who": "Ronwen Williams",
+     "how": "Palmed Nuno Mendes' shot over the crossbar",
+     "src": "iol7"
+    },
+    {
+     "min": "62",
+     "team": "PSG",
+     "who": "Matvey Safonov",
+     "how": "Saved from Thabang Matuludi after his run from the flank, Sundowns' one shot on target",
+     "src": "iol7"
+    },
+    {
+     "min": "85",
+     "team": "SUN",
+     "who": "Ronwen Williams",
+     "how": "Tipped Mika Godts' effort over the bar",
+     "src": "iol7"
+    }
+   ],
+   "story": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 and keep the FIFA Intercontinental Cup. Ferran Torres scored after 44 minutes from Nuno Mendes' pass, and substitute Quentin Ndjantou added the second after 87. Sundowns defended in a back five for most of the match and had two shots to Paris Saint-Germain's 21; Ronwen Williams made four saves.",
+   "keys": [
+    [
+     "Shots, Paris Saint-Germain v Sundowns",
+     "21-2"
+    ],
+    [
+     "Possession, Paris Saint-Germain",
+     "67%"
+    ],
+    [
+     "Saves, Ronwen Williams",
+     "4"
+    ]
+   ],
+   "analysis": [
+    "Sundowns held their back five until the 44th minute: the goal came down their right side, where Senny Mayulu and Nuno Mendes combined and Mendes found Ferran Torres unmarked in the box.",
+    "Paris Saint-Germain had 67% of the ball, 21 shots and 10 corners; Sundowns had 2 shots and made 26 clearances, and Williams kept the score at 1-0 until the 87th minute.",
+    "Percy Tau went off injured after 19 minutes, and Sundowns' later changes came between the 72nd and 83rd minutes.",
+    "Sundowns end the tournament as the first African club to reach the FIFA Intercontinental Cup final, after wins over Al-Ahli and Palmeiras."
+   ],
+   "scout": "For clubs: Ronwen Williams, with four saves in the final after his seven against Palmeiras, Khulumani Ndamane and Mothobi Mvala in the back line, and Thabang Matuludi, who made Sundowns' one shot on target, are the Sundowns players to follow.",
+   "discipline": "No yellow or red cards recorded in the match centre.",
+   "bench": "Paris Saint-Germain substitute Quentin Ndjantou scored the second goal. Sundowns brought on Themba Zwane, Iqraam Rayners and Antonio Van Wyk in the last 18 minutes.",
+   "src": [
+    "espn6",
+    "espn7",
+    "iol6",
+    "iol7",
+    "ss6",
+    "psg6",
+    "ref6",
+    "vid6"
+   ],
+   "team": {
+    "src": [
+     "espn6"
+    ],
+    "PSG": {
+     "possession": 67,
+     "shots": 21,
+     "on_target": 6,
+     "passes": [
+      689,
+      752
+     ],
+     "corners": 10,
+     "offsides": 9,
+     "tackles": 2,
+     "clearances": 4,
+     "saves": 1,
+     "fouls": 5
+    },
+    "SUN": {
+     "possession": 33,
+     "shots": 2,
+     "on_target": 1,
+     "passes": [
+      294,
+      375
+     ],
+     "corners": 0,
+     "offsides": 5,
+     "tackles": 12,
+     "clearances": 26,
+     "saves": 4,
+     "fouls": 8
+    }
+   }
+  },
+  {
+   "id": "pal-sun",
+   "stage": "FIFA Challenger Cup",
+   "date": "12 Dec 2026",
+   "home": "PAL",
+   "away": "SUN",
+   "score": [
+    0,
+    0
+   ],
+   "pens": [
+    4,
+    5
+   ],
+   "venue": "Jassim Bin Hamad Stadium, Doha",
+   "att": "Not published",
+   "ref": "Adham Makhadmeh (Jordan)",
+   "coaches": {
+    "PAL": "Abel Ferreira",
+    "SUN": "Miguel Cardoso"
+   },
+   "shape": {
+    "PAL": "3-4-2-1",
+    "SUN": "5-4-1"
+   },
+   "ht": "0-0",
+   "goals": [],
+   "moments": [
+    {
+     "min": "6",
+     "team": "PAL",
+     "who": "Ramón Sosa",
+     "how": "Sosa put the ball in the net, but the goal was ruled out: José Manuel López was offside in the build-up",
+     "src": "cbf4"
+    },
+    {
+     "min": "39",
+     "team": "SUN",
+     "who": "Ronwen Williams",
+     "how": "Point-blank save with his feet from José Manuel López after Jhon Arias' cutback",
+     "src": "espn4"
+    },
+    {
+     "min": "86",
+     "team": "PAL",
+     "who": "Agustín Giay",
+     "how": "Substitute Andreas Pereira carried the ball from his own half and played in Giay, who hit the post",
+     "src": "espn4"
+    },
+    {
+     "min": "105+",
+     "team": "PAL",
+     "who": "Carlos Miguel",
+     "how": "Two saves in the second half of extra time, from Themba Zwane and Iqraam Rayners",
+     "src": "cbf4"
+    },
+    {
+     "min": "114",
+     "team": "PAL",
+     "who": "Mauricio",
+     "how": "Andreas Pereira's low cross from the right, and Mauricio's shot hit the post",
+     "src": "cbf4"
+    }
+   ],
+   "story": "Mamelodi Sundowns beat Palmeiras 5-4 on penalties after 120 goalless minutes and play Paris Saint-Germain in the final on Wednesday 16 December. Ronwen Williams made seven saves in the match and saved penalties from Gustavo Gómez and Felipe Anderson. Carlos Miguel saved from Arthur Sales, so the shootout went to sudden death. Marcelo Allende scored, then Williams saved from Felipe Anderson.",
+   "keys": [
+    [
+     "Penalties, Sundowns",
+     "5-4"
+    ],
+    [
+     "Saves, Ronwen Williams",
+     "7"
+    ],
+    [
+     "Palmeiras shots off the woodwork",
+     "2"
+    ]
+   ],
+   "analysis": [
+    "Miguel Cardoso picked a back five with three centre-backs, Mothobi Mvala, Malibongwe Khoza and Khulumani Ndamane, and Sundowns kept a clean sheet for 120 minutes.",
+    "Palmeiras made the clearer chances. Ramón Sosa had a goal ruled out for offside, Agustín Giay and Mauricio hit the post, and Williams' seven saves kept the score level.",
+    "Sundowns are the first African club to reach the FIFA Intercontinental Cup final. They meet Paris Saint-Germain on Wednesday 16 December at Ahmad Bin Ali Stadium, Al Rayyan."
+   ],
+   "scout": "For clubs: Ronwen Williams, with seven saves and two penalty saves, Marcelo Allende, who scored the decisive penalty, and Khulumani Ndamane in the back three are the Sundowns players to follow into the final.",
+   "discipline": "Five yellow cards and no red: Murilo and Alexander Barboza for Palmeiras, Mothobi Mvala, Teboho Mokoena and Bathusi Aubaas for Sundowns.",
+   "bench": "Palmeiras substitute Andreas Pereira set up both chances that hit the post. Sundowns substitutes Themba Zwane and Iqraam Rayners forced the two extra-time saves from Carlos Miguel.",
+   "src": [
+    "espn4",
+    "cbf4",
+    "iol4",
+    "bday4",
+    "efe4",
+    "espn5",
+    "fotmob4"
+   ],
+   "team": {
+    "src": [
+     "espn5"
+    ],
+    "PAL": {
+     "possession": 52,
+     "shots": 26,
+     "on_target": 7,
+     "passes": [
+      592,
+      710
+     ],
+     "corners": 8,
+     "offsides": 7,
+     "tackles": 12,
+     "clearances": 6,
+     "saves": 6,
+     "fouls": 17
+    },
+    "SUN": {
+     "possession": 48,
+     "shots": 15,
+     "on_target": 6,
+     "passes": [
+      571,
+      673
+     ],
+     "corners": 7,
+     "offsides": 1,
+     "tackles": 14,
+     "clearances": 58,
+     "saves": 7,
+     "fouls": 14
+    }
+   }
+  },
+  {
+   "id": "pal-tol",
+   "stage": "FIFA Derby of the Americas",
+   "date": "9 Dec 2026",
+   "home": "PAL",
+   "away": "TOL",
+   "score": [
+    2,
+    1
+   ],
+   "venue": "Jassim Bin Hamad Stadium, Doha",
+   "att": "Not published",
+   "ref": "Maurizio Mariani (Italy)",
+   "coaches": {
+    "PAL": "Abel Ferreira",
+    "TOL": "Antonio Mohamed"
+   },
+   "shape": {
+    "PAL": "3-4-2-1",
+    "TOL": "5-4-1"
+   },
+   "ht": "1-1",
+   "goals": [
+    {
+     "min": "13",
+     "team": "PAL",
+     "who": "José Manuel López",
+     "assist": "Gustavo Gómez",
+     "how": "First-time left-foot finish into the corner from Gustavo Gómez's pass",
+     "src": "bahia3"
+    },
+    {
+     "min": "18",
+     "team": "TOL",
+     "who": "Nicolás Castro",
+     "assist": "Franco Romero",
+     "how": "Helinho carried the ball down the right and found Franco Romero, who set up Nicolás Castro for a hard shot",
+     "src": "bahia3"
+    },
+    {
+     "min": "81",
+     "team": "PAL",
+     "who": "Ramón Sosa",
+     "assist": "Andreas Pereira",
+     "how": "Toluca lost the ball playing out; substitute Andreas Pereira sent Ramón Sosa through and he finished low from outside the area",
+     "src": "ap3"
+    }
+   ],
+   "story": "Palmeiras beat Toluca 2-1 in the Derby of the Americas and meet Mamelodi Sundowns on Saturday. José Manuel López scored first time from Gustavo Gómez's pass on 13 minutes, and Nicolás Castro equalised five minutes later after Helinho and Franco Romero worked the ball from the right. Ramón Sosa won it on 81 minutes. Toluca lost the ball playing out, and substitute Andreas Pereira sent him through to finish low from outside the area.",
+   "keys": [
+    [
+     "Possession, Palmeiras",
+     "48%"
+    ],
+    [
+     "Shots",
+     "15 to 11"
+    ],
+    [
+     "Shots on target",
+     "4 each"
+    ]
+   ],
+   "analysis": [
+    "Toluca had more of the ball (52%) and completed more passes (486 to 442). Palmeiras took more shots (15 to 11) and scored with two of their four on target.",
+    "Each Palmeiras goal came from a single pass: Gustavo Gómez's for López's first-time finish, then substitute Andreas Pereira's ball through for Sosa.",
+    "Palmeiras lined up in a 3-4-2-1 under Abel Ferreira. On Saturday Sundowns' wide deliveries, which produced both goals against Al-Ahli, meet a back three with wing-backs."
+   ],
+   "scout": "For clubs: Ramón Sosa, who also scored the winner in the Copa Libertadores final, José Manuel López and the passing of substitute Andreas Pereira are the Palmeiras threats to follow on Saturday.",
+   "discipline": "25 fouls: 14 by Palmeiras, 11 by Toluca. Four yellow cards: one to Palmeiras, three to Toluca, one of them to a substitute on the bench.",
+   "bench": "Andreas Pereira came off the bench and made the winning pass for Ramón Sosa.",
+   "src": [
+    "fifa3",
+    "ap3",
+    "espn3",
+    "fotmob3",
+    "bahia3"
+   ]
+  },
+  {
+   "id": "ahl-auk",
+   "stage": "African-Asian-Pacific Play-off",
+   "date": "26 Aug 2026",
+   "home": "AHL",
+   "away": "AUK",
+   "score": [
+    1,
+    0
+   ],
+   "ht": "0-0",
+   "venue": "King Abdullah Sports City (Alinma Bank Stadium), Jeddah",
+   "att": "46,628",
+   "coaches": {
+    "AHL": "Marino Pušić",
+    "AUK": "Pedro Moreira"
+   },
+   "goals": [
+    {
+     "min": "63",
+     "team": "AHL",
+     "who": "Saleh Abu Al-Shamat",
+     "how": "Substitute, a minute after coming on: beat the goalkeeper from close range after Eduard Spertsyan's pass in behind",
+     "src": "ofc"
+    }
+   ],
+   "red": [
+    {
+     "min": "87",
+     "team": "AUK",
+     "who": "Sam Cosgrove",
+     "src": "fotmob1"
+    }
+   ],
+   "story": "Al-Ahli held 68% of the ball and had 43 touches in the Auckland box to 9, yet the first half stayed goalless. Auckland's best chances fell to Logan Rogerson, twice denied by Édouard Mendy. Marino Pušić's changes decided it: substitute Saleh Abu Al-Shamat scored on 63 minutes, a minute after coming on.",
+   "keys": [
+    [
+     "Possession, Al-Ahli",
+     "68%"
+    ],
+    [
+     "Touches in the opposition box",
+     "43 to 9"
+    ],
+    [
+     "Shots on target",
+     "3 each"
+    ]
+   ],
+   "analysis": [
+    "A bench decision settled the tie. Al-Ahli's 17 shots produced one goal, and it came from a substitute a minute after he came on.",
+    "Auckland matched Al-Ahli for shots on target (3 each) on 32% of the ball, against a starting XI that included Ivan Toney, Francesco Trincão, Edouard Mendy and Roger Ibañez.",
+    "Sam Cosgrove's straight red card on 87 minutes ended any late push."
+   ],
+   "scout": "For clubs: Saleh Abu Al-Shamat's goal a minute after coming off the bench, rounding the goalkeeper, is the kind of impact the desk tracks across the whole tournament.",
+   "ref": "Amin Mohamed Omar (Egypt)"
+  },
+  {
+   "id": "sun-ahl",
+   "stage": "African-Asian-Pacific Cup",
+   "date": "19 Sep 2026",
+   "home": "SUN",
+   "away": "AHL",
+   "score": [
+    2,
+    1
+   ],
+   "venue": "Loftus Versfeld Stadium, Pretoria",
+   "att": "29,518",
+   "ref": "Sandro Schärer (Switzerland)",
+   "coaches": {
+    "SUN": "Miguel Cardoso",
+    "AHL": "Marino Pušić"
+   },
+   "shape": {
+    "SUN": "4-1-4-1",
+    "AHL": "4-3-3"
+   },
+   "goals": [
+    {
+     "min": "17",
+     "team": "SUN",
+     "who": "Nuno Santos",
+     "assist": "Teboho Mokoena",
+     "how": "Header into the top corner from Teboho Mokoena's in-swinging cross",
+     "src": "caf"
+    },
+    {
+     "min": "19",
+     "team": "AHL",
+     "who": "Ronwen Williams (own goal)",
+     "how": "Ivan Toney's low cross from the left; Firas Al-Buraikan's effort was saved and rebounded in off the goalkeeper. FIFA, FotMob and ESPN record it as an own goal",
+     "src": "fotmob2"
+    },
+    {
+     "min": "80",
+     "team": "SUN",
+     "who": "Nuno Santos",
+     "assist": "Thabang Matuludi",
+     "how": "Diving header from debutant Thabang Matuludi's cross",
+     "src": "caf"
+    }
+   ],
+   "story": "Sundowns kept 68% of the ball and completed 477 passes to Al-Ahli's 196. Nuno Santos headed them ahead from Teboho Mokoena's cross on 17 minutes; two minutes later Ivan Toney's low ball led to Firas Al-Buraikan's effort, which rebounded in off Ronwen Williams. Al-Ahli had a penalty overturned for offside in the build-up. Santos settled it on 80 minutes with a diving header from Thabang Matuludi's cross.",
+   "keys": [
+    [
+     "Completed passes",
+     "477 to 196"
+    ],
+    [
+     "Shots on target",
+     "6 to 3"
+    ],
+    [
+     "Big chances missed, Al-Ahli",
+     "4"
+    ]
+   ],
+   "analysis": [
+    "Both Sundowns goals were headers from wide deliveries: Sundowns attempted 32 crosses to Al-Ahli's 12.",
+    "Al-Ahli won more duels (56.5% to 43.5%) and missed four big chances.",
+    "Sundowns move on to Doha with a 4-1-4-1 that keeps the ball and a wide-delivery threat that any opponent has to plan for."
+   ],
+   "scout": "For clubs: Nuno Santos (two headers) and the deliveries of Teboho Mokoena and Thabang Matuludi are the patterns to follow in Doha.",
+   "ht": "1-1"
+  }
+ ],
+ "fixtures": [],
+ "impact": [],
+ "officials": []
+}
