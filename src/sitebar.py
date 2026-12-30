@@ -5,9 +5,9 @@ H = "https://afritechsports.github.io/"
 LINKS = [("tech", "Sports Technology", H + "technology/"),
          ("adv", "Advisory Services", H + "advisory/"), ("inn", "Innovation", H + "innovation/")]
 MORE = [("news", "News", H + "news/"), ("about", "About us", H + "about/")]
-TD = "https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/"
+TD = "https://afritechsports.github.io/tournament-desk/"
 MIQ = "https://afritech-advisory.github.io/afritech-matchiq/"
-CVD = "https://afritech-advisory.github.io/afritech-sports-cv-desk/"
+CVD = "https://afritechsports.github.io/cv-desk/"
 # Every desk, the same list and order on every Afritech site and in every language (Andrew, 16 Dec 2026: "All desks get
 # equal treatment across board and should be easy to find"). Same order as the home site's "Our desks" menu.
 DESKS = [("icc", "Intercontinental Cup Desk", TD + "intercontinental-cup-2026/"),

@@ -419,10 +419,10 @@ def coach_radar(facts, M, mid):
             f'<p class="cap">Team-style radar. Pool: <b translate="no">{len(rows)}</b> <span>team performances in the tournament so far, fewer than 10, so each axis is a 0-10 grade by rank. The raw number for each side is printed under each label.</span></p></figure>')
 
 
-STILLS = "/Afritech-Advisory-afritech-tournament-desk/intercontinental-cup-2026/stills/"
+STILLS = "/tournament-desk/intercontinental-cup-2026/stills/"
 VIDEO = {}
 FILMS = {}   # analysis films per match: src/data/intercontinental-cup-2026-films.json
-FILMDIR = "/Afritech-Advisory-afritech-tournament-desk/intercontinental-cup-2026/films/"
+FILMDIR = "/tournament-desk/intercontinental-cup-2026/films/"
 TELE = {}    # per-goal telestration films, from the "tele" key of the films file
 
 
@@ -944,7 +944,7 @@ def main_page(ctx):
                  body, 0)
 
 
-def build(root, flags, emblem, desk="https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/"):
+def build(root, flags, emblem, desk="https://afritechsports.github.io/tournament-desk/"):
     facts, M = load(root)
     reconcile(facts, M)
     VIDEO.clear(); VIDEO.update(json.loads((root / "src/data/intercontinental-cup-2026-video.json").read_text()))

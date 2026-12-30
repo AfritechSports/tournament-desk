@@ -22,8 +22,10 @@ def lookup(k, lang, d):
     sub = lambda x: lookup(x, lang, d)
     return i18n_rules.rule(lang, k, NAMES, sub)
 
-BASE = "https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/"
+BASE = "https://afritechsports.github.io/tournament-desk/"
 HOME = "https://afritechsports.github.io/"
+# The desks sit inside the home site's address since 30 December 2026 (Andrew: "the desks should all be on and run from the main website")
+DESK_SITES = tuple(HOME + d for d in ("tournament-desk/", "cv-desk/", "matchiq/"))
 LABEL = {"en": "Language", "fr": "Langue", "sw": "Lugha", "pt": "Idioma", "hr": "Jezik"}
 LANGS = [("en", "English", "en"), ("fr", "Français", "fr"), ("sw", "Kiswahili", "sw"), ("pt", "Português", "pt-BR")]
 # Croatian (Andrew, 21 Dec 2026, "selling pages first"): these pages only, under /hr/, from src/i18n/hr.json (edited by hand,
@@ -140,7 +142,7 @@ def translate(html, rel, lang, d, missing):
             for k, v in META:
                 if el.get(k) == v and el.get("content") and needs(el["content"]):
                     el["content"] = tr(el["content"])
-        if el.name == "a" and el.get("href", "").startswith(HOME):
+        if el.name == "a" and el.get("href", "").startswith(HOME) and not el["href"].startswith(DESK_SITES):  # the desks have their own language copies
             h = el["href"]
             el["href"] = h + ("&" if "?" in h else "?") + "lang=" + lang if "lang=" not in h else h
     for sc in soup.find_all("script"):

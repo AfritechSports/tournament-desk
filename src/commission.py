@@ -10,7 +10,7 @@ The product is shown with the desk's own components rendered from live data, not
 import json, html as H
 import scouting, nations, radar
 
-DESK = "https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/"
+DESK = "https://afritechsports.github.io/tournament-desk/"
 URL = DESK + "commission/"
 WA = "https://wa.me/qr/JU7PO5B5ADCOI1"
 TITLE = "Commission a tournament desk for your football tournament | Afritech Sports"
@@ -135,7 +135,7 @@ def build(root, fonts, emblem, flags):
     <p class="eyebrow">For anyone running a football tournament, at any level</p>
     <h1>Commission a tournament desk. <em>Every player seen, every match read.</em></h1>
     <p class="lead">Running a football tournament? Youth or senior, men's or women's, a county cup or an international, we cover it: every result, goal clips, match reports with decision lines, scout cards on every standout and animated radars, in four languages, updated every matchday. Your players get seen by the clubs, scouts and federations who decide their next step.</p>
-    <p style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px"><a class="btn primary" href="{WA}" target="_blank" rel="noopener">Book a briefing on WhatsApp</a><a class="btn ghost" href="../qatar-u17-2026/">See the live desk</a><a class="btn ghost" href="https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/app/#/t/u16-league-2026">See the app demo</a></p>
+    <p style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px"><a class="btn primary" href="{WA}" target="_blank" rel="noopener">Book a briefing on WhatsApp</a><a class="btn ghost" href="../qatar-u17-2026/">See the live desk</a><a class="btn ghost" href="https://afritechsports.github.io/tournament-desk/app/#/t/u16-league-2026">See the app demo</a></p>
   </div>
   <div class="proof" aria-label="This desk today">{nums}</div>
 </div></section>
