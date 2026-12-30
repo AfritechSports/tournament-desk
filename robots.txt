@@ -42,4 +42,4 @@ User-agent: *
 Allow: /
 Sitemap: https://afritechsports.github.io/tournament-desk/sitemap.xml
 Sitemap: https://afritechsports.github.io/cv-desk/sitemap.xml
-Sitemap: https://afritech-advisory.github.io/afritech-matchiq/sitemap.xml
+Sitemap: https://afritechsports.github.io/matchiq/sitemap.xml
