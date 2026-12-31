@@ -211,7 +211,7 @@ E = [
  "Horários da tabela oficial dos jogos. O Palmeiras venceu a final da Copa Libertadores 2026 por 1 a 0 contra o Estudiantes em 28 de novembro."),
 ("Touches in the box", "Touches dans la surface", "Miguso ndani ya eneo la hatari", "Toques na área"),
 ("Touches in the opposition box", "Touches dans la surface adverse", "Miguso ndani ya eneo la hatari la mpinzani", "Toques na área adversária"),
-("Two rounds played", "Deux tours joués", "Raundi mbili zimechezwa", "Duas fases disputadas"),
+("All six games played", "Les six matchs joués", "Mechi zote sita zimechezwa", "Os seis jogos disputados"),
 ("Updated", "Mis à jour le", "Imesasishwa", "Atualizado em"),
 ("What each game gets", "Ce que chaque match reçoit", "Kila mechi inapata nini", "O que cada jogo recebe"),
 ("What it means", "Ce que cela signifie", "Maana yake", "O que significa"),
