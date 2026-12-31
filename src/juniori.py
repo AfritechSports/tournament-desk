@@ -4,7 +4,7 @@ Andrew's Gatekeepers, 14 Dec 2026: 1D widened (table, results, leaders, radars w
 with squad by position, substitutes, coaches, players to watch and video channels), 2D (names and numbers only, no
 photos, birth dates or valuations, a change line for families on every page, official or match sources only), 3D (its
 own site at hnl-juniori/, linked from the desk home and the commission page), 4D (built once with the season so far,
-refreshed only on Andrew's word; routine in docs/PLAYBOOK.md).
+refreshed only on Andrew's word; routine in the private playbook).
 
 Every number is counted here from src/data/hnl-juniori-2026-27.json (one record per played match from the federation's
 match reports). The build stops if the counted table differs from the published one, if goals do not add up to a
