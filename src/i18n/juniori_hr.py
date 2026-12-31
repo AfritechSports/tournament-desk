@@ -191,6 +191,7 @@ HR = {
     "Assistant coach": "pomoćni trener",
     "Goalkeeper coach": "trener vratara",
     "Fitness coach": "kondicijski trener",
+    "Analyst": "analitičar",
     "Formations are not published in this league's match reports.": "Formacije se ne objavljuju u zapisnicima ove lige.",
     "Results and fixtures": "Rezultati i raspored",
     "Video channels": "Video kanali",
@@ -311,14 +312,14 @@ HR = {
     "A results list on SofaScore showed 1-0.": "Popis rezultata na SofaScoreu pokazivao je 1-0.",
     "A results list on SofaScore still showed this match as postponed.": "Popis rezultata na SofaScoreu i dalje je ovu utakmicu vodio kao odgođenu.",
     "Bjelovar.live names Mario Kos as Mladost Ždralovi's under-19 coach; the federation match sheets name Krešimir Ganjto in all 14 matches.": "Bjelovar.live navodi Marija Kosa kao trenera juniora Mladosti Ždralovi; zapisnici saveza u svih 14 utakmica navode Krešimira Ganjta.",
-    "Dinamo's website and Bjelovar.live name Milan Badelj as under-19 head coach; the federation match sheets name Antonio Šišić in 10 of 11 matches and Milan Badelj in one.": "Dinamova web stranica i Bjelovar.live navode Milana Badelja kao glavnog trenera juniora; zapisnici saveza navode Antonija Šišića u 10 od 11 utakmica, a Milana Badelja u jednoj.",
+    "Dinamo's website and Bjelovar.live name Milan Badelj as under-19 head coach; the federation match sheets name Antonio Šišić in 10 of 13 matches and Milan Badelj in three.": "Dinamova web stranica i Bjelovar.live navode Milana Badelja kao glavnog trenera juniora; zapisnici saveza navode Antonija Šišića u 10 od 13 utakmica, a Milana Badelja u tri.",
     "Grulović's goal is at 15' on Rijeka's website and at 9' on Hajduk's website and Dalmatinski portal.": "Grulovićev gol na web stranici Rijeke je u 15. minuti, a na web stranici Hajduka i Dalmatinskom portalu u 9. minuti.",
     "Hajduk's website and Dalmatinski portal call Paštar's 90+2 winner open play; Slaven Belupo's website calls it a second penalty.": "Web stranica Hajduka i Dalmatinski portal Paštarov pobjednički gol u 90.+2 minuti opisuju kao gol iz igre; web stranica Slaven Belupa navodi drugi jedanaesterac.",
     "Hajduk's website gives half-time as 0:0 but lists the only goal in the 3rd minute.": "Web stranica Hajduka navodi poluvrijeme 0:0, ali jedini gol bilježi u 3. minuti.",
     "Hajduk's website gives half-time as 1:0, but its own scorers make it 1:1 after 35 minutes, and it puts Echue's first goal at 7' (Dalmatinski portal: 10').": "Web stranica Hajduka navodi poluvrijeme 1:0, ali prema njezinim strijelcima bilo je 1:1 nakon 35 minuta, a Echueov prvi gol stavlja u 7. minutu (Dalmatinski portal: 10.).",
     "The federation match report is the record. Where another published source differs, we list it here with what this desk shows.": "Zapisnik saveza je mjerodavan. Gdje se drugi objavljeni izvor razlikuje, navodimo ga ovdje uz ono što prikazuje ovaj desk.",
     "The first goal is at 10' on Dalmatinski portal and at 17' on Hajduk's website, Sportnet, 24sata and Tportal.": "Prvi gol na Dalmatinskom portalu je u 10. minuti, a na web stranici Hajduka, Sportnetu, 24sata i Tportalu u 17. minuti.",
-    "Varaždin's website names Igor Prahić as under-19 coach and Igor Kranjec as coach of its second junior side; the federation match sheets name Igor Kranjec in all 14 matches.": "Web stranica Varaždina navodi Igora Prahića kao trenera juniora, a Igora Kranjca kao trenera druge juniorske momčadi; zapisnici saveza u svih 14 utakmica navode Igora Kranjca.",
+    "Varaždin's website names Igor Prahić as under-19 coach and Igor Kranjec as coach of its second junior side; the federation match sheets name Igor Kranjec in all 15 matches.": "Web stranica Varaždina navodi Igora Prahića kao trenera juniora, a Igora Kranjca kao trenera druge juniorske momčadi; zapisnici saveza u svih 15 utakmica navode Igora Kranjca.",
     "We name the coach on each match sheet.": "Navodimo trenera upisanog u svaki zapisnik.",
     "We show 1-0 at half-time, from the federation's goal minute.": "Prikazujemo 1-0 na poluvremenu, prema minuti gola iz zapisnika saveza.",
     "We show 1-1 at half-time and the first goal at 10', as the federation match report.": "Prikazujemo 1-1 na poluvremenu i prvi gol u 10. minuti, kao zapisnik saveza.",
@@ -359,8 +360,8 @@ HR = {
         "Mrežne stranice klubova GNK Dinamo, HNK Hajduk, HNK Rijeka, NK Osijek, NK Slaven Belupo i NK Varaždin: njihova izvješća s utakmica, korištena za provjeru rezultata na poluvremenu",
     "Croatia U-17 squad statistics at the FIFA U-17 World Cup Qatar 2026 (appearances, goals, assists, shots, saves)":
         "statistika hrvatske U-17 momčadi na FIFA U-17 Svjetskom prvenstvu Katar 2026. (nastupi, golovi, asistencije, udarci, obrane)",
-    "Line-ups, scores and coaches were checked against a second published copy of the federation match sheet for 84 of the 109 matches: all 84 agree. Half-time scores stated in 38 club match reports were compared too: 36 agree, and in the two that differ the federation's goal minutes stand.":
-        "Sastavi, rezultati i treneri provjereni su prema drugom objavljenom primjerku zapisnika saveza za 84 od 109 utakmica: svih 84 se slaže. Usporedili smo i rezultate na poluvremenu navedene u 38 klupskih izvješća: 36 se slaže, a u dva koja se razlikuju vrijede minute golova iz zapisnika saveza.",
+    "Line-ups, scores and coaches were checked against a second published copy of the federation match sheet for 84 of the 112 matches: all 84 agree. Half-time scores stated in 38 club match reports were compared too: 36 agree, and in the two that differ the federation's goal minutes stand.":
+        "Sastavi, rezultati i treneri provjereni su prema drugom objavljenom primjerku zapisnika saveza za 84 od 112 utakmica: svih 84 se slaže. Usporedili smo i rezultate na poluvremenu navedene u 38 klupskih izvješća: 36 se slaže, a u dva koja se razlikuju vrijede minute golova iz zapisnika saveza.",
     "its website carries the federation match sheet of every league match, used as a second copy for the check":
         "njegova mrežna stranica objavljuje zapisnik saveza za svaku utakmicu lige, korišten kao drugi primjerak za provjeru",
     # MatchIQ video analyses on the club pages (Andrew, 15 Dec 2026, 7D)

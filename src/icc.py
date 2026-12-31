@@ -940,7 +940,7 @@ def main_page(ctx):
             .replace("{{CONTACT}}", contact_html()).replace("{{SOURCES}}", sources_html(facts)).replace("{{UPDATED}}", E(facts["updated"]))
             .replace("{{EMBLEM}}", ctx["emblem"]))
     return shell(ctx, "", "FIFA Intercontinental Cup 2026: Afritech Sports Tournament Desk",
-                 "A live desk after every game of the FIFA Intercontinental Cup 2026, built for analysis and recruitment staff at clubs worldwide, with all six champions covered.",
+                 "A full desk on every game of the FIFA Intercontinental Cup 2026, built for analysis and recruitment staff at clubs worldwide, with all six champions covered.",
                  body, 0)
 
 
