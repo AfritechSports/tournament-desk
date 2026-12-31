@@ -138,6 +138,9 @@ print("translations complete:", ", ".join(report))
 import subprocess as _sp
 if _sp.run([sys.executable, str(root / "tools/source_names_check.py"), str(root)]).returncode:
     sys.exit("Build stopped: a third-party name appears outside a Sources section.")
+# Internal wording check (Andrew, 31 Dec 2026): none of our own working words on a page a customer can open
+if _sp.run([sys.executable, str(root / "tools/internal_wording_check.py"), str(root)]).returncode:
+    sys.exit("Build stopped: internal wording on a page a customer can open.")
 # Script-string check (10 Dec 2026): a translated message that sits inside a quoted script string must not carry a
 # straight apostrophe ("n'est"), or the page's script stops and the clip player breaks. Use the curly ’ instead.
 import json as _json

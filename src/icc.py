@@ -268,7 +268,7 @@ def group_scores(rows, axes):
 
 
 # ---------- shared page shell ----------
-NAV = [("#results", "Results"), ("#brief", "Brief"), ("#players", "Players"), ("radars/", "Radars"), ("#teams", "Teams"),
+NAV = [("#results", "Results"), ("#brief", "About this desk"), ("#players", "Players"), ("radars/", "Radars"), ("#teams", "Teams"),
        ("#matches", "Match centre"), ("#approach", "Approach"), ("../commission/", "Commission a desk")]
 
 
