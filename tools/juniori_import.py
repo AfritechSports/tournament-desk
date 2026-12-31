@@ -6,7 +6,7 @@ optional club_sites.json (squad positions, staff and official channels from the 
 Output: src/data/hnl-juniori-2026-27.json, the only file the build reads.
 
 Run: python3 tools/juniori_import.py <collection folder> [--as-of YYYY-MM-DD]
-Nothing is estimated: a value the source does not publish stays null. See docs/PLAYBOOK.md, "Refresh the Juniori desk"."""
+Nothing is estimated: a value the source does not publish stays null. See the private playbook, "Refresh the Juniori desk"."""
 import json, pathlib, sys, datetime
 
 root = pathlib.Path(__file__).resolve().parent.parent
